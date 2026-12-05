@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds tools for game and software developers. 25+ years, about 30 languages.">
 </picture>
 
-I build tools, engine add-ons and lightweight libraries for other developers, and I've shared [250+ gists](https://gist.github.com/Shilo) since 2011. At [XIDA](https://xida.de), I build web, mobile and Unity apps.
+I build tools, engine add-ons and lightweight libraries for other developers, and I've shared [250+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -61,7 +61,7 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 
 <!-- toolbox:start -->
 **Languages:** JavaScript · HTML/CSS · SQL · Python · Bash · TypeScript · Java · C# · C++ · PowerShell · C · PHP · Rust · Kotlin · Lua · Assembly · Ruby · Dart · Swift · GDScript · Objective-C · GLSL · HLSL · Batch · GML · Classic ASP · Objective-C++ · ActionScript · Godot Shading Language<br>
-**Engines:** Unity · Godot · Roblox Studio · GameMaker · RPG Maker · Construct · Phaser · libGDX · SFML · Sparrow<br>
+**Engines:** Unity · Godot · GameMaker · RPG Maker · Construct · Phaser · libGDX · SFML · Sparrow · Roblox Studio<br>
 **Frameworks:** Node.js · React · Vite · .NET · FastAPI · Flutter · Playwright · Svelte · Electron · Jetpack Compose · Material UI · Vitest · Socket.IO · Ionic · Tauri · Cordova · Capacitor · Jekyll · Photon · discord.py · Harmony
 <!-- toolbox:end -->
 

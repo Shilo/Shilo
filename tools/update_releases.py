@@ -51,7 +51,7 @@ def apply(block):
     new = re.sub(re.escape(START) + r"\n.*?" + re.escape(END), lambda m: f"{START}\n{block}\n{END}", text, flags=re.S)
     if new == text:
         return False
-    README.write_text(new, encoding="utf-8")
+    README.write_text(new, encoding="utf-8", newline="\n")
     return True
 
 

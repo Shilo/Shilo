@@ -137,7 +137,7 @@ def build(theme, rows, image):
     H = max(text_h, image["h"] if image else 0) + PAD * 2 - 8
     top = (H - text_h) // 2 + 20
 
-    prompt = f'<tspan fill="{c["prompt"]}">shilo@github</tspan><tspan fill="{c["dim"]}">:~$ </tspan>'
+    prompt = f'<tspan fill="{c["prompt"]}">Shilo@GitHub</tspan><tspan fill="{c["dim"]}">:~$ </tspan>'
     out = [f'<text x="{tx}" y="{top}">{prompt}<tspan fill="{c["text"]}">whoami</tspan></text>']
     y = top + LINE + 8
     for key, value in lines:
@@ -145,7 +145,7 @@ def build(theme, rows, image):
             out.append(f'<text x="{tx}" y="{y}" fill="{c["key"]}" font-weight="700">{esc(key)}</text>')
         out.append(f'<text x="{tx + key_col}" y="{y}" fill="{c["text"]}">{esc(value)}</text>')
         y += LINE
-    cursor_x = tx + round(len("shilo@github:~$ ") * CHAR_W * 0.97)
+    cursor_x = tx + round(len("Shilo@GitHub:~$ ") * CHAR_W * 0.97)
     out.append(f'<text x="{tx}" y="{y + 8}">{prompt}</text>'
                f'<rect class="cursor" x="{cursor_x}" y="{y - 6}" width="10" height="19" fill="{c["text"]}"/>')
 
@@ -183,7 +183,7 @@ def replace_block(text, name, block):
 def write_if_changed(path, content):
     if path.exists() and path.read_text(encoding="utf-8") == content:
         return
-    path.write_text(content, encoding="utf-8")
+    path.write_text(content, encoding="utf-8", newline="\n")
     print(f"wrote {path.relative_to(ROOT)}")
 
 

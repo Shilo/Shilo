@@ -37,11 +37,11 @@
       "pick": [
         "Unity",
         "Godot",
-        "Roblox Studio",
         "GameMaker",
         "RPG Maker",
         "Construct",
-        "Phaser"
+        "Phaser",
+        "Roblox Studio"
       ]
     },
     {
@@ -98,14 +98,14 @@
     "engines": [
       "Unity",
       "Godot",
-      "Roblox Studio",
       "GameMaker",
       "RPG Maker",
       "Construct",
       "Phaser",
       "libGDX",
       "SFML",
-      "Sparrow"
+      "Sparrow",
+      "Roblox Studio"
     ],
     "frameworks": [
       "Node.js",
