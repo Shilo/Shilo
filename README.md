@@ -60,8 +60,8 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 <br>
 
 <!-- toolbox:start -->
-**Languages:** JavaScript · HTML/CSS · SQL · Python · Bash · TypeScript · Java · C# · C++ · PowerShell · C · PHP · Rust · Kotlin · Lua · Assembly · Ruby · Dart · Swift · GDScript · Objective-C · GLSL · HLSL · Batch · GML · Classic ASP · Objective-C++ · ActionScript · Godot Shading Language<br>
-**Engines:** Unity · Godot · GameMaker · Construct · PixiJS · Phaser · libGDX · Matter.js · SFML · Sparrow<br>
+**Languages:** JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Rust · Kotlin · Lua · Assembly · Ruby · Dart · Swift · GDScript · Objective-C · GLSL · HLSL · Batch · GML · Classic ASP · Objective-C++ · ActionScript · Godot Shading Language<br>
+**Engines:** Unity · Godot · GameMaker · Construct · PixiJS · Phaser · libGDX · Matter.js · Sparrow<br>
 **Frameworks:** Node.js · React · Vite · .NET · jQuery · Angular · FastAPI · Flutter · Playwright · Svelte · Electron · Jetpack Compose · Material UI · Vitest · Socket.IO · Ionic · Tauri · Cordova · Capacitor · OpenGL ES · Jekyll · Photon · discord.py · Harmony
 <!-- toolbox:end -->
 

@@ -15,20 +15,21 @@
     },
     {
       "key": "Uptime",
-      "value": "25+ years · ~30 languages"
+      "value": "25+ years on Mountain Dew · ~30 languages"
     },
     {
       "key": "Languages",
       "list": "languages",
       "pick": [
         "JavaScript",
-        "Python",
         "TypeScript",
+        "Python",
         "C#",
         "C++",
+        "Kotlin",
         "Lua",
+        "Dart",
         "Swift",
-        "GDScript",
         "Objective-C"
       ]
     },
@@ -43,8 +44,7 @@
         "PixiJS",
         "Phaser",
         "libGDX",
-        "Matter.js",
-        "SFML"
+        "Matter.js"
       ]
     },
     {
@@ -71,11 +71,11 @@
   "lists": {
     "languages": [
       "JavaScript",
+      "TypeScript",
       "HTML/CSS",
       "SQL",
       "Python",
       "Bash",
-      "TypeScript",
       "Java",
       "C#",
       "C++",
@@ -109,7 +109,6 @@
       "Phaser",
       "libGDX",
       "Matter.js",
-      "SFML",
       "Sparrow"
     ],
     "frameworks": [
