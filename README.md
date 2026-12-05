@@ -61,8 +61,8 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 
 <!-- toolbox:start -->
 **Languages:** JavaScript · HTML/CSS · SQL · Python · Bash · TypeScript · Java · C# · C++ · PowerShell · C · PHP · Rust · Kotlin · Lua · Assembly · Ruby · Dart · Swift · GDScript · Objective-C · GLSL · HLSL · Batch · GML · Classic ASP · Objective-C++ · ActionScript · Godot Shading Language<br>
-**Engines:** Unity · Godot · GameMaker · RPG Maker · Construct · Phaser · libGDX · SFML · Sparrow · Roblox Studio<br>
-**Frameworks:** Node.js · React · Vite · .NET · FastAPI · Flutter · Playwright · Svelte · Electron · Jetpack Compose · Material UI · Vitest · Socket.IO · Ionic · Tauri · Cordova · Capacitor · Jekyll · Photon · discord.py · Harmony
+**Engines:** Unity · Godot · GameMaker · Construct · PixiJS · Phaser · libGDX · Matter.js · SFML · Sparrow<br>
+**Frameworks:** Node.js · React · Vite · .NET · jQuery · Angular · FastAPI · Flutter · Playwright · Svelte · Electron · Jetpack Compose · Material UI · Vitest · Socket.IO · Ionic · Tauri · Cordova · Capacitor · OpenGL ES · Jekyll · Photon · discord.py · Harmony
 <!-- toolbox:end -->
 
 </details>
@@ -89,7 +89,6 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 **Gists**
 - **[Run Instance Grid](https://gist.github.com/Shilo/9afb6f95250e9329a23da8cb50cd70a5)**: Automatically tile multiple Godot "Run Instances" windows launched from the editor, making local multiplayer testing easier. (Based on foxssake/netfox)
 - **[SafeAreaContainer](https://gist.github.com/Shilo/0af20532bb959bbf3d93d61efdccbc4c)**: Godot 4 container that automatically sets margins based on touch screen safe area.
-- **[Chat Command Manager](https://gist.github.com/Shilo/8361ef28f02796935f4647223dfa3347)**: Flexible chat command system for Roblox Studio.
 
 </details>
 
@@ -100,7 +99,7 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 | Years | What | With |
 |---|---|---|
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# |
-| 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java |
+| 2022 | Lua game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java |
 | 2018–2020 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct |
 | 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX |
 | 2011–2014 | iOS tools and about 70 Objective-C gists, mostly extensions for the Sparrow game framework | Objective-C, Node.js |

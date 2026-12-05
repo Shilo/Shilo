@@ -10,19 +10,19 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 
 <text x="28" y="44"><tspan fill="#1a7f37">Shilo@GitHub</tspan><tspan fill="#656d76">:~$ </tspan><tspan fill="#1f2328">whoami</tspan></text>
 <text x="28" y="79" fill="#9a5b13" font-weight="700">Builds</text>
-<text x="154" y="79" fill="#1f2328">Tools for game and software devs</text>
+<text x="151" y="79" fill="#1f2328">Open source tools for game and software devs</text>
 <text x="28" y="106" fill="#9a5b13" font-weight="700">Uptime</text>
-<text x="154" y="106" fill="#1f2328">25+ years · ~30 languages</text>
+<text x="151" y="106" fill="#1f2328">25+ years · ~30 languages</text>
 <text x="28" y="133" fill="#9a5b13" font-weight="700">Languages</text>
-<text x="154" y="133" fill="#1f2328">JavaScript · TypeScript · C# · C++ · Lua</text>
-<text x="154" y="160" fill="#1f2328">Swift · GDScript · Objective-C</text>
+<text x="151" y="133" fill="#1f2328">JavaScript · Python · TypeScript · C# · C++</text>
+<text x="151" y="160" fill="#1f2328">Lua · Swift · GDScript · Objective-C</text>
 <text x="28" y="187" fill="#9a5b13" font-weight="700">Engines</text>
-<text x="154" y="187" fill="#1f2328">Unity · Godot · GameMaker · RPG Maker</text>
-<text x="154" y="214" fill="#1f2328">Construct · Phaser · Roblox Studio</text>
+<text x="151" y="187" fill="#1f2328">Unity · Godot · GameMaker · Construct</text>
+<text x="151" y="214" fill="#1f2328">PixiJS · Phaser · libGDX · Matter.js · SFML</text>
 <text x="28" y="241" fill="#9a5b13" font-weight="700">Frameworks</text>
-<text x="154" y="241" fill="#1f2328">Node.js · React · .NET · Flutter · Svelte</text>
-<text x="154" y="268" fill="#1f2328">Electron · Ionic · Tauri</text>
+<text x="151" y="241" fill="#1f2328">Node.js · React · .NET · jQuery · Angular</text>
+<text x="151" y="268" fill="#1f2328">Flutter · Svelte · Electron · Ionic · Tauri</text>
 <text x="28" y="295" fill="#9a5b13" font-weight="700">Latest</text>
-<text x="154" y="295" fill="#1f2328">PixelDoll v1.4.42</text>
-<text x="28" y="330"><tspan fill="#1a7f37">Shilo@GitHub</tspan><tspan fill="#656d76">:~$ </tspan></text><rect class="cursor" x="192" y="316" width="10" height="19" fill="#1f2328"/>
+<text x="151" y="295" fill="#1f2328">PixelDoll v1.4.42</text>
+<text x="28" y="330"><tspan fill="#1a7f37">Shilo@GitHub</tspan><tspan fill="#656d76">:~$ </tspan></text><rect class="cursor" x="188" y="316" width="10" height="19" fill="#1f2328"/>
 </svg>

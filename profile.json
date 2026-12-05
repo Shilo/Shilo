@@ -11,7 +11,7 @@
   "rows": [
     {
       "key": "Builds",
-      "value": "Tools for game and software devs"
+      "value": "Open source tools for game and software devs"
     },
     {
       "key": "Uptime",
@@ -22,6 +22,7 @@
       "list": "languages",
       "pick": [
         "JavaScript",
+        "Python",
         "TypeScript",
         "C#",
         "C++",
@@ -38,10 +39,12 @@
         "Unity",
         "Godot",
         "GameMaker",
-        "RPG Maker",
         "Construct",
+        "PixiJS",
         "Phaser",
-        "Roblox Studio"
+        "libGDX",
+        "Matter.js",
+        "SFML"
       ]
     },
     {
@@ -51,6 +54,8 @@
         "Node.js",
         "React",
         ".NET",
+        "jQuery",
+        "Angular",
         "Flutter",
         "Svelte",
         "Electron",
@@ -99,19 +104,21 @@
       "Unity",
       "Godot",
       "GameMaker",
-      "RPG Maker",
       "Construct",
+      "PixiJS",
       "Phaser",
       "libGDX",
+      "Matter.js",
       "SFML",
-      "Sparrow",
-      "Roblox Studio"
+      "Sparrow"
     ],
     "frameworks": [
       "Node.js",
       "React",
       "Vite",
       ".NET",
+      "jQuery",
+      "Angular",
       "FastAPI",
       "Flutter",
       "Playwright",
@@ -125,6 +132,7 @@
       "Tauri",
       "Cordova",
       "Capacitor",
+      "OpenGL ES",
       "Jekyll",
       "Photon",
       "discord.py",
