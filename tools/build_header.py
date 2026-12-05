@@ -121,7 +121,7 @@ def image_block():
 def build(theme, rows, image):
     c = THEMES[theme]
     tx = PAD + (image["w"] + IMAGE_GAP if image else 0)
-    key_col = round((max(len(k) for k, _ in rows) + 2) * CHAR_W)
+    key_col = round((max(len(k) for k, _ in rows) + 1) * CHAR_W)  # longest key + one space
     max_chars = int((W - tx - key_col - PAD) / CHAR_W)
     if max_chars < 20:
         raise SystemExit("header: not enough room for text; use a smaller image or shorter keys")
@@ -145,16 +145,16 @@ def build(theme, rows, image):
             out.append(f'<text x="{tx}" y="{y}" fill="{c["key"]}" font-weight="700">{esc(key)}</text>')
         out.append(f'<text x="{tx + key_col}" y="{y}" fill="{c["text"]}">{esc(value)}</text>')
         y += LINE
-    cursor_x = tx + round(len("Shilo@GitHub:~$ ") * CHAR_W * 0.97)
-    out.append(f'<text x="{tx}" y="{y + 8}">{prompt}</text>'
-               f'<rect class="cursor" x="{cursor_x}" y="{y - 6}" width="10" height="19" fill="{c["text"]}"/>')
+    # The cursor is a block character in the same text run as the prompt, so the font itself places it
+    # exactly where "whoami" starts on the first line (no width guessing).
+    out.append(f'<text x="{tx}" y="{y + 8}">{prompt}<tspan class="cursor" fill="{c["text"]}">█</tspan></text>')
 
     img = image["tag"].replace("{y}", str((H - image["h"]) // 2)) if image else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
 <title id="t">{esc(CONFIG["title"])}</title>
 <style>
 text{{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:{FONT}px;white-space:pre}}
-@keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
+@keyframes blink{{0%,49%{{fill-opacity:1}}50%,100%{{fill-opacity:0}}}}
 .cursor{{animation:blink 1.1s step-end infinite}}
 @media (prefers-reduced-motion:reduce){{.cursor{{animation:none}}}}
 </style>
