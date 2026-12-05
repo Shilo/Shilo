@@ -67,6 +67,11 @@ def public_repos(login):
         after = conn["pageInfo"]["endCursor"]
 
 
+def public_gist_count(login):
+    q = "query($login: String!) { user(login: $login) { gists(privacy: PUBLIC) { totalCount } } }"
+    return _graphql(q, {"login": login})["user"]["gists"]["totalCount"]
+
+
 def latest_releases(repos, exclude=()):
     """Repos that have a release, newest release first."""
     rows = [r for r in repos if r["latestRelease"] and r["name"] not in exclude]

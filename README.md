@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds tools for game and software developers. 25+ years, about 30 languages.">
+  <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 30+ languages.">
 </picture>
 
-I build tools, engine add-ons and lightweight libraries for other developers, and I've shared [250+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+<!-- intro:start -->
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [70+ repositories](https://github.com/Shilo?tab=repositories) and [250+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+<!-- intro:end -->
 
 ### Featured
 
@@ -55,17 +57,23 @@ I build tools, engine add-ons and lightweight libraries for other developers, an
 [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [PixelDoll v1.4.42](https://github.com/Shilo/PixelDoll/releases/tag/v1.4.42) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
 <!-- releases:end -->
 
+<!-- skills:start -->
 <details>
-<summary><b>Skills</b></summary>
+<summary><b>Skills</b>: 36 languages · 9 game engines · 46 frameworks and tools</summary>
 <br>
 
-<!-- toolbox:start -->
-**Languages:** JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Rust · Kotlin · Lua · Assembly · Ruby · Dart · Swift · GDScript · Objective-C · GLSL · HLSL · Batch · GML · Classic ASP · Objective-C++ · ActionScript · Godot Shading Language<br>
-**Engines:** Unity · Godot · GameMaker · Construct · PixiJS · Phaser · libGDX · Matter.js · Sparrow<br>
-**Frameworks:** Node.js · React · Vite · .NET · jQuery · Angular · FastAPI · Flutter · Playwright · Svelte · Electron · Jetpack Compose · Material UI · Vitest · Socket.IO · Ionic · Tauri · Cordova · Capacitor · OpenGL ES · Jekyll · Photon · discord.py · Harmony
-<!-- toolbox:end -->
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Go · Kotlin · Lua · Ruby · Dart · Swift · VB.NET · Perl · GDScript · Delphi · Scratch · Visual Basic 6 · Objective-C · GLSL · HLSL · Batch · GML · ActionScript · AppleScript · AutoHotkey · BASIC · Objective-C++ · Godot Shading Language · DarkBASIC</td></tr>
+  <tr><td><b>Game engines</b></td><td>Unity · Godot · Roblox Studio · GameMaker · RPG Maker · Cocos Creator · Construct · GameSalad · Torque 2D</td></tr>
+  <tr><td><b>Game frameworks</b></td><td>Three.js · OpenGL ES · PixiJS · Phaser · libGDX · Cocos2d · Matter.js · XNA · Photon · Kaboom.js · Harmony · Starling · Sparrow</td></tr>
+  <tr><td><b>Front end</b></td><td>React · jQuery · Tailwind CSS · Angular · Bootstrap · Redux · Material UI · Svelte · SvelteKit · Adobe Flash · Adobe Flex</td></tr>
+  <tr><td><b>Back end and data</b></td><td>Node.js · MongoDB · Express · .NET · FastAPI · WordPress · Socket.IO · discord.py</td></tr>
+  <tr><td><b>Mobile and desktop</b></td><td>Flutter · Electron · Ionic · Tauri · Cordova · Capacitor · Jetpack Compose · Adobe AIR</td></tr>
+  <tr><td><b>Tools</b></td><td>Git · Docker · Vite · Playwright · Vitest · Jekyll</td></tr>
+</table>
 
 </details>
+<!-- skills:end -->
 
 <details>
 <summary><b>More projects and gists</b></summary>

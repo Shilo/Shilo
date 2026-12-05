@@ -1,6 +1,7 @@
 {
   "user": "Shilo",
-  "title": "Shilo: tools for game and software developers. 25+ years, about 30 languages.",
+  "title": "Shilo: open source tools for game and software developers. 25+ years, 30+ languages.",
+  "intro": "I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [{repos}+ repositories](https://github.com/Shilo?tab=repositories) and [{gists}+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).",
   "image": null,
   "image_example": {
     "path": "assets/your-image.png",
@@ -17,7 +18,7 @@
       "key": "Uptime",
       "value": [
         "25+ years",
-        "~30 languages",
+        "30+ languages",
         "32oz Mountain Dew"
       ]
     },
@@ -39,32 +40,30 @@
     },
     {
       "key": "Engines",
-      "list": "engines",
       "pick": [
         "Unity",
         "Godot",
         "GameMaker",
+        "Cocos Creator",
         "Construct",
+        "Three.js",
         "PixiJS",
-        "Phaser",
-        "libGDX",
-        "Matter.js"
+        "Phaser"
       ]
     },
     {
       "key": "Frameworks",
-      "list": "frameworks",
       "pick": [
         "Node.js",
         "React",
-        ".NET",
         "jQuery",
+        "Express",
+        ".NET",
         "Angular",
         "Flutter",
         "Svelte",
         "Electron",
-        "Ionic",
-        "Tauri"
+        "Ionic"
       ]
     },
     {
@@ -86,60 +85,130 @@
       "PowerShell",
       "C",
       "PHP",
-      "Rust",
+      "Go",
       "Kotlin",
       "Lua",
-      "Assembly",
       "Ruby",
       "Dart",
       "Swift",
+      "VB.NET",
+      "Perl",
       "GDScript",
+      "Delphi",
+      "Scratch",
+      "Visual Basic 6",
       "Objective-C",
       "GLSL",
       "HLSL",
       "Batch",
       "GML",
-      "Classic ASP",
-      "Objective-C++",
       "ActionScript",
-      "Godot Shading Language"
+      "AppleScript",
+      "AutoHotkey",
+      "BASIC",
+      "Objective-C++",
+      "Godot Shading Language",
+      "DarkBASIC"
     ],
-    "engines": [
+    "game_engines": [
       "Unity",
       "Godot",
+      "Roblox Studio",
       "GameMaker",
+      "RPG Maker",
+      "Cocos Creator",
       "Construct",
+      "GameSalad",
+      "Torque 2D"
+    ],
+    "game_frameworks": [
+      "Three.js",
+      "OpenGL ES",
       "PixiJS",
       "Phaser",
       "libGDX",
+      "Cocos2d",
       "Matter.js",
+      "XNA",
+      "Photon",
+      "Kaboom.js",
+      "Harmony",
+      "Starling",
       "Sparrow"
     ],
-    "frameworks": [
-      "Node.js",
+    "front_end": [
       "React",
-      "Vite",
-      ".NET",
       "jQuery",
+      "Tailwind CSS",
       "Angular",
-      "FastAPI",
-      "Flutter",
-      "Playwright",
-      "Svelte",
-      "Electron",
-      "Jetpack Compose",
+      "Bootstrap",
+      "Redux",
       "Material UI",
-      "Vitest",
+      "Svelte",
+      "SvelteKit",
+      "Adobe Flash",
+      "Adobe Flex"
+    ],
+    "back_end": [
+      "Node.js",
+      "MongoDB",
+      "Express",
+      ".NET",
+      "FastAPI",
+      "WordPress",
       "Socket.IO",
+      "discord.py"
+    ],
+    "mobile_desktop": [
+      "Flutter",
+      "Electron",
       "Ionic",
       "Tauri",
       "Cordova",
       "Capacitor",
-      "OpenGL ES",
-      "Jekyll",
-      "Photon",
-      "discord.py",
-      "Harmony"
+      "Jetpack Compose",
+      "Adobe AIR"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "Vite",
+      "Playwright",
+      "Vitest",
+      "Jekyll"
+    ]
+  },
+  "skills": {
+    "summary": "<b>Skills</b>: {languages} languages · {game_engines} game engines · {rest} frameworks and tools",
+    "groups": [
+      [
+        "Languages",
+        "languages"
+      ],
+      [
+        "Game engines",
+        "game_engines"
+      ],
+      [
+        "Game frameworks",
+        "game_frameworks"
+      ],
+      [
+        "Front end",
+        "front_end"
+      ],
+      [
+        "Back end and data",
+        "back_end"
+      ],
+      [
+        "Mobile and desktop",
+        "mobile_desktop"
+      ],
+      [
+        "Tools",
+        "tools"
+      ]
     ]
   },
   "now": {

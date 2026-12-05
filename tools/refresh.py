@@ -1,4 +1,4 @@
-"""Daily refresh: fetches GitHub once, then rebuilds the header and the release list
+"""Weekly refresh: fetches GitHub once, then rebuilds the header and the release list
 from that same snapshot so they can never disagree.
 
     python tools/refresh.py
@@ -22,9 +22,10 @@ CONFIG = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
 def main():
     try:
         repos = github.public_repos(CONFIG["user"])
+        gists = github.public_gist_count(CONFIG["user"])
     except Exception as e:
         sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
-    build_header.main(repos)
+    build_header.main(repos, gists)
     update_releases.main(repos)
 
 

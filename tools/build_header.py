@@ -1,5 +1,5 @@
 """Builds assets/header-dark.svg and assets/header-light.svg from profile.json,
-and the "Toolbox" block in README.md from the same lists.
+and the intro and Skills blocks in README.md from the same config.
 
     python tools/build_header.py            # uses the GitHub API for the dynamic row
     python tools/build_header.py --offline  # no network, uses now.fallback
@@ -64,15 +64,25 @@ def fit_text(text, max_chars):
 
 
 def picked(row):
-    """Items for a list row, always in the master list's (popularity) order."""
-    full = CONFIG["lists"][row["list"]]
-    pick = row.get("pick")
-    if not pick:
-        return full
-    unknown = [p for p in pick if p not in full]
+    """Items for a list row. `pick` is shown in the order written (keep it most popular first) and may
+    mix several lists; without `pick`, the whole `list` is shown."""
+    if "pick" not in row:
+        return CONFIG["lists"][row["list"]]
+    pool = {x for items in CONFIG["lists"].values() for x in items}
+    unknown = [p for p in row["pick"] if p not in pool]
     if unknown:
-        raise SystemExit(f"row {row['key']!r}: {unknown} not in lists.{row['list']}")
-    return [x for x in full if x in pick]
+        raise SystemExit(f"row {row['key']!r}: {unknown} not in any of `lists`")
+    return row["pick"]
+
+
+def plus(n):
+    """Round down for "N+" counts: 104 -> 100, 252 -> 250, 47 -> 40."""
+    step = 10 if n < 100 else 50
+    return max(step, n // step * step)
+
+
+def intro_markdown(repos, gists):
+    return CONFIG["intro"].format(repos=plus(len(repos)), gists=plus(gists))
 
 
 def now_text(repos):
@@ -165,12 +175,15 @@ text{{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberati
 """
 
 
-def toolbox_markdown():
-    """Full, popularity-ordered lists for the README's Toolbox section."""
-    out = []
-    for name, items in CONFIG["lists"].items():
-        out.append(f"**{name.capitalize()}:** {SEP.join(items)}")
-    return "<br>\n".join(out)
+def skills_markdown():
+    """The README's collapsed Skills section: a summary line with counts, then one table row per group."""
+    cfg, lists = CONFIG["skills"], CONFIG["lists"]
+    counts = {k: len(v) for k, v in lists.items()}
+    counts["rest"] = sum(len(lists[k]) for _, k in cfg["groups"] if k not in ("languages", "game_engines"))
+    rows = "\n".join(f"  <tr><td><b>{esc(label)}</b></td><td>{esc(SEP.join(lists[k]))}</td></tr>"
+                     for label, k in cfg["groups"])
+    return (f"<details>\n<summary>{cfg['summary'].format(**counts)}</summary>\n<br>\n\n"
+            f"<table>\n{rows}\n</table>\n\n</details>")
 
 
 def replace_block(text, name, block):
@@ -187,15 +200,16 @@ def write_if_changed(path, content):
     print(f"wrote {path.relative_to(ROOT)}")
 
 
-def main(repos=None):
+def main(repos=None, gists=None):
     if repos is None and "--offline" not in sys.argv:
         try:
             repos = github.public_repos(CONFIG["user"])
+            gists = github.public_gist_count(CONFIG["user"])
         except Exception as e:
             sys.exit(f"header: GitHub fetch failed, nothing rewritten ({e}). Use --offline to force.")
     rows = []
     for row in CONFIG["rows"]:
-        if "list" in row:
+        if "list" in row or "pick" in row:
             rows.append((row["key"], picked(row)))
         elif row.get("dynamic") == "now":
             rows.append((row["key"], now_text(repos)))
@@ -204,7 +218,10 @@ def main(repos=None):
     image = image_block()
     for theme in THEMES:
         write_if_changed(ROOT / "assets" / f"header-{theme}.svg", build(theme, rows, image))
-    write_if_changed(README, replace_block(README.read_text(encoding="utf-8"), "toolbox", toolbox_markdown()))
+    readme = replace_block(README.read_text(encoding="utf-8"), "skills", skills_markdown())
+    if repos is not None and gists is not None:  # offline builds leave the counts as they are
+        readme = replace_block(readme, "intro", intro_markdown(repos, gists))
+    write_if_changed(README, readme)
     print("dynamic row:", next((v for k, v in rows if isinstance(v, str) and k == next(
         (r["key"] for r in CONFIG["rows"] if r.get("dynamic")), None)), "-"))
 
