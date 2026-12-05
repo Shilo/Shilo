@@ -15,7 +15,11 @@
     },
     {
       "key": "Uptime",
-      "value": "25+ years on Mountain Dew · ~30 languages"
+      "value": [
+        "25+ years",
+        "~30 languages",
+        "32 oz Mountain Dew"
+      ]
     },
     {
       "key": "Languages",
