@@ -17,8 +17,8 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="141" y="133" fill="#e6edf3">JavaScript · TypeScript · Python · C# · C++</text>
 <text x="141" y="160" fill="#e6edf3">Kotlin · Lua · Dart · Swift · Objective-C</text>
 <text x="28" y="187" fill="#f0b46c" font-weight="700">Engines</text>
-<text x="141" y="187" fill="#e6edf3">Unity · Godot · GameMaker · Cocos Creator</text>
-<text x="141" y="214" fill="#e6edf3">Construct · Three.js · PixiJS · Phaser</text>
+<text x="141" y="187" fill="#e6edf3">Unity · Godot · GameMaker · Construct</text>
+<text x="141" y="214" fill="#e6edf3">PixiJS · Phaser · libGDX · Matter.js</text>
 <text x="28" y="241" fill="#f0b46c" font-weight="700">Frameworks</text>
 <text x="141" y="241" fill="#e6edf3">Node.js · React · jQuery · Express · .NET</text>
 <text x="141" y="268" fill="#e6edf3">Angular · Flutter · Svelte · Electron · Ionic</text>
