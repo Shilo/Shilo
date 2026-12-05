@@ -67,9 +67,27 @@ def public_repos(login):
         after = conn["pageInfo"]["endCursor"]
 
 
+GISTS_QUERY = """
+query($login: String!, $after: String) {
+  user(login: $login) {
+    gists(first: 100, after: $after, privacy: PUBLIC) {
+      pageInfo { hasNextPage endCursor }
+      nodes { isFork }
+    }
+  }
+}
+"""
+
+
 def public_gist_count(login):
-    q = "query($login: String!) { user(login: $login) { gists(privacy: PUBLIC) { totalCount } } }"
-    return _graphql(q, {"login": login})["user"]["gists"]["totalCount"]
+    """Public gists `login` wrote themselves (forks of other people's gists aren't counted)."""
+    count, after = 0, None
+    while True:
+        conn = _graphql(GISTS_QUERY, {"login": login, "after": after})["user"]["gists"]
+        count += sum(not g["isFork"] for g in conn["nodes"])
+        if not conn["pageInfo"]["hasNextPage"]:
+            return count
+        after = conn["pageInfo"]["endCursor"]
 
 
 def latest_releases(repos, exclude=()):

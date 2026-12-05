@@ -4,7 +4,7 @@
 </picture>
 
 <!-- intro:start -->
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [70+ repositories](https://github.com/Shilo?tab=repositories) and [250+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [70+ repositories](https://github.com/Shilo?tab=repositories) and [200+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 <!-- intro:end -->
 
 ### Featured
@@ -59,11 +59,11 @@ I work across the front end, back end and game engines, building tools, engine a
 
 <!-- skills:start -->
 <details>
-<summary><b>Skills</b>: 36 languages · 9 game engines · 46 frameworks and tools</summary>
+<summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>
 <br>
 
 <table>
-  <tr><td><b>Languages</b></td><td>JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Go · Kotlin · Lua · Ruby · Dart · Swift · VB.NET · Perl · GDScript · Delphi · Scratch · Visual Basic 6 · Objective-C · GLSL · HLSL · Batch · GML · ActionScript · AppleScript · AutoHotkey · BASIC · Objective-C++ · Godot Shading Language · DarkBASIC</td></tr>
+  <tr><td><b>Languages</b></td><td>JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Go · Kotlin · Lua · Ruby · Dart · Swift · VB.NET · Perl · GDScript · Delphi · Scratch · Luau · Visual Basic 6 · Objective-C · GLSL · HLSL · Batch · GML · ActionScript · AppleScript · AutoHotkey · BASIC · Objective-C++ · Godot Shading Language · DarkBASIC</td></tr>
   <tr><td><b>Game engines</b></td><td>Unity · Godot · Roblox Studio · GameMaker · RPG Maker · Cocos Creator · Construct · GameSalad · Torque 2D</td></tr>
   <tr><td><b>Game frameworks</b></td><td>Three.js · OpenGL ES · PixiJS · Phaser · libGDX · Cocos2d · Matter.js · XNA · Photon · Kaboom.js · Harmony · Starling · Sparrow</td></tr>
   <tr><td><b>Front end</b></td><td>React · jQuery · Tailwind CSS · Angular · Bootstrap · Redux · Material UI · Svelte · SvelteKit · Adobe Flash · Adobe Flex</td></tr>
