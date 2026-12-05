@@ -1,0 +1,175 @@
+{
+  "user": "Shilo",
+  "title": "Shilo: tools for game and software developers. 25+ years, about 30 languages.",
+  "image": null,
+  "image_example": {
+    "path": "assets/your-image.png",
+    "width": 120,
+    "height": 120,
+    "pixelated": true
+  },
+  "rows": [
+    {
+      "key": "Builds",
+      "value": "Tools for game and software devs"
+    },
+    {
+      "key": "Uptime",
+      "value": "25+ years · ~30 languages"
+    },
+    {
+      "key": "Languages",
+      "list": "languages",
+      "pick": [
+        "JavaScript",
+        "TypeScript",
+        "C#",
+        "C++",
+        "Lua",
+        "Swift",
+        "GDScript",
+        "Objective-C"
+      ]
+    },
+    {
+      "key": "Engines",
+      "list": "engines",
+      "pick": [
+        "Unity",
+        "Godot",
+        "Roblox Studio",
+        "GameMaker",
+        "RPG Maker",
+        "Construct",
+        "Phaser"
+      ]
+    },
+    {
+      "key": "Frameworks",
+      "list": "frameworks",
+      "pick": [
+        "Node.js",
+        "React",
+        ".NET",
+        "Flutter",
+        "Svelte",
+        "Electron",
+        "Ionic",
+        "Tauri"
+      ]
+    },
+    {
+      "key": "Latest",
+      "dynamic": "now"
+    }
+  ],
+  "lists": {
+    "languages": [
+      "JavaScript",
+      "HTML/CSS",
+      "SQL",
+      "Python",
+      "Bash",
+      "TypeScript",
+      "Java",
+      "C#",
+      "C++",
+      "PowerShell",
+      "C",
+      "PHP",
+      "Rust",
+      "Kotlin",
+      "Lua",
+      "Assembly",
+      "Ruby",
+      "Dart",
+      "Swift",
+      "GDScript",
+      "Objective-C",
+      "GLSL",
+      "HLSL",
+      "Batch",
+      "GML",
+      "Classic ASP",
+      "Objective-C++",
+      "ActionScript",
+      "Godot Shading Language"
+    ],
+    "engines": [
+      "Unity",
+      "Godot",
+      "Roblox Studio",
+      "GameMaker",
+      "RPG Maker",
+      "Construct",
+      "Phaser",
+      "libGDX",
+      "SFML",
+      "Sparrow"
+    ],
+    "frameworks": [
+      "Node.js",
+      "React",
+      "Vite",
+      ".NET",
+      "FastAPI",
+      "Flutter",
+      "Playwright",
+      "Svelte",
+      "Electron",
+      "Jetpack Compose",
+      "Material UI",
+      "Vitest",
+      "Socket.IO",
+      "Ionic",
+      "Tauri",
+      "Cordova",
+      "Capacitor",
+      "Jekyll",
+      "Photon",
+      "discord.py",
+      "Harmony"
+    ]
+  },
+  "now": {
+    "mode": "latest_release",
+    "template": "{name} {tag}",
+    "fallback": "PixelDoll",
+    "exclude": [
+      "Shilo",
+      "SD2-Caffeine-Mod"
+    ],
+    "pin": "PixelDoll"
+  },
+  "names": {
+    "PixelDoll": "PixelDoll",
+    "pixiful": "Pixiful",
+    "pixilate": "Pixilate",
+    "colorfetti": "Colorfetti",
+    "pixellab-pip": "PixelLab Pip",
+    "pixellab-backpack": "PixelLab Backpack",
+    "toadoku": "Toadoku",
+    "bronze-ui": "Bronze UI",
+    "svelte-whisper": "Svelte Whisper",
+    "pack-rat": "PackRat",
+    "PentaTile": "PentaTile",
+    "PolyPet": "PolyPet",
+    "unidote": "Unidote",
+    "mimic": "Mimic",
+    "tyle-map-editor": "Tyle Map Editor",
+    "unity-fullscreen-play": "Unity Fullscreen Play",
+    "unity-dark-mode": "Unity Dark Mode",
+    "discord-gif-paste": "DiscordGifPaste",
+    "typed-text": "Typed Text",
+    "godot-fps-tester": "Godot FPS Tester",
+    "SD2-Caffeine-Mod": "SD2 Caffeine Mod",
+    "bongo-cat-catnip-mod": "Bongo Cat Catnip Mod"
+  },
+  "releases": {
+    "limit": 6,
+    "exclude": [
+      "Shilo"
+    ],
+    "max_age_days": 90
+  }
+}

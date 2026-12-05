@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="353" viewBox="0 0 640 353" role="img" aria-labelledby="t">
+<title id="t">Shilo: tools for game and software developers. 25+ years, about 30 languages.</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:17px;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.1s step-end infinite}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="639" height="352" rx="10" fill="#161b22" stroke="#30363d"/>
+
+<text x="28" y="44"><tspan fill="#7ee787">shilo@github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text x="28" y="79" fill="#f0b46c" font-weight="700">Builds</text>
+<text x="154" y="79" fill="#e6edf3">Tools for game and software devs</text>
+<text x="28" y="106" fill="#f0b46c" font-weight="700">Uptime</text>
+<text x="154" y="106" fill="#e6edf3">25+ years · ~30 languages</text>
+<text x="28" y="133" fill="#f0b46c" font-weight="700">Languages</text>
+<text x="154" y="133" fill="#e6edf3">JavaScript · TypeScript · C# · C++ · Lua</text>
+<text x="154" y="160" fill="#e6edf3">Swift · GDScript · Objective-C</text>
+<text x="28" y="187" fill="#f0b46c" font-weight="700">Engines</text>
+<text x="154" y="187" fill="#e6edf3">Unity · Godot · Roblox Studio · GameMaker</text>
+<text x="154" y="214" fill="#e6edf3">RPG Maker · Construct · Phaser</text>
+<text x="28" y="241" fill="#f0b46c" font-weight="700">Frameworks</text>
+<text x="154" y="241" fill="#e6edf3">Node.js · React · .NET · Flutter · Svelte</text>
+<text x="154" y="268" fill="#e6edf3">Electron · Ionic · Tauri</text>
+<text x="28" y="295" fill="#f0b46c" font-weight="700">Latest</text>
+<text x="154" y="295" fill="#e6edf3">PixelDoll v1.4.42</text>
+<text x="28" y="330"><tspan fill="#7ee787">shilo@github</tspan><tspan fill="#8b949e">:~$ </tspan></text><rect class="cursor" x="192" y="316" width="10" height="19" fill="#e6edf3"/>
+</svg>
