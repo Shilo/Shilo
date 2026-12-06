@@ -2,8 +2,9 @@
 import itertools
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from email.message import Message
-from io import BytesIO
+from io import BytesIO, StringIO
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import URLError
@@ -34,6 +35,7 @@ def repository(name, **fields):
 
 class FeaturedTests(unittest.TestCase):
     def setUp(self):
+        self.enterContext(redirect_stdout(StringIO()))
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         root = Path(folder.name)
