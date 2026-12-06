@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Pixilate</title>
+  <rect width="800" height="450" fill="#161b22"/>
+  <svg x="64" y="166" width="149" height="119" viewBox="0 0 5 4" preserveAspectRatio="xMinYMid meet"><path fill="#7ee787" shape-rendering="crispEdges" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1z"/></svg>
+  <text x="229" y="189" fill="#8b949e" font-size="33"
+        font-family="Consolas, Liberation Mono, monospace">shilo.github.io</text>
+  <g fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="78" font-weight="700">
+    <text x="229" y="284" textLength="279" lengthAdjust="spacingAndGlyphs">Pixilate</text>
+  </g>
+  <rect x="520" y="228" width="11" height="58" fill="#f0b46c"/>
+  <path fill="#30363d" d="M0 442h800v8H0z"/>
+  <path fill="#f0b46c" d="M0 442h288v8H0z"/>
+  <path fill="#7ee787" d="M288 442h72v8h-72z"/>
+</svg>

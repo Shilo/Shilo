@@ -10,13 +10,14 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from build_header import replace_block
+from featured_thumbnail import render as render_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
 README = ROOT / "README.md"
 IMAGE_DIR = Path("assets/featured")
 IMAGE_LIMIT = 1_000_000
-CACHE_NAME = re.compile(r"[0-9a-f]{16}-[0-9a-f]{16}\.(?:png|jpg|gif)")
+CACHE_NAME = re.compile(r"[0-9a-f]{16}-(?:[0-9a-f]{16}\.(?:png|jpg|gif)|title\.svg)")
 IMAGE_TYPES = {
     "image/png": ("png", (b"\x89PNG\r\n\x1a\n",), b"\x00\x00\x00\x00IEND\xaeB\x60\x82"),
     "image/jpeg": ("jpg", (b"\xff\xd8\xff",), b"\xff\xd9"),
@@ -120,7 +121,7 @@ def image_for(pin, name, downloads):
     directory = ROOT / IMAGE_DIR
     previous = sorted(
         path for path in directory.glob(prefix + "*")
-        if CACHE_NAME.fullmatch(path.name) and path.is_file()
+        if path.suffix != ".svg" and CACHE_NAME.fullmatch(path.name) and path.is_file()
     )
     if cached := next((path for path in previous if path.stem == stem), None):
         return cached.relative_to(ROOT).as_posix(), name + " preview"
@@ -134,6 +135,16 @@ def image_for(pin, name, downloads):
     path = IMAGE_DIR / f"{stem}.{extension}"
     downloads[path] = data
     return path.as_posix(), name + " preview"
+
+
+def title_image(pin, name, downloads):
+    """Generate a 16:9 title card for pins without an available image."""
+    path = IMAGE_DIR / f"{cache_key(pin['id'])}-title.svg"
+    image = render_thumbnail(name, pin["name"], f'{CONFIG["user"].lower()}.github.io')
+    target = ROOT / path
+    if not target.is_file() or target.read_bytes() != image:
+        downloads[path] = image
+    return path.as_posix(), name + " title card"
 
 
 def card(pin, downloads, used_images):
@@ -151,12 +162,11 @@ def card(pin, downloads, used_images):
             destination = homepage.rstrip("/")
     link = f'<a href="{escape(destination)}">'
     lines = ['    <td width="50%" valign="top">']
-    if image := image_for(pin, name, downloads):
-        path, alt = image
-        used_images.add(path)
-        lines.append(f'      {link}<img src="{escape(path)}" alt="{escape(alt)}"></a>')
+    path, alt = image_for(pin, name, downloads) or title_image(pin, name, downloads)
+    used_images.add(path)
+    lines.append(f'      {link}<img src="{escape(path)}" alt="{escape(alt)}"></a>')
     title = f'<b>{link}{escape(name)}</a></b> · <a href="{escape(source)}">Source</a>'
-    lines.append("      " + ("<br>" if image else "") + title)
+    lines.append("      <br>" + title)
     if description := description_for(pin):
         lines.append("      <br>" + escape(description, quote=False))
     lines.append("    </td>")

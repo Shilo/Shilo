@@ -13,7 +13,10 @@ A GitHub Action ([refresh.yml](../.github/workflows/refresh.yml)) runs every Mon
 Featured uses the repo description without URLs, the homepage when set, and the repository for
 Source. [profile.json](../profile.json) holds display names, existing thumbnails, and two description
 exceptions. For a new pin, upload a custom GitHub social preview if you want an image. The refresh
-caches a copy under `assets/featured/`. A pin with no available image still gets a text card.
+caches a copy under `assets/featured/`. A pin with no available image gets a generated
+16:9 terminal-style thumbnail with a pixel emblem derived from the repository
+name, the profile website above the title, and an amber cursor after the last title line.
+The emblem keeps the height of a website label plus a single-line title, even when the title wraps.
 Run **Refresh profile** from the Actions tab to apply a pin change before Monday.
 If the runner cannot read gist counts, the existing intro stays in place and
 the rest of the profile still refreshes. A local run with a GitHub CLI session

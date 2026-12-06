@@ -13,7 +13,8 @@ I work across the front end, back end and game engines, building tools, engine a
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://shilo.github.io/pixellab-backpack">PixelLab Backpack</a></b> · <a href="https://github.com/Shilo/pixellab-backpack">Source</a>
+      <a href="https://shilo.github.io/pixellab-backpack"><img src="assets/featured/efc3e6a0a73a02b2-title.svg" alt="PixelLab Backpack title card"></a>
+      <br><b><a href="https://shilo.github.io/pixellab-backpack">PixelLab Backpack</a></b> · <a href="https://github.com/Shilo/pixellab-backpack">Source</a>
       <br>Keep your PixelLab art packed in one place. Browse, search, play and organize images.
     </td>
     <td width="50%" valign="top">
@@ -29,7 +30,8 @@ I work across the front end, back end and game engines, building tools, engine a
       <br>Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component.
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://shilo.github.io/pixilate">Pixilate</a></b> · <a href="https://github.com/Shilo/pixilate">Source</a>
+      <a href="https://shilo.github.io/pixilate"><img src="assets/featured/c27379122b81ca52-title.svg" alt="Pixilate title card"></a>
+      <br><b><a href="https://shilo.github.io/pixilate">Pixilate</a></b> · <a href="https://github.com/Shilo/pixilate">Source</a>
       <br>Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
     </td>
   </tr>
