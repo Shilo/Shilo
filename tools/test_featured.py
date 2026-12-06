@@ -172,3 +172,16 @@ class FeaturedTests(unittest.TestCase):
         header.assert_called_once_with([], 0)
         releases.assert_called_once_with([])
         apply.assert_not_called()
+
+    def test_gist_api_failure_still_refreshes_featured(self):
+        with (
+            patch.object(github, "public_repos", return_value=[]),
+            patch.object(github, "public_gist_count", side_effect=RuntimeError("forbidden")),
+            patch.object(github, "pinned_items", return_value=[repository("new")]),
+            patch.object(refresh.build_header, "main") as header,
+            patch.object(refresh.update_releases, "main") as releases,
+        ):
+            refresh.main()
+        header.assert_called_once_with([], None)
+        releases.assert_called_once_with([])
+        self.assertIn(">new</a>", self.readme.read_text(encoding="utf-8"))

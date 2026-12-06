@@ -15,6 +15,9 @@ Source. [profile.json](../profile.json) holds display names, existing thumbnails
 exceptions. For a new pin, upload a custom GitHub social preview if you want an image. The refresh
 caches a copy under `assets/featured/`. A pin with no available image still gets a text card.
 Run **Refresh profile** from the Actions tab to apply a pin change before Monday.
+If the runner cannot read gist counts, the existing intro stays in place and
+the rest of the profile still refreshes. A local run with a GitHub CLI session
+that can read the count also updates the intro.
 
 Run locally: `python tools/refresh.py` (uses `GITHUB_TOKEN`, `GH_TOKEN`, or `gh auth token`).
 `python tools/build_header.py --offline` rebuilds the card without network access.

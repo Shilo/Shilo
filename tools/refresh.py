@@ -2,8 +2,8 @@
 
     python tools/refresh.py
 
-Exits non-zero if the repo or gist fetch fails. Pin fetch failures preserve
-Featured so the header and release list can still refresh.
+Exits non-zero if the repository fetch fails. The intro and Featured each
+keep their last render when the optional data they need is unavailable.
 """
 import json
 import sys
@@ -22,9 +22,14 @@ CONFIG = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
 def main():
     try:
         repos = github.public_repos(CONFIG["user"])
-        gists = github.public_gist_count(CONFIG["user"])
     except Exception as e:
         sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
+    try:
+        gists = github.public_gist_count(CONFIG["user"])
+    except Exception as e:
+        gists = None
+        print("::warning::Could not read GitHub gist counts. Kept the previous intro.")
+        print(f"gists: {e!r}")
     featured = None
     try:
         pins = github.pinned_items(CONFIG["user"])
