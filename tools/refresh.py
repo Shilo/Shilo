@@ -1,10 +1,9 @@
-"""Weekly refresh: fetches GitHub once, then rebuilds the header and the release list
-from that same snapshot so they can never disagree.
+"""Weekly refresh: rebuilds the header, release list, and Featured pins.
 
     python tools/refresh.py
 
-Exits non-zero (and changes nothing) if GitHub can't be reached, so the Action
-won't commit a fallback header.
+Exits non-zero if the repo or gist fetch fails. Pin fetch failures preserve
+Featured so the header and release list can still refresh.
 """
 import json
 import sys
@@ -13,6 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_header  # noqa: E402
 import github  # noqa: E402
+import update_featured  # noqa: E402
 import update_releases  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,8 +25,19 @@ def main():
         gists = github.public_gist_count(CONFIG["user"])
     except Exception as e:
         sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
+    featured = None
+    try:
+        pins = github.pinned_items(CONFIG["user"])
+    except Exception as e:
+        print("::warning::Could not read GitHub pins. Kept the previous Featured section.")
+        print(f"featured: {e!r}")
+    else:
+        print(f"featured: received {len(pins)} pins from GitHub")
+        featured = update_featured.prepare(pins)
     build_header.main(repos, gists)
     update_releases.main(repos)
+    if featured is not None:
+        update_featured.apply(featured)
 
 
 if __name__ == "__main__":

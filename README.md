@@ -7,6 +7,7 @@
 I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [70+ repositories](https://github.com/Shilo?tab=repositories) and [200+ gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 <!-- intro:end -->
 
+<!-- featured:start -->
 ### Featured
 
 <table>
@@ -35,6 +36,7 @@ I work across the front end, back end and game engines, building tools, engine a
     </td>
   </tr>
 </table>
+<!-- featured:end -->
 
 ### Tools
 

@@ -246,6 +246,35 @@
     "SD2-Caffeine-Mod": "SD2 Caffeine Mod",
     "bongo-cat-catnip-mod": "Bongo Cat Catnip Mod"
   },
+  "featured": {
+    "media": {
+      "shilo/pixeldoll": {
+        "path": "assets/pixeldoll.jpg",
+        "alt": "PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"
+      },
+      "shilo/pixiful": {
+        "path": "assets/pixiful.png",
+        "alt": "Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"
+      },
+      "shilo/colorfetti": {
+        "path": "assets/colorfetti.jpg",
+        "alt": "Colorfetti recoloring a pixel-art town"
+      },
+      "shilo/pixellab-pip": {
+        "path": "assets/pip.gif",
+        "alt": "Pip, a pixel-art corgi, idling"
+      }
+    },
+    "descriptions": {
+      "shilo/pixeldoll": {
+        "remove_suffix": "Not an official PixelLab app."
+      },
+      "shilo/colorfetti": {
+        "append_to": "Throw your pixels a palette party. Recolor images and animations.",
+        "append": "Colorfetti is a browser-based palette recoloring tool for images, sprites and animated GIFs. Generate a palette from your artwork, choose a preset, or import and edit your own."
+      }
+    }
+  },
   "releases": {
     "limit": 6,
     "exclude": [

@@ -21,18 +21,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Rebuild header and release list from one GitHub snapshot
+      - name: Test Featured rendering
+        run: python -m unittest discover -s tools
+      - name: Rebuild profile from GitHub metadata
         run: python tools/refresh.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
           git add README.md assets/header-dark.svg assets/header-light.svg
+          if [ -d assets/featured ] || [ -n "$(git ls-files -- assets/featured)" ]; then
+            git add -A -- assets/featured ':(exclude,glob)assets/featured/*.tmp'
+          fi
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh profile header and releases"
-          git pull --rebase --autostash || { git rebase --abort; exit 1; }
+          git commit -m "chore: refresh generated profile content"
+          # A newer push may change the inputs. Never replay an old generated snapshot over it.
           git push
       # GitHub disables scheduled workflows after 60 days without repo activity.
       # Re-enabling the workflow resets that timer.

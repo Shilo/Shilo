@@ -90,6 +90,47 @@ def public_gist_count(login):
         after = conn["pageInfo"]["endCursor"]
 
 
+PINS_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    itemShowcase { hasPinnedItems }
+    pinnedItems(first: 6) {
+      totalCount
+      nodes {
+        __typename
+        ... on Repository {
+          id name nameWithOwner description url homepageUrl visibility
+          isDisabled isArchived isFork usesCustomOpenGraphImage openGraphImageUrl
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def pinned_items(login):
+    """Read actual pins in API order, including gists so the snapshot can be checked."""
+    profile = _graphql(PINS_QUERY, {"login": login})["user"]
+    pins = profile["pinnedItems"]
+    nodes = pins["nodes"]
+    count = pins["totalCount"]
+    if type(count) is not int or not isinstance(nodes, list) or count != len(nodes) or count > 6:
+        raise ValueError("incomplete GitHub pin list")
+    if profile["itemShowcase"]["hasPinnedItems"] is not bool(count):
+        raise ValueError("GitHub disagreed on whether the profile has pins")
+    if any(not isinstance(node, dict) or node.get("__typename") not in {"Repository", "Gist"} for node in nodes):
+        raise ValueError("invalid item in GitHub pin list")
+    required = {
+        "id", "name", "nameWithOwner", "description", "url", "homepageUrl",
+        "visibility", "isDisabled", "isArchived", "isFork",
+        "usesCustomOpenGraphImage", "openGraphImageUrl",
+    }
+    if any(node["__typename"] == "Repository" and required - node.keys() for node in nodes):
+        raise ValueError("incomplete repository in GitHub pin list")
+    return nodes
+
+
 def latest_releases(repos, exclude=()):
     """Repos that have a release, newest release first."""
     rows = [r for r in repos if r["latestRelease"] and r["name"] not in exclude]
