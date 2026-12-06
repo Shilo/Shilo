@@ -115,4 +115,5 @@ I work across the front end, back end and game engines, building tools, engine a
 
 </details>
 
-<sub>If something here saves you an afternoon, I did my job. The release list refreshes weekly ([how](tools/README.md)).</sub>
+<sub>If something here helps you sleep better at night, I did my job.<br>
+The release list updates weekly.</sub>
