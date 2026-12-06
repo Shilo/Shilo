@@ -13,26 +13,24 @@ I work across the front end, back end and game engines, building tools, engine a
 <table>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://shilo.github.io/pixellab-backpack">PixelLab Backpack</a></b> · <a href="https://github.com/Shilo/pixellab-backpack">Source</a>
+      <br>Keep your PixelLab art packed in one place. Browse, search, play and organize images.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://pixeldoll.app"><img src="assets/pixeldoll.jpg" alt="PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"></a>
       <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a>
       <br>Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
       <br><b><a href="https://pixiful.app">Pixiful</a></b> · <a href="https://github.com/Shilo/pixiful">Source</a>
       <br>Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://shilo.github.io/colorfetti"><img src="assets/colorfetti.jpg" alt="Colorfetti recoloring a pixel-art town"></a>
-      <br><b><a href="https://shilo.github.io/colorfetti">Colorfetti</a></b> · <a href="https://github.com/Shilo/colorfetti">Source</a>
-      <br>Throw your pixels a palette party. Recolor images and animations. Colorfetti is a browser-based palette recoloring tool for images, sprites and animated GIFs. Generate a palette from your artwork, choose a preset, or import and edit your own.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
-      <br><b><a href="https://github.com/Shilo/pixellab-pip">PixelLab Pip</a></b> · <a href="https://github.com/Shilo/pixellab-pip">Source</a>
-      <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.
+      <b><a href="https://shilo.github.io/pixilate">Pixilate</a></b> · <a href="https://github.com/Shilo/pixilate">Source</a>
+      <br>Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
     </td>
   </tr>
 </table>
