@@ -23,6 +23,6 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="141" y="241" fill="#1f2328">Node.js · React · jQuery · Express · .NET</text>
 <text x="141" y="268" fill="#1f2328">Angular · Flutter · Svelte · Electron · Ionic</text>
 <text x="28" y="295" fill="#9a5b13" font-weight="700">Latest</text>
-<text x="141" y="295" fill="#1f2328">PixelDoll v1.4.42</text>
+<text x="141" y="295" fill="#1f2328">PixelDoll v2.0.71</text>
 <text x="28" y="330"><tspan fill="#1a7f37">Shilo@GitHub</tspan><tspan fill="#656d76">:~$ </tspan><tspan class="cursor" fill="#1f2328">█</tspan></text>
 </svg>

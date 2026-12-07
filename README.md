@@ -56,7 +56,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 **Recently shipped:**
 <!-- releases:start -->
-[Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [PixelDoll v1.4.42](https://github.com/Shilo/PixelDoll/releases/tag/v1.4.42) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
+[PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
 <!-- releases:end -->
 
 <!-- skills:start -->
