@@ -1,0 +1,105 @@
+{
+  "_comment": "Rules for picking projects and gists. Names, descriptions, links, stars and releases come from GitHub; only exceptions live here.",
+  "names": {
+    "_comment": "Display-name exceptions. Otherwise the name is the repo README's first heading, then the slug in Title Case.",
+    "SD2-Caffeine-Mod": "SD2 Caffeine Mod",
+    "mimic": "Mimic",
+    "bongo-cat-catnip-mod": "Bongo Cat Catnip Mod",
+    "unity-dark-mode": "Unity Dark Mode"
+  },
+  "words": {
+    "_comment": "Casing for words in names built from slugs and gist file names.",
+    "vscode": "VS Code", "ui": "UI", "api": "API", "fps": "FPS", "2d": "2D", "3d": "3D",
+    "js": "JS", "ai": "AI", "gd": "GD", "npc": "NPC", "pwa": "PWA", "rg": "RG", "uiimage": "UIImage"
+  },
+  "third_party_hosts": [
+    "github.com", "store.steampowered.com", "ionicframework.com", "www.sfml-dev.org", "download.microsoft.com"
+  ],
+  "exclude_repos": ["Shilo"],
+  "featured": {
+    "_comment": "Featured shows the first four pinned repositories. Pin order on your GitHub profile is the order here.",
+    "count": 4,
+    "media": {
+      "shilo/pixeldoll": {
+        "path": "assets/pixeldoll.jpg",
+        "alt": "PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"
+      },
+      "shilo/pixiful": {
+        "path": "assets/pixiful.png",
+        "alt": "Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"
+      },
+      "shilo/colorfetti": {
+        "path": "assets/colorfetti.jpg",
+        "alt": "Colorfetti recoloring a pixel-art town"
+      },
+      "shilo/pixellab-pip": {
+        "path": "assets/pip.gif",
+        "alt": "Pip, a pixel-art corgi, idling"
+      }
+    }
+  },
+  "descriptions": {
+    "_comment": "Edits applied to a live GitHub description, keyed by owner/repo in lower case.",
+    "shilo/pixeldoll": {
+      "remove_suffix": "Not an official PixelLab app."
+    },
+    "shilo/colorfetti": {
+      "append_to": "Throw your pixels a palette party. Recolor images and animations.",
+      "append": "Colorfetti is a browser-based palette recoloring tool for images, sprites and animated GIFs. Generate a palette from your artwork, choose a preset, or import and edit your own."
+    }
+  },
+  "categories": {
+    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos, archived repos and repos without a description are skipped. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects.",
+    "groups": [
+      {
+        "title": "Tools",
+        "open": true,
+        "topics": ["web-app", "image-editor", "asset-browser"],
+        "repos": []
+      },
+      {
+        "title": "Libraries",
+        "open": true,
+        "topics": ["i18n", "css-framework", "library"],
+        "repos": ["bronze-ui"]
+      },
+      {
+        "title": "Godot and Unity add-ons",
+        "topics": ["godot-addon", "godot-plugin", "unity-editor", "unitypackage"],
+        "repos": ["tyle-map-editor", "unidote", "unity-fullscreen-play"]
+      },
+      {
+        "title": "Claude Code plugins",
+        "topics": ["claude", "claude-code"],
+        "repos": ["claude-loves-shelly", "godot-deep-review"]
+      },
+      {
+        "title": "Apps and games",
+        "topics": ["web-game", "browser-game", "puzzle-game", "planner"],
+        "repos": []
+      },
+      {
+        "title": "Mods",
+        "topics": ["mod"],
+        "repos": []
+      }
+    ],
+    "limit": 8
+  },
+  "releases": {
+    "limit": 6,
+    "max_age_days": 90
+  },
+  "gists": {
+    "_comment": "Top gists: the most starred, plus the newest one from the last fresh_days. Forks and gists without a description are skipped.",
+    "top": 3,
+    "more": 8,
+    "fresh_days": 60,
+    "include": [],
+    "exclude": [],
+    "titles": {
+      "2e064b7010ec172af89404ba0af34854": "Claude Code Notify",
+      "9afb6f95250e9329a23da8cb50cd70a5": "Run Instance Grid"
+    }
+  }
+}

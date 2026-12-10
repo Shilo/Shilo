@@ -1,0 +1,142 @@
+{
+  "_comment": "Self-reported skills. GitHub can't see 25 years of work, so these stay hand-written. Order each list most-used first.",
+  "summary": "<b>Skills</b>: {languages} languages · {game_engines} game engines · {rest} frameworks and tools",
+  "groups": [
+    {
+      "title": "Languages",
+      "list": "languages"
+    },
+    {
+      "title": "Game engines",
+      "list": "game_engines"
+    },
+    {
+      "title": "Game frameworks",
+      "list": "game_frameworks"
+    },
+    {
+      "title": "Front end",
+      "list": "front_end"
+    },
+    {
+      "title": "Back end and data",
+      "list": "back_end"
+    },
+    {
+      "title": "Mobile and desktop",
+      "list": "mobile_desktop"
+    },
+    {
+      "title": "Tools",
+      "list": "tools"
+    }
+  ],
+  "lists": {
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "HTML/CSS",
+      "SQL",
+      "Python",
+      "Bash",
+      "Java",
+      "C#",
+      "C++",
+      "PowerShell",
+      "C",
+      "PHP",
+      "Go",
+      "Kotlin",
+      "Lua",
+      "Ruby",
+      "Dart",
+      "Swift",
+      "VB.NET",
+      "Perl",
+      "GDScript",
+      "Delphi",
+      "Scratch",
+      "Luau",
+      "Visual Basic 6",
+      "Objective-C",
+      "GLSL",
+      "HLSL",
+      "Batch",
+      "GML",
+      "ActionScript",
+      "AppleScript",
+      "AutoHotkey",
+      "BASIC",
+      "Objective-C++",
+      "Godot Shading Language",
+      "DarkBASIC"
+    ],
+    "game_engines": [
+      "Unity",
+      "Godot",
+      "Roblox Studio",
+      "GameMaker",
+      "RPG Maker",
+      "Cocos Creator",
+      "Construct",
+      "GameSalad",
+      "Torque 2D"
+    ],
+    "game_frameworks": [
+      "Three.js",
+      "OpenGL ES",
+      "PixiJS",
+      "Phaser",
+      "libGDX",
+      "Cocos2d",
+      "Matter.js",
+      "XNA",
+      "Photon",
+      "Kaboom.js",
+      "Harmony",
+      "Starling",
+      "Sparrow"
+    ],
+    "front_end": [
+      "React",
+      "jQuery",
+      "Tailwind CSS",
+      "Angular",
+      "Bootstrap",
+      "Redux",
+      "Material UI",
+      "Svelte",
+      "SvelteKit",
+      "Adobe Flash",
+      "Adobe Flex"
+    ],
+    "back_end": [
+      "Node.js",
+      "MongoDB",
+      "Express",
+      ".NET",
+      "FastAPI",
+      "WordPress",
+      "Socket.IO",
+      "discord.py"
+    ],
+    "mobile_desktop": [
+      "Flutter",
+      "Electron",
+      "Ionic",
+      "Tauri",
+      "Cordova",
+      "Capacitor",
+      "Jetpack Compose",
+      "Adobe AIR"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "Vite",
+      "Playwright",
+      "Vitest",
+      "Jekyll"
+    ]
+  }
+}

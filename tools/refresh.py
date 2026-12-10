@@ -1,49 +1,71 @@
-"""Weekly refresh: rebuilds the header, release list, and Featured pins.
+"""Rebuilds every generated file from GitHub and the data/ files.
 
-    python tools/refresh.py
+    python tools/refresh.py            # fetch from GitHub, then render
+    python tools/refresh.py --offline  # render from generated/github.json, no network
 
-Exits non-zero if the repository fetch fails. The intro and Featured each
-keep their last render when the optional data they need is unavailable.
+Writes README.md, assets/header-*.svg, assets/featured/ and generated/github.json,
+each only when its content changed. Exits non-zero if the profile or repositories
+can't be fetched; pins and gists fall back to the last snapshot instead.
 """
-import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_header  # noqa: E402
 import github  # noqa: E402
+import render  # noqa: E402
 import update_featured  # noqa: E402
-import update_releases  # noqa: E402
+from content import ROOT, SHOWCASE, USER  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
+README = ROOT / "README.md"
 
 
-def main():
-    try:
-        repos = github.public_repos(CONFIG["user"])
-    except Exception as e:
-        sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
-    try:
-        gists = github.public_gist_count(CONFIG["user"])
-    except Exception as e:
-        gists = None
-        print("::warning::Could not read GitHub gist counts. Kept the previous intro.")
-        print(f"gists: {e!r}")
-    featured = None
-    try:
-        pins = github.pinned_items(CONFIG["user"])
-    except Exception as e:
-        print("::warning::Could not read GitHub pins. Kept the previous Featured section.")
-        print(f"featured: {e!r}")
+def write_if_changed(path, content):
+    if path.exists() and path.read_text(encoding="utf-8") == content:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8", newline="\n")
+    print(f"wrote {path.relative_to(ROOT).as_posix()}")
+    return True
+
+
+def check_names(snapshot):
+    """Flag display-name exceptions for repos that no longer exist (renamed or deleted)."""
+    names = {r["name"] for r in snapshot["repos"]}
+    for key in SHOWCASE["names"]:
+        if not key.startswith("_") and key not in names:
+            print(f"::warning::data/showcase.json names: no public repo called {key!r}")
+    for group in SHOWCASE["categories"]["groups"]:
+        for key in group["repos"]:
+            if key not in names:
+                print(f"::warning::data/showcase.json category {group['title']!r}: no public repo called {key!r}")
+
+
+def main(argv=()):
+    if "--offline" in argv:
+        snapshot = github.load_snapshot()
+        if snapshot is None:
+            sys.exit("refresh: no generated/github.json yet; run once online")
     else:
-        print(f"featured: received {len(pins)} pins from GitHub")
-        featured = update_featured.prepare(pins)
-    build_header.main(repos, gists)
-    update_releases.main(repos)
-    if featured is not None:
-        update_featured.apply(featured)
+        try:
+            snapshot = github.fetch_snapshot(USER)
+        except Exception as e:
+            sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
+    check_names(snapshot)
+    today = render.today_utc()
+    by_name = {r["name"]: r for r in snapshot["repos"]}
+    featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"])
+    text = render.readme(snapshot, featured[0], today)
+    svgs = build_header.render(render.counts(snapshot, today))
+
+    # Everything rendered without errors: now write.
+    if "--offline" not in argv:
+        github.save_snapshot(snapshot)
+    update_featured.commit_images(*featured[1:])
+    for theme, svg in svgs.items():
+        write_if_changed(ROOT / "assets" / f"header-{theme}.svg", svg)
+    write_if_changed(README, text)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

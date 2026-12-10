@@ -1,0 +1,35 @@
+{
+  "_comment": "Earlier work. 'what' and 'with' are yours; the Shared column is counted from GitHub. {gists:WORD} counts gists in the period whose description or language mentions WORD, rounded to 10. Years after the last period get an automatic row.",
+  "periods": [
+    {
+      "from": 2023,
+      "to": 2025,
+      "what": "Godot multiplayer and editor plugins, about {gists:Godot} Godot gists (editor tools, touch input, shaders)",
+      "with": "Godot, GDScript, C#"
+    },
+    {
+      "from": 2022,
+      "to": 2022,
+      "what": "Roblox game systems, Swift helpers for macOS and iOS, Android tooling",
+      "with": "Lua, Swift, Kotlin, Java"
+    },
+    {
+      "from": 2018,
+      "to": 2020,
+      "what": "The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests",
+      "with": "Unity, Ionic, Cordova, React, Construct"
+    },
+    {
+      "from": 2015,
+      "to": 2017,
+      "what": "Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot",
+      "with": "C#, C++, Node.js, GameMaker, libGDX"
+    },
+    {
+      "from": 2011,
+      "to": 2014,
+      "what": "iOS tools and about {gists:Objective-C} Objective-C gists, mostly extensions for the Sparrow game framework",
+      "with": "Objective-C, Node.js"
+    }
+  ]
+}

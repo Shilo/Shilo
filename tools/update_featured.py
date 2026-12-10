@@ -1,20 +1,19 @@
-"""Render up to four public repository pins and cache approved thumbnails."""
+"""Featured: cards for the first public repository pins, with cached thumbnails.
+
+build() is pure apart from reading cached images; commit_images() writes and prunes them.
+"""
 import hashlib
-import json
 import re
 from html import escape
 from http.client import HTTPException
 from pathlib import Path
 from urllib.error import URLError
-from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from build_header import replace_block
+from content import SHOWCASE, USER, clean_description, display_name, https_url, tidy_link
 from featured_thumbnail import render as render_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
-README = ROOT / "README.md"
 IMAGE_DIR = Path("assets/featured")
 IMAGE_LIMIT = 1_000_000
 CACHE_NAME = re.compile(r"[0-9a-f]{16}-(?:[0-9a-f]{16}\.(?:png|jpg|gif)|title\.svg)")
@@ -23,28 +22,11 @@ IMAGE_TYPES = {
     "image/jpeg": ("jpg", (b"\xff\xd8\xff",), b"\xff\xd9"),
     "image/gif": ("gif", (b"GIF87a", b"GIF89a"), b";"),
 }
-DESCRIPTION_URL = re.compile(r"<https?://[^\s<>]+>|https?://[^\s<>]+")
 
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
-
-
-def https_url(value, host=None):
-    if not isinstance(value, str) or any(ord(c) < 32 or c.isspace() or c in "\\<>" for c in value):
-        return None
-    try:
-        parts = urlsplit(value)
-        if (
-            parts.scheme == "https" and parts.hostname
-            and parts.username is None and parts.password is None
-            and (host is None or (parts.hostname == host and parts.port in (None, 443)))
-        ):
-            return value
-    except ValueError:
-        pass
-    return None
 
 
 def pin_cards(pins):
@@ -53,38 +35,11 @@ def pin_cards(pins):
         if pin["__typename"] == "Repository"
         and pin["visibility"] == "PUBLIC"
         and not pin["isDisabled"]
-    ][:4]
+    ][:SHOWCASE["featured"]["count"]]
 
 
 def description_for(pin):
-    text = pin["description"] or ""
-
-    def sentence_end(match):
-        before = text[:match.start()].rstrip()
-        token = match[0]
-        body = token.rstrip(".!?")
-        suffix = token[len(body):] if before and before[-1] not in ".!?" else ""
-        closers = ""
-        if not body.startswith("<"):
-            while body and body[-1] in ")]":
-                close = body[-1]
-                opening = "(" if close == ")" else "["
-                if body.count(close) <= body.count(opening) or before.count(opening) <= before.count(close):
-                    break
-                closers = close + closers
-                body = body[:-1]
-        return closers + suffix
-
-    cleaned = " ".join(DESCRIPTION_URL.sub(sentence_end, text).split())
-    cleaned = re.sub(r"\(\s*\)|\[\s*\]", "", cleaned)
-    cleaned = re.sub(r"\s+([,.!?\)\]])", r"\1", " ".join(cleaned.split()))
-    override = CONFIG["featured"]["descriptions"].get(pin["nameWithOwner"].casefold(), {})
-    if suffix := override.get("remove_suffix"):
-        if cleaned.endswith(" " + suffix) or cleaned == suffix:
-            cleaned = cleaned.removesuffix(suffix).rstrip()
-    if cleaned == override.get("append_to"):
-        cleaned += " " + override["append"]
-    return cleaned
+    return clean_description(pin["description"], pin["nameWithOwner"])
 
 
 def download_image(url):
@@ -107,7 +62,7 @@ def cache_key(value):
 
 
 def image_for(pin, name, downloads):
-    media = CONFIG["featured"]["media"].get(pin["nameWithOwner"].casefold())
+    media = SHOWCASE["featured"]["media"].get(pin["nameWithOwner"].casefold())
     if media and (ROOT / media["path"]).is_file():
         return media["path"], media["alt"]
     if not pin["usesCustomOpenGraphImage"]:
@@ -137,32 +92,33 @@ def image_for(pin, name, downloads):
     return path.as_posix(), name + " preview"
 
 
-def title_image(pin, name, downloads):
+def site_label(profile):
+    """The address printed on generated thumbnails: the profile website, else the GitHub profile."""
+    site = https_url((profile or {}).get("websiteUrl") or "")
+    return site.split("://", 1)[1].rstrip("/") if site else f"github.com/{USER}"
+
+
+def title_image(pin, name, downloads, site):
     """Generate a 16:9 title card for pins without an available image."""
     path = IMAGE_DIR / f"{cache_key(pin['id'])}-title.svg"
-    image = render_thumbnail(name, pin["name"], f'{CONFIG["user"].lower()}.github.io')
+    image = render_thumbnail(name, pin["name"], site)
     target = ROOT / path
     if not target.is_file() or target.read_bytes() != image:
         downloads[path] = image
     return path.as_posix(), name + " title card"
 
 
-def card(pin, downloads, used_images):
-    owner, _, repo = pin["nameWithOwner"].partition("/")
-    user = CONFIG["user"].casefold()
-    name = CONFIG["names"].get(repo, pin["name"]) if owner.casefold() == user else pin["nameWithOwner"]
+def card(pin, downloads, used_images, repos_by_name, site):
+    owner = pin["nameWithOwner"].partition("/")[0]
+    name = display_name(pin["name"], repos_by_name) if owner.casefold() == USER.casefold() else pin["nameWithOwner"]
     source = https_url(pin["url"], "github.com")
     if source is None:
         raise ValueError("invalid repository URL in GitHub pin list")
     homepage = https_url(pin["homepageUrl"])
-    destination = homepage or source
-    if homepage:
-        parts = urlsplit(homepage)
-        if not (parts.query or parts.fragment) and (parts.path == "/" or parts.hostname == f"{user}.github.io"):
-            destination = homepage.rstrip("/")
+    destination = tidy_link(homepage) if homepage else source
     link = f'<a href="{escape(destination)}">'
     lines = ['    <td width="50%" valign="top">']
-    path, alt = image_for(pin, name, downloads) or title_image(pin, name, downloads)
+    path, alt = image_for(pin, name, downloads) or title_image(pin, name, downloads, site)
     used_images.add(path)
     lines.append(f'      {link}<img src="{escape(path)}" alt="{escape(alt)}"></a>')
     title = f'<b>{link}{escape(name)}</a></b> · <a href="{escape(source)}">Source</a>'
@@ -173,34 +129,24 @@ def card(pin, downloads, used_images):
     return "\n".join(lines)
 
 
-def prepare(pins):
-    """Validate the README and prepare everything before writing generated files."""
-    text = README.read_text(encoding="utf-8")
-    for marker in ("<!-- featured:start -->", "<!-- featured:end -->"):
-        if marker not in text.splitlines():
-            raise ValueError(f"README.md must contain {marker} on its own line")
-    replace_block(text, "featured", "")
+def build(pins, repos_by_name=None, profile=None):
+    """Returns (markdown block, images to write, image paths in use). Raises ValueError on bad pins."""
     downloads, used_images = {}, set()
-    cards = [card(pin, downloads, used_images) for pin in pin_cards(pins)]
+    site = site_label(profile)
+    cards = [card(pin, downloads, used_images, repos_by_name or {}, site) for pin in pin_cards(pins)]
     if not cards:
         return "", downloads, used_images
     rows = ["  <tr>\n" + "\n".join(cards[i:i + 2]) + "\n  </tr>" for i in range(0, len(cards), 2)]
     return "### Featured\n\n<table>\n" + "\n".join(rows) + "\n</table>", downloads, used_images
 
 
-def apply(prepared):
-    block, downloads, used_images = prepared
-    text = README.read_text(encoding="utf-8")
-    updated = replace_block(text, "featured", block)
+def commit_images(downloads, used_images):
     for path, data in downloads.items():
         target = ROOT / path
         target.parent.mkdir(parents=True, exist_ok=True)
         temporary = target.with_suffix(".tmp")
         temporary.write_bytes(data)
         temporary.replace(target)
-    if updated != text:
-        README.write_text(updated, encoding="utf-8", newline="\n")
     for path in (ROOT / IMAGE_DIR).glob("*"):
         if CACHE_NAME.fullmatch(path.name) and path.relative_to(ROOT).as_posix() not in used_images:
             path.unlink()
-    print("featured: README updated" if updated != text else "featured: no README changes")

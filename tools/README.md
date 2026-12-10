@@ -1,27 +1,74 @@
-# How this profile updates itself
+# How this profile builds itself
 
-A GitHub Action ([refresh.yml](../.github/workflows/refresh.yml)) runs every Monday (and on demand from the Actions tab):
+`README.md` and `assets/header-*.svg` are generated. Don't edit them by hand: the next refresh overwrites them.
 
-1. `refresh.py` fetches public repos, the gist count, and ordered profile pins from GitHub.
-2. `build_header.py` redraws the terminal card (`assets/header-*.svg`) from [profile.json](../profile.json),
-   filling the `Latest` row from GitHub, and regenerates the Skills list in the README.
-3. `update_releases.py` rewrites the "Recently shipped" line between the `releases` markers.
-4. `update_featured.py` rewrites Featured from the first four public repository pins. Reorder the
-   GitHub pins to change the cards. Gists are skipped, and an empty set of repository pins hides the section.
-5. If anything changed, the bot commits it.
+## What you edit
 
-Featured uses the repo description without URLs, the homepage when set, and the repository for
-Source. [profile.json](../profile.json) holds display names, existing thumbnails, and two description
-exceptions. For a new pin, upload a custom GitHub social preview if you want an image. The refresh
-caches a copy under `assets/featured/`. A pin with no available image gets a generated
-16:9 terminal-style thumbnail with a pixel emblem derived from the repository
-name, the profile website above the title, and an amber cursor after the last title line.
-The emblem keeps the height of a website label plus a single-line title, even when the title wraps.
-Run **Refresh profile** from the Actions tab to apply a pin change before Monday.
-If the runner cannot read gist counts, the existing intro stays in place and
-the rest of the profile still refreshes. A local run with a GitHub CLI session
-that can read the count also updates the intro.
+| You want to change | Edit |
+|---|---|
+| Featured cards and their order | Your **GitHub pins**. The first four pinned repos are Featured, in pin order |
+| A project's name, description, link or topics | The **repo itself** on GitHub: description, website, topics, README heading |
+| Intro prose, section order, footer | [templates/README.md](../templates/README.md) |
+| Header card rows, work line, tagline | [data/identity.json](../data/identity.json) |
+| Skills lists | [data/skills.json](../data/skills.json) |
+| Project categories, name exceptions, gist picks, thumbnails | [data/showcase.json](../data/showcase.json) |
+| Timeline rows | [data/history.json](../data/history.json) |
 
-Run locally: `python tools/refresh.py` (uses `GITHUB_TOKEN`, `GH_TOKEN`, or `gh auth token`).
-`python tools/build_header.py --offline` rebuilds the card without network access.
-`python tools/preview.py` renders the README with GitHub's Markdown API into `_preview.html`.
+Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile within a minute.
+
+## Where each section comes from
+
+- **Header card:** rows from `identity.json`.
+  - `{years}` is counted from `coding_since`.
+  - `{languages}` is the size of the Skills language list.
+  - `{repos}`, `{gists}` and `{stars}` are counted on GitHub and rounded down (`228` → `200+`).
+- **Intro:** the template's prose, filled with the same counts. The first year comes from your oldest repo or gist.
+- **Featured:** your first four repository pins.
+  - Name: an exception in `showcase.json` names, else the repo README's first heading, else the slug in Title Case.
+  - Image: a curated image in `showcase.json` media, else the repo's custom social preview (cached under `assets/featured/`), else a generated title card.
+- **Recently shipped:** each repo's latest release from the last 90 days, newest first.
+- **Tools, Libraries and More projects:** the categories in `showcase.json`.
+  - A repo joins the first category whose topics or explicit `repos` list match it.
+  - Featured, archived and undescribed repos are skipped.
+  - Sorted by stars, then newest.
+  - Categories marked `open` get their own heading. The rest sit under "More projects".
+  - To add a project, give it a matching topic on GitHub.
+- **Gists:** the most starred gists, plus your newest from the last 60 days.
+  - Titles come from the first file name; `titles` in `showcase.json` overrides one.
+  - "More gists" lists the next ones and a per-language count.
+- **Skills:** `skills.json`.
+- **Timeline:** your rows from `history.json`.
+  - The Shared column counts repos and gists created in each period.
+  - `{gists:WORD}` counts matching gists, rounded to 10.
+  - Years after your last row get an automatic row built from your repos.
+
+## The refresh
+
+[refresh.yml](../.github/workflows/refresh.yml) runs:
+
+- daily
+- on pushes to the inputs
+- from the Actions tab
+- on a `repository_dispatch` of type `refresh-profile`
+
+A release workflow in another repo can call `gh api repos/Shilo/Shilo/dispatches -f event_type=refresh-profile`. That needs a token with access to this repo.
+
+1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus all public gists. It saves the result to `generated/github.json`, leaving out volatile fields so unchanged data means no commit.
+2. `render.py` builds the README from the template, the data files and that snapshot. `build_header.py` draws the card, and `update_featured.py` builds the cards.
+3. The bot commits only when something changed. After 50 quiet days it makes an empty commit, so GitHub doesn't pause the schedule.
+
+**Gist stars:** the Actions token can't read gists through GraphQL. Without help, the refresh reads them through REST, which has no stars, and keeps the star counts from the last snapshot. For live stars, add a repository secret `PROFILE_TOKEN`: a classic personal access token with **no scopes** (public data only).
+
+**If GitHub is down:** a failed profile or repo fetch changes nothing. A failed pin or gist fetch reuses the last snapshot.
+
+## Local commands
+
+```sh
+python tools/refresh.py            # fetch and rebuild (GITHUB_TOKEN, GH_TOKEN, or `gh auth token`)
+python tools/refresh.py --offline  # rebuild from generated/github.json, no network
+python tools/preview.py            # render with GitHub's Markdown API into _preview.html
+python -m unittest discover -s tools
+python tools/build_thumbnails.py   # re-crop screenshots from ../assets-src (needs Pillow)
+```
+
+`generated/github.json` is also a clean, machine-readable record of your public work that other projects can read, such as the portfolio site, from `https://raw.githubusercontent.com/Shilo/Shilo/main/generated/github.json`.

@@ -12,7 +12,6 @@ from unittest.mock import patch
 from urllib.error import URLError
 
 import github
-import refresh
 import update_featured as featured
 from featured_thumbnail import emblem, render, title_layout
 
@@ -43,13 +42,16 @@ class FeaturedTests(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         root = Path(folder.name)
         self.readme = root / "README.md"
-        self.original = "# Profile\n\n<!-- featured:start -->\nold\n<!-- featured:end -->\n\n### Tools\nKeep this.\n"
-        self.readme.write_text(self.original, encoding="utf-8")
         self.images = root / featured.IMAGE_DIR
-        for target, value in (("ROOT", root), ("README", self.readme)):
-            patcher = patch.object(featured, target, value)
-            patcher.start()
-            self.addCleanup(patcher.stop)
+        patcher = patch.object(featured, "ROOT", root)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def apply(self, built):
+        """What refresh.py does with a build: write images, then the README."""
+        block, downloads, used = built
+        featured.commit_images(downloads, used)
+        self.readme.write_text(block, encoding="utf-8")
 
     def test_cap_and_pin_order(self):
         pins = [repository(name) for name in "abcdef"]
@@ -65,27 +67,19 @@ class FeaturedTests(unittest.TestCase):
             repository("fork", isFork=True),
             repository("org-repo", nameWithOwner="other/org-repo", url="https://github.com/other/org-repo"),
         ]
-        block, _, _ = featured.prepare(pins)
-        self.assertIn(">archive</a>", block)
-        self.assertIn(">fork</a>", block)
+        block, _, _ = featured.build(pins)
+        self.assertIn(">Archive</a>", block)
+        self.assertIn(">Fork</a>", block)
         self.assertIn(">other/org-repo</a>", block)
         self.assertNotIn("secret", block)
         self.assertNotIn("disabled", block)
 
-    def test_empty_replaces_only_featured(self):
-        featured.apply(featured.prepare([]))
-        self.assertEqual(self.readme.read_text(encoding="utf-8"), self.original.replace("old\n", "\n"))
-
-    def test_invalid_markers_rejected_before_image_requests(self):
-        self.readme.write_text(self.original.replace("<!-- featured:end -->", "broken"), encoding="utf-8")
-        with patch.object(featured, "download_image") as fetch, self.assertRaises(ValueError):
-            featured.prepare([repository("new")])
-        fetch.assert_not_called()
+    def test_no_repository_pins_hide_the_section(self):
+        self.assertEqual(featured.build([{"__typename": "Gist", "name": "abc"}])[0], "")
 
     def test_invalid_source_rejected(self):
         with self.assertRaises(ValueError):
-            featured.prepare([repository("new", url="https://different.example/new")])
-        self.assertEqual(self.readme.read_text(encoding="utf-8"), self.original)
+            featured.build([repository("new", url="https://different.example/new")])
 
     def test_description_preserves_text_and_escapes_html(self):
         pin = repository(
@@ -93,7 +87,7 @@ class FeaturedTests(unittest.TestCase):
             description="Make <b>art</b> & test it at https://example.com/demo. See <https://example.com/docs>.",
             homepageUrl="javascript:alert(1)",
         )
-        text, _, _ = featured.prepare([pin])
+        text, _, _ = featured.build([pin])
         self.assertIn("Make &lt;b&gt;art&lt;/b&gt; &amp; test it at. See.", text)
         self.assertNotIn("https://example.com", text)
         self.assertNotIn("javascript:", text)
@@ -107,7 +101,7 @@ class FeaturedTests(unittest.TestCase):
 
     def test_url_stripping_preserves_balanced_brackets(self):
         pin = repository("unknown", description="Read (see https://example.com/path) or [docs https://example.com/A_(B)].")
-        self.assertEqual(featured.description_for(pin), "Read (see) or [docs].")
+        self.assertEqual(featured.description_for(pin), "Read or [docs].")
         pin["description"] = "An editor (https://example.com/)."
         self.assertEqual(featured.description_for(pin), "An editor.")
 
@@ -115,19 +109,19 @@ class FeaturedTests(unittest.TestCase):
         image_url = "https://repository-images.githubusercontent.com/1/original"
         pin = repository("new", usesCustomOpenGraphImage=True, openGraphImageUrl=image_url)
         with patch.object(featured, "download_image", return_value=("png", b"test")) as fetch:
-            featured.apply(featured.prepare([pin]))
-            featured.apply(featured.prepare([pin]))
+            self.apply(featured.build([pin]))
+            self.apply(featured.build([pin]))
         fetch.assert_called_once_with(image_url)
         cached = next(self.images.iterdir())
         self.assertIn(cached.name, self.readme.read_text(encoding="utf-8"))
         changed_pin = dict(pin, openGraphImageUrl=image_url + "-replacement")
         with patch.object(featured, "download_image", side_effect=URLError("test timeout")):
-            featured.apply(featured.prepare([changed_pin]))
+            self.apply(featured.build([changed_pin]))
         self.assertTrue(cached.is_file())
         self.assertIn(cached.name, self.readme.read_text(encoding="utf-8"))
         unrelated = self.images / "README.txt"
         unrelated.write_text("keep", encoding="utf-8")
-        featured.apply(featured.prepare([dict(pin, usesCustomOpenGraphImage=False)]))
+        self.apply(featured.build([dict(pin, usesCustomOpenGraphImage=False)]))
         self.assertFalse(cached.exists())
         self.assertTrue(unrelated.is_file())
 
@@ -137,7 +131,7 @@ class FeaturedTests(unittest.TestCase):
                 repository("default", openGraphImageUrl="https://opengraph.githubassets.com/default"),
                 repository("unsafe", openGraphImageUrl="https://example.com/image", usesCustomOpenGraphImage=True),
             ):
-                text, _, _ = featured.prepare([pin])
+                text, _, _ = featured.build([pin])
                 self.assertIn("-title.svg", text)
         fetch.assert_not_called()
 
@@ -146,7 +140,7 @@ class FeaturedTests(unittest.TestCase):
         curated.parent.mkdir()
         curated.write_bytes(b"curated")
         pin = repository("PixelLab-Backpack-&-a-very-long-name")
-        prepared = featured.prepare([pin, repository("pixiful")])
+        prepared = featured.build([pin, repository("pixiful")])
         block, writes, _ = prepared
         self.assertEqual(block.count("<img "), 2)
         self.assertIn('src="assets/pixiful.png"', block)
@@ -155,14 +149,14 @@ class FeaturedTests(unittest.TestCase):
         self.assertEqual((svg.attrib["width"], svg.attrib["height"]), ("800", "450"))
         self.assertIn(b"&amp;", image)
         self.assertEqual(len(svg.findall(".//{http://www.w3.org/2000/svg}g/{http://www.w3.org/2000/svg}text")), 2)
-        featured.apply(prepared)
+        self.apply(prepared)
         self.assertTrue((self.readme.parent / path).is_file())
-        self.assertEqual(featured.prepare([repository("pixiful"), pin])[1], {})
+        self.assertEqual(featured.build([repository("pixiful"), pin])[1], {})
         renamed = dict(pin, name="Renamed", usesCustomOpenGraphImage=True,
                        openGraphImageUrl="https://repository-images.githubusercontent.com/1/preview")
         with patch.object(featured, "download_image", side_effect=URLError("test timeout")):
-            self.assertIn(b"Renamed", featured.prepare([renamed])[1][path])
-        featured.apply(featured.prepare([repository("pixiful")]))
+            self.assertIn(b"Renamed", featured.build([renamed])[1][path])
+        self.apply(featured.build([repository("pixiful")]))
         self.assertFalse((self.readme.parent / path).exists())
 
     def test_thumbnail_title_emblem_and_cursor_geometry(self):
@@ -240,36 +234,20 @@ class FeaturedTests(unittest.TestCase):
     def test_pin_response_validation(self):
         for total, nodes in ((1, []), (2, [repository("one"), None]), (1, [{"__typename": "Repository"}]), (0, [])):
             user = {"itemShowcase": {"hasPinnedItems": True}, "pinnedItems": {"totalCount": total, "nodes": nodes}}
-            with patch.object(github, "_graphql", return_value={"user": user}):
-                with self.assertRaises(ValueError):
-                    github.pinned_items("Shilo")
+            with self.assertRaises(ValueError):
+                github.validate_pins(user)
         user = {"itemShowcase": {"hasPinnedItems": False}, "pinnedItems": {"totalCount": 0, "nodes": []}}
-        with patch.object(github, "_graphql", return_value={"user": user}):
-            self.assertEqual(github.pinned_items("Shilo"), [])
+        self.assertEqual(github.validate_pins(user), [])
 
-    def test_pin_api_failure_preserves_featured_and_allows_other_updates(self):
-        with (
-            patch.object(github, "public_repos", return_value=[]),
-            patch.object(github, "public_gist_count", return_value=0),
-            patch.object(github, "pinned_items", side_effect=RuntimeError("offline")),
-            patch.object(refresh.build_header, "main") as header,
-            patch.object(refresh.update_releases, "main") as releases,
-            patch.object(featured, "apply") as apply,
-        ):
-            refresh.main()
-        header.assert_called_once_with([], 0)
-        releases.assert_called_once_with([])
-        apply.assert_not_called()
+    def test_default_social_image_is_dropped_from_snapshot(self):
+        pin = repository("a", openGraphImageUrl="https://opengraph.githubassets.com/abc/Shilo/a")
+        self.assertIsNone(github._pin(pin)["openGraphImageUrl"])
+        self.assertEqual(github._pin(pin)["__typename"], "Repository")
 
-    def test_gist_api_failure_still_refreshes_featured(self):
-        with (
-            patch.object(github, "public_repos", return_value=[]),
-            patch.object(github, "public_gist_count", side_effect=RuntimeError("forbidden")),
-            patch.object(github, "pinned_items", return_value=[repository("new")]),
-            patch.object(refresh.build_header, "main") as header,
-            patch.object(refresh.update_releases, "main") as releases,
-        ):
-            refresh.main()
-        header.assert_called_once_with([], None)
-        releases.assert_called_once_with([])
-        self.assertIn(">new</a>", self.readme.read_text(encoding="utf-8"))
+    def test_thumbnail_site_label(self):
+        self.assertEqual(featured.site_label({"websiteUrl": None}), "github.com/Shilo")
+        self.assertEqual(featured.site_label({"websiteUrl": "https://example.dev/"}), "example.dev")
+
+
+if __name__ == "__main__":
+    unittest.main()

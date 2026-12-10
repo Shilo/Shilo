@@ -1,0 +1,5432 @@
+{
+ "profile": {
+  "login": "Shilo",
+  "name": "Shilo",
+  "bio": "Just your friendly neighborhood Programmer-man.",
+  "company": null,
+  "websiteUrl": null,
+  "location": null,
+  "createdAt": "2010-12-27T19:47:32Z"
+ },
+ "pins": [
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOVS0m7Q",
+   "name": "PixelDoll",
+   "nameWithOwner": "Shilo/PixelDoll",
+   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
+   "url": "https://github.com/Shilo/PixelDoll",
+   "homepageUrl": "https://pixeldoll.app/",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  },
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOWFlkzw",
+   "name": "pixiful",
+   "nameWithOwner": "Shilo/pixiful",
+   "description": "Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
+   "url": "https://github.com/Shilo/pixiful",
+   "homepageUrl": "https://pixiful.app/",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  },
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOU_E0Cw",
+   "name": "colorfetti",
+   "nameWithOwner": "Shilo/colorfetti",
+   "description": "Throw your pixels a palette party. Recolor images and animations.",
+   "url": "https://github.com/Shilo/colorfetti",
+   "homepageUrl": "https://shilo.github.io/colorfetti/",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  },
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOTC0Wdw",
+   "name": "pixellab-pip",
+   "nameWithOwner": "Shilo/pixellab-pip",
+   "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.",
+   "url": "https://github.com/Shilo/pixellab-pip",
+   "homepageUrl": "",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  },
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOVS4B_w",
+   "name": "pixilate",
+   "nameWithOwner": "Shilo/pixilate",
+   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
+   "url": "https://github.com/Shilo/pixilate",
+   "homepageUrl": "https://shilo.github.io/pixilate/",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  },
+  {
+   "__typename": "Repository",
+   "id": "R_kgDOVS4q-A",
+   "name": "pixellab-backpack",
+   "nameWithOwner": "Shilo/pixellab-backpack",
+   "description": "Keep your PixelLab art packed in one place. Browse, search, play and organize images.",
+   "url": "https://github.com/Shilo/pixellab-backpack",
+   "homepageUrl": "https://shilo.github.io/pixellab-backpack/",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": false,
+   "openGraphImageUrl": null
+  }
+ ],
+ "repos": [
+  {
+   "name": "AutoHotkey-Scripts",
+   "description": "Various useful AutoHotkey scripts and applications.",
+   "url": "https://github.com/Shilo/AutoHotkey-Scripts",
+   "homepage": "",
+   "stars": 6,
+   "archived": false,
+   "created": "2018-06-16T07:24:07Z",
+   "language": "AutoHotkey",
+   "topics": [],
+   "release": null,
+   "heading": "AutoHotkey Scripts"
+  },
+  {
+   "name": "BetterDiscord-Accord-Plugin",
+   "description": "A BetterDiscord plugin that brings harmony to Discord by seamlessly integrating necessary and helpful features. ",
+   "url": "https://github.com/Shilo/BetterDiscord-Accord-Plugin",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2017-12-27T00:41:28Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": "BetterDiscord Accord Plugin"
+  },
+  {
+   "name": "bongo-cat-bingo",
+   "description": "Bongo Cat companion app for Bingo-style item collection.",
+   "url": "https://github.com/Shilo/bongo-cat-bingo",
+   "homepage": "https://shilo.github.io/bongo-cat-bingo/",
+   "stars": 0,
+   "archived": false,
+   "created": "2025-10-13T05:40:44Z",
+   "language": null,
+   "topics": [
+    "bingo",
+    "bongo-cat",
+    "web"
+   ],
+   "release": null,
+   "heading": "bongo-cat-bingo"
+  },
+  {
+   "name": "bongo-cat-catnip-mod",
+   "description": "Catnip-infused mod that brings out Bongo Cat's zoomies and purrs. Includes quality of life features and fixes. Free, safe, and no cheats.",
+   "url": "https://github.com/Shilo/bongo-cat-catnip-mod",
+   "homepage": "https://store.steampowered.com/app/3419430/Bongo_Cat/",
+   "stars": 0,
+   "archived": false,
+   "created": "2025-11-13T07:33:09Z",
+   "language": "Batchfile",
+   "topics": [
+    "2d",
+    "bongo-cat",
+    "casual",
+    "cat",
+    "clicker",
+    "doorstop",
+    "free",
+    "harmony",
+    "idle",
+    "mod",
+    "steam",
+    "unity",
+    "windows"
+   ],
+   "release": null,
+   "heading": "[Bongo Cat Catnip Mod →](https://github.com/Shilo/bongo-cat-catnip-mod/)"
+  },
+  {
+   "name": "bronze-ui",
+   "description": "A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.",
+   "url": "https://github.com/Shilo/bronze-ui",
+   "homepage": "https://shilo.github.io/bronze-ui/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-10-23T16:39:49Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": {
+    "tag": "v0.3.16",
+    "published": "2026-11-27T15:44:29Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16"
+   },
+   "heading": "Bronze UI"
+  },
+  {
+   "name": "claude-loves-shelly",
+   "description": "Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.",
+   "url": "https://github.com/Shilo/claude-loves-shelly",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-04-03T07:47:16Z",
+   "language": "Shell",
+   "topics": [],
+   "release": null,
+   "heading": "Claude Loves Shelly"
+  },
+  {
+   "name": "claude-plugins",
+   "description": "Plugin marketplace for Claude Code.",
+   "url": "https://github.com/Shilo/claude-plugins",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-04-03T13:25:00Z",
+   "language": null,
+   "topics": [
+    "claude",
+    "marketplace",
+    "plugin"
+   ],
+   "release": null,
+   "heading": "Shilo Claude Plugins"
+  },
+  {
+   "name": "colorfetti",
+   "description": "Throw your pixels a palette party. Recolor images and animations.",
+   "url": "https://github.com/Shilo/colorfetti",
+   "homepage": "https://shilo.github.io/colorfetti/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-10-07T05:51:33Z",
+   "language": "HTML",
+   "topics": [
+    "1-bit",
+    "color-palette",
+    "color-quantization",
+    "game-assets",
+    "gamedev",
+    "gif",
+    "image-converter",
+    "image-processing",
+    "palette",
+    "palette-editor",
+    "palette-generator",
+    "pixel-art",
+    "png",
+    "recoloring",
+    "sprites",
+    "svelte",
+    "vite",
+    "web-app"
+   ],
+   "release": null,
+   "heading": "Colorfetti"
+  },
+  {
+   "name": "Construct3-CubeyMultiplayerPlatformer",
+   "description": "A basic multiplayer platformer built in Construct 3. https://www.construct.net",
+   "url": "https://github.com/Shilo/Construct3-CubeyMultiplayerPlatformer",
+   "homepage": "https://shilo.github.io/Construct3-CubeyMultiplayerPlatformer/",
+   "stars": 2,
+   "archived": false,
+   "created": "2019-02-02T23:15:20Z",
+   "language": null,
+   "topics": [],
+   "release": {
+    "tag": "1.0",
+    "published": "2019-02-02T23:41:34Z",
+    "url": "https://github.com/Shilo/Construct3-CubeyMultiplayerPlatformer/releases/tag/1.0"
+   },
+   "heading": null
+  },
+  {
+   "name": "CordovaWindowsPluginGenerator",
+   "description": "Cordova Windows Plugin Generator and Example. (Created by Microsoft)",
+   "url": "https://github.com/Shilo/CordovaWindowsPluginGenerator",
+   "homepage": "http://download.microsoft.com/download/5/B/4/5B433693-63A4-4509-A6F5-17A892A7D59E/PluginSourceAndApp.zip",
+   "stars": 0,
+   "archived": false,
+   "created": "2016-05-18T09:27:39Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": "CordovaWindowsPluginGenerator"
+  },
+  {
+   "name": "CrowBot",
+   "description": "An IRC bot, code-named CrowBot, to track Crowfall's Kickstarter and official website. Written in Node.js.",
+   "url": "https://github.com/Shilo/CrowBot",
+   "homepage": "",
+   "stars": 4,
+   "archived": false,
+   "created": "2015-03-23T15:05:42Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": "CrowBot"
+  },
+  {
+   "name": "Crushberry-Smoothie-Plugin",
+   "description": "RPG Maker VX Ace Plugin (Script) for Crushberry Spectrumdon game.",
+   "url": "https://github.com/Shilo/Crushberry-Smoothie-Plugin",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-02-29T20:15:55Z",
+   "language": "Ruby",
+   "topics": [],
+   "release": null,
+   "heading": "Crushberry-Smoothie-Plugin"
+  },
+  {
+   "name": "Dawn-Bringer-Discord-AI-Bot",
+   "description": "Survivor, I am here to help! As your Dawn Bringer, I have seen what this world can throw at us—infected, mad scientists, and everything in between. Need answers? Strategy? Just want to chat? Let us go—no challenge is too great when we face it together.",
+   "url": "https://github.com/Shilo/Dawn-Bringer-Discord-AI-Bot",
+   "homepage": "https://rgai.up.railway.app/",
+   "stars": 0,
+   "archived": false,
+   "created": "2025-12-27T18:03:50Z",
+   "language": "Python",
+   "topics": [],
+   "release": null,
+   "heading": "Dawn Bringer Discord AI Bot"
+  },
+  {
+   "name": "discord-gif-paste",
+   "description": "Automatically paste GIF URLs as actual animated GIFs in Discord — even in servers that revoke the Embed Links permission.",
+   "url": "https://github.com/Shilo/discord-gif-paste",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-02-05T22:59:33Z",
+   "language": "AutoHotkey",
+   "topics": [
+    "autohotkey",
+    "discord",
+    "gif",
+    "giphy",
+    "tenor"
+   ],
+   "release": {
+    "tag": "1.0",
+    "published": "2026-02-05T23:07:46Z",
+    "url": "https://github.com/Shilo/discord-gif-paste/releases/tag/1.0"
+   },
+   "heading": "DiscordGifPaste"
+  },
+  {
+   "name": "flyout-button",
+   "description": "Reusable Godot 4 addon that provides a compact button control with a directional flyout menu. It is useful for editor toolbars and runtime UI where one visible button should expose several selectable actions. Items support custom textures, editor theme icons, tooltips, shortcuts, and Godot resources through FlyoutButtonItem.",
+   "url": "https://github.com/Shilo/flyout-button",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-05-02T09:39:39Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "Flyout Button"
+  },
+  {
+   "name": "Folder-Names-To-MUGEN",
+   "description": "Automatically convert folder names to MUGEN \"select.def\" file as characters.",
+   "url": "https://github.com/Shilo/Folder-Names-To-MUGEN",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2018-08-02T18:33:45Z",
+   "language": "AutoHotkey",
+   "topics": [],
+   "release": {
+    "tag": "1.0",
+    "published": "2018-08-02T18:38:09Z",
+    "url": "https://github.com/Shilo/Folder-Names-To-MUGEN/releases/tag/1.0"
+   },
+   "heading": null
+  },
+  {
+   "name": "fusion-performance-test",
+   "description": "",
+   "url": "https://github.com/Shilo/fusion-performance-test",
+   "homepage": "https://shilo.github.io/fusion-performance-test/",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-05-20T19:38:11Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "GD2JS",
+   "description": "\"Godot To JavaScript\" (GD2JS) is a lightweight wrapper that enables seamless two-way communication between Godot game engine and JavaScript. It provides a simple and efficient way to trigger events and exchange data between the two environments.",
+   "url": "https://github.com/Shilo/GD2JS",
+   "homepage": "https://shilo.github.io/GD2JS/",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-03-04T22:12:46Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "GD2JS"
+  },
+  {
+   "name": "goblox",
+   "description": "",
+   "url": "https://github.com/Shilo/goblox",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-06-09T02:14:42Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "Godot-3-Web-Virtual-Keyboard",
+   "description": "",
+   "url": "https://github.com/Shilo/Godot-3-Web-Virtual-Keyboard",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-03-10T02:24:14Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "Godot-Benchmark",
+   "description": "Various tests to analyze performance.",
+   "url": "https://github.com/Shilo/Godot-Benchmark",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-02-24T05:58:38Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "Godot Benchmark"
+  },
+  {
+   "name": "godot-deep-review",
+   "description": "Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)",
+   "url": "https://github.com/Shilo/godot-deep-review",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-10-28T19:53:07Z",
+   "language": null,
+   "topics": [],
+   "release": null,
+   "heading": "Godot Deep Review"
+  },
+  {
+   "name": "godot-fps-tester",
+   "description": "Godot 4 test app for Frame Rate and Vertical Sync.",
+   "url": "https://github.com/Shilo/godot-fps-tester",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2024-10-13T23:21:01Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": {
+    "tag": "1.0",
+    "published": "2024-10-13T23:42:45Z",
+    "url": "https://github.com/Shilo/godot-fps-tester/releases/tag/1.0"
+   },
+   "heading": "Godot FPS Tester"
+  },
+  {
+   "name": "godot-platformer-npc-movement",
+   "description": "Test project to showcase various NPC movements.",
+   "url": "https://github.com/Shilo/godot-platformer-npc-movement",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-03-23T09:48:09Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "godot-platformer-npc-movement"
+  },
+  {
+   "name": "godot-warpgrid",
+   "description": "Geometry Wars inspired prototype Grid in Godot.",
+   "url": "https://github.com/Shilo/godot-warpgrid",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-04-18T16:58:05Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "GodotAiNavigationTest",
+   "description": "",
+   "url": "https://github.com/Shilo/GodotAiNavigationTest",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-03-17T05:15:04Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "GodotAiNavigationTest"
+  },
+  {
+   "name": "GodotMultiplayerPasswordExample",
+   "description": "Multiplayer example on how to connect and authenticate clients with server password. Ejemplo multijugador sobre cómo conectar y autenticar clientes con la contraseña del servidor.",
+   "url": "https://github.com/Shilo/GodotMultiplayerPasswordExample",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2024-03-17T02:20:43Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "Godot Multiplayer Password Example"
+  },
+  {
+   "name": "Ionic-2-Blank-App",
+   "description": "Ionic 2 blank project template.",
+   "url": "https://github.com/Shilo/Ionic-2-Blank-App",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2016-10-12T14:03:53Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": "Ionic-2-Blank-App"
+  },
+  {
+   "name": "Ionic-2-Hello-World",
+   "description": "Ionic 2 blank project with additions.",
+   "url": "https://github.com/Shilo/Ionic-2-Hello-World",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2016-10-07T12:01:08Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": "Ionic-2-Hello-World"
+  },
+  {
+   "name": "Ionic2Alarm",
+   "description": "Basic alarm app built in Ionic 2.",
+   "url": "https://github.com/Shilo/Ionic2Alarm",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2016-07-26T21:57:22Z",
+   "language": null,
+   "topics": [],
+   "release": null,
+   "heading": "Ionic2Alarm"
+  },
+  {
+   "name": "IonicVibrateTest",
+   "description": "Ionic 4 app to test vibration.",
+   "url": "https://github.com/Shilo/IonicVibrateTest",
+   "homepage": "https://ionicframework.com/",
+   "stars": 0,
+   "archived": false,
+   "created": "2019-01-10T15:31:57Z",
+   "language": "TypeScript",
+   "topics": [],
+   "release": {
+    "tag": "0.0.1",
+    "published": "2019-01-10T15:36:39Z",
+    "url": "https://github.com/Shilo/IonicVibrateTest/releases/tag/0.0.1"
+   },
+   "heading": null
+  },
+  {
+   "name": "JKey",
+   "description": "An OS X status bar application that will input the keystroke \"j\" when you click on the corresponding status bar item. Note: The application can only be quit via \"Activity Monitor\".",
+   "url": "https://github.com/Shilo/JKey",
+   "homepage": "",
+   "stars": 2,
+   "archived": false,
+   "created": "2015-02-01T11:27:44Z",
+   "language": "Objective-C",
+   "topics": [],
+   "release": null,
+   "heading": "JKey"
+  },
+  {
+   "name": "LibGDX-Pong-Game",
+   "description": "Pong Game created with libGDX and Box2D",
+   "url": "https://github.com/Shilo/LibGDX-Pong-Game",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2015-12-09T02:58:52Z",
+   "language": "HTML",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "mimic",
+   "description": "Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.",
+   "url": "https://github.com/Shilo/mimic",
+   "homepage": "https://shilo.github.io/mimic/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-06-02T09:02:58Z",
+   "language": "GDScript",
+   "topics": [
+    "client",
+    "enet",
+    "game-development",
+    "gdscript",
+    "godot",
+    "godot-4",
+    "godot-addon",
+    "godot-engine",
+    "multiplayer",
+    "multiplayer-synchronizer",
+    "netcode",
+    "networking",
+    "online-game",
+    "replication",
+    "rpc",
+    "server",
+    "synchronization",
+    "tcp",
+    "udp",
+    "websocket"
+   ],
+   "release": null,
+   "heading": "<img src=\"brand/icon/mimic.png\" alt=\"Mimic icon\" width=\"40\"> Mimic Multiplayer"
+  },
+  {
+   "name": "multi-server-test",
+   "description": "One-project Godot 4.6 spike proving a small online-world topology.",
+   "url": "https://github.com/Shilo/multi-server-test",
+   "homepage": "https://virtucade.xyz/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-06-06T02:45:05Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "Minimal Godot 4 Three-Role Multiplayer Spike"
+  },
+  {
+   "name": "NeoCade-Theme",
+   "description": "NeoCade is a Godot 4.6 UI Theme addon for polished, accessible, arcade-inspired Control styling. It is designed as a drop-in theme resource for game runtime UI, optional Godot Editor use, and all six Godot export targets: Windows, macOS, Linux, iOS, Android, and Web.",
+   "url": "https://github.com/Shilo/NeoCade-Theme",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-05-04T18:22:33Z",
+   "language": "HTML",
+   "topics": [
+    "accessibility",
+    "arcade",
+    "controls",
+    "cross-platform",
+    "game-ui",
+    "godot",
+    "godot-4",
+    "godot-4-6",
+    "godot-addon",
+    "godot-engine",
+    "godot-theme",
+    "gui",
+    "mobile",
+    "neon",
+    "open-source",
+    "theme",
+    "ui-theme",
+    "user-interface",
+    "wcag",
+    "web-export"
+   ],
+   "release": null,
+   "heading": "NeoCade Theme"
+  },
+  {
+   "name": "NodeJS-Chat-System",
+   "description": "Javascript chat system using NodeJS.",
+   "url": "https://github.com/Shilo/NodeJS-Chat-System",
+   "homepage": "",
+   "stars": 3,
+   "archived": false,
+   "created": "2011-02-03T04:44:24Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "pack-rat",
+   "description": "Your helpful little companion to fetch, stash, and mount your cheesy content. PackRat is a lightweight Godot addon that downloads, verifies, caches, and mounts DLC/content packs at runtime. Use it for worlds, mods, patches, skins, episodes, asset bundles, or standalone downloadable files.",
+   "url": "https://github.com/Shilo/pack-rat",
+   "homepage": "https://shilo.github.io/pack-rat/",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-06-11T14:15:54Z",
+   "language": "GDScript",
+   "topics": [
+    "addon",
+    "asset-bundles",
+    "content-packs",
+    "dlc",
+    "download-manager",
+    "game-modding",
+    "gdscript",
+    "godot",
+    "godot-addon",
+    "godot-engine",
+    "godot-plugin",
+    "godot4",
+    "modding",
+    "pck",
+    "pck-files",
+    "plugin",
+    "resource-pack",
+    "resource-packs",
+    "runtime-loading",
+    "web-export"
+   ],
+   "release": {
+    "tag": "v1.0.3",
+    "published": "2026-06-16T14:17:51Z",
+    "url": "https://github.com/Shilo/pack-rat/releases/tag/v1.0.3"
+   },
+   "heading": "PackRat"
+  },
+  {
+   "name": "PentaTile",
+   "description": "Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.",
+   "url": "https://github.com/Shilo/PentaTile",
+   "homepage": "https://shilo.github.io/PentaTile/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-04-24T16:16:37Z",
+   "language": "GDScript",
+   "topics": [
+    "2d",
+    "autotile",
+    "autotiling",
+    "blob-tiles",
+    "dual-grid",
+    "gamedev",
+    "gdscript",
+    "godot",
+    "godot-addon",
+    "godot-plugin",
+    "godot4",
+    "pixellab",
+    "tetra",
+    "tetra-tiles",
+    "tilemap",
+    "tileset",
+    "tilesetter",
+    "wang-tiles"
+   ],
+   "release": {
+    "tag": "v0.2.0",
+    "published": "2026-04-29T20:04:55Z",
+    "url": "https://github.com/Shilo/PentaTile/releases/tag/v0.2.0"
+   },
+   "heading": "<img src=\"brand/penta_tile_icon.png\" width=\"32\" alt=\"PentaTile Icon\"> PentaTile"
+  },
+  {
+   "name": "PixelDoll",
+   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
+   "url": "https://github.com/Shilo/PixelDoll",
+   "homepage": "https://pixeldoll.app/",
+   "stars": 50,
+   "archived": false,
+   "created": "2026-10-21T23:11:17Z",
+   "language": "TypeScript",
+   "topics": [
+    "2d-animation",
+    "ai-art",
+    "aseprite",
+    "character-creator",
+    "character-customization",
+    "game-assets",
+    "game-development",
+    "gamedev",
+    "generative-ai",
+    "godot",
+    "paperdoll",
+    "phaser",
+    "pixel-art",
+    "pixel-art-generator",
+    "pixellab",
+    "sprite-generator",
+    "spritesheet",
+    "svelte",
+    "typescript",
+    "unity"
+   ],
+   "release": {
+    "tag": "v2.0.71",
+    "published": "2026-12-07T15:25:23Z",
+    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71"
+   },
+   "heading": "PixelDoll"
+  },
+  {
+   "name": "pixellab-backpack",
+   "description": "Keep your PixelLab art packed in one place. Browse, search, play and organize images.",
+   "url": "https://github.com/Shilo/pixellab-backpack",
+   "homepage": "https://shilo.github.io/pixellab-backpack/",
+   "stars": 3,
+   "archived": false,
+   "created": "2026-10-22T00:59:08Z",
+   "language": "TypeScript",
+   "topics": [
+    "2d",
+    "ai-art",
+    "asset-browser",
+    "client-side",
+    "gallery",
+    "game-assets",
+    "gamedev",
+    "generative-ai",
+    "indexeddb",
+    "indiedev",
+    "pixel-art",
+    "pixellab",
+    "privacy-first",
+    "sprite-animation",
+    "sprites",
+    "svelte",
+    "tileset",
+    "typescript",
+    "vite",
+    "web-app"
+   ],
+   "release": null,
+   "heading": "PixelLab Backpack"
+  },
+  {
+   "name": "pixellab-pip",
+   "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.",
+   "url": "https://github.com/Shilo/pixellab-pip",
+   "homepage": "",
+   "stars": 49,
+   "archived": false,
+   "created": "2026-06-23T11:48:40Z",
+   "language": "Python",
+   "topics": [
+    "agent-plugin",
+    "agent-skills",
+    "ai-agents",
+    "aseprite",
+    "claude-code",
+    "codex-plugin",
+    "cursor-plugin",
+    "game-assets",
+    "game-development",
+    "gemini-cli-extension",
+    "github-copilot",
+    "mcp",
+    "pixel-art",
+    "pixel-art-generator",
+    "pixel-lab",
+    "pixellab",
+    "pixelorama",
+    "rest-api",
+    "sprites",
+    "tilesets"
+   ],
+   "release": {
+    "tag": "v3.3.0",
+    "published": "2026-11-25T08:45:32Z",
+    "url": "https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0"
+   },
+   "heading": "PixelLab Pip"
+  },
+  {
+   "name": "pixiful",
+   "description": "Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
+   "url": "https://github.com/Shilo/pixiful",
+   "homepage": "https://pixiful.app/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-12-03T14:31:27Z",
+   "language": "TypeScript",
+   "topics": [
+    "animation",
+    "browser",
+    "canvas",
+    "drawing",
+    "embeddable",
+    "fast",
+    "gamedev",
+    "gif",
+    "image-editor",
+    "lightweight",
+    "minimal",
+    "pixel-art",
+    "pixel-art-editor",
+    "simple",
+    "sprite-editor",
+    "sprites",
+    "spritesheet",
+    "web-components",
+    "widget",
+    "zero-dependency"
+   ],
+   "release": {
+    "tag": "v0.0.84",
+    "published": "2026-12-04T22:32:02Z",
+    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.0.84"
+   },
+   "heading": "Pixiful"
+  },
+  {
+   "name": "pixilate",
+   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
+   "url": "https://github.com/Shilo/pixilate",
+   "homepage": "https://shilo.github.io/pixilate/",
+   "stars": 4,
+   "archived": false,
+   "created": "2026-10-22T00:42:56Z",
+   "language": "TypeScript",
+   "topics": [
+    "ai-art",
+    "background-removal",
+    "color-palette",
+    "color-quantization",
+    "deterministic",
+    "digital-art",
+    "downscaling",
+    "gamedev",
+    "grid-detection",
+    "image-processing",
+    "javascript",
+    "local-first",
+    "pixel-art",
+    "pixel-art-converter",
+    "pixelation",
+    "privacy",
+    "sprites",
+    "svelte",
+    "vite",
+    "web-app"
+   ],
+   "release": null,
+   "heading": "Pixilate"
+  },
+  {
+   "name": "PixiNet",
+   "description": "Easy Godot multiplayer nodes and tools that work seamlessly with Godot's networking.",
+   "url": "https://github.com/Shilo/PixiNet",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2024-03-14T03:42:25Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "PixiNet"
+  },
+  {
+   "name": "Polygon2DTest",
+   "description": "Godot test project for Wheel of Fortune type gameplay and graphics.",
+   "url": "https://github.com/Shilo/Polygon2DTest",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2024-02-27T15:42:17Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "Polygon2DTest"
+  },
+  {
+   "name": "PolyPet",
+   "description": "Acute-ly polygon pet creator. Procedural 2D generator inspired by Tamagotchi, Peridot, and Geometry Wars. Supports Unity 6.4+ and Godot .NET 4.6+.",
+   "url": "https://github.com/Shilo/PolyPet",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-04-05T14:37:33Z",
+   "language": "C#",
+   "topics": [
+    "2d",
+    "addon",
+    "agnostic",
+    "csharp",
+    "game",
+    "geometry",
+    "godot",
+    "netframework",
+    "peridot",
+    "plugin",
+    "polygon",
+    "procedural-generation",
+    "tamagotchi",
+    "unity",
+    "unitypackage"
+   ],
+   "release": {
+    "tag": "v0.1.4",
+    "published": "2026-04-15T21:18:11Z",
+    "url": "https://github.com/Shilo/PolyPet/releases/tag/v0.1.4"
+   },
+   "heading": "PolyPet"
+  },
+  {
+   "name": "pwa-theme-color-test",
+   "description": "",
+   "url": "https://github.com/Shilo/pwa-theme-color-test",
+   "homepage": "https://shilo.github.io/pwa-theme-color-test/",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-03-03T09:45:47Z",
+   "language": "HTML",
+   "topics": [],
+   "release": null,
+   "heading": "PWA Theme Color Test"
+  },
+  {
+   "name": "rg-backpack-planner",
+   "description": "Plan and share Backpack Tech builds for Run! Goddess. https://rgbp.app https://shilo.github.io/rg-backpack-planner",
+   "url": "https://github.com/Shilo/rg-backpack-planner",
+   "homepage": "http://rgbp.app/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-01-21T08:46:09Z",
+   "language": "Svelte",
+   "topics": [
+    "game",
+    "planner",
+    "run-goddess",
+    "svelte",
+    "vite",
+    "webapp"
+   ],
+   "release": null,
+   "heading": "Backpack Planner"
+  },
+  {
+   "name": "rg-wz361-discord-redirect",
+   "description": "Simple GitHub Pages redirect for 🔫RG War Zone 361 Discord server.",
+   "url": "https://github.com/Shilo/rg-wz361-discord-redirect",
+   "homepage": "http://wz361.xyz/",
+   "stars": 0,
+   "archived": false,
+   "created": "2025-12-12T08:50:38Z",
+   "language": "HTML",
+   "topics": [],
+   "release": null,
+   "heading": "rg-wz361-discord-redirect"
+  },
+  {
+   "name": "SD2-Caffeine-Mod",
+   "description": "A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.",
+   "url": "https://github.com/Shilo/SD2-Caffeine-Mod",
+   "homepage": "http://caffeinemod.com",
+   "stars": 4,
+   "archived": true,
+   "created": "2020-08-26T11:40:07Z",
+   "language": null,
+   "topics": [
+    "caffeine",
+    "caffeine-mod",
+    "clicker",
+    "csharp",
+    "dungeon",
+    "fph",
+    "free",
+    "game",
+    "idle",
+    "incremental",
+    "leaderboard",
+    "mod",
+    "qol",
+    "sd",
+    "sd2",
+    "soda",
+    "soda-dungeon",
+    "soda-dungeon-2",
+    "steam",
+    "unity"
+   ],
+   "release": {
+    "tag": "v1.0.6.3-pre-release-3",
+    "published": "2020-11-19T18:57:21Z",
+    "url": "https://github.com/Shilo/SD2-Caffeine-Mod/releases/tag/v1.0.6.3-pre-release-3"
+   },
+   "heading": "SD2 - Caffeine Mod [Steam / Windows / Mac OS X]"
+  },
+  {
+   "name": "SD2-Suggestions",
+   "description": "Soda Dungeon 2 unofficial crowdstormed suggestions for features and bug fixes.",
+   "url": "https://github.com/Shilo/SD2-Suggestions",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2020-10-30T01:26:45Z",
+   "language": null,
+   "topics": [],
+   "release": null,
+   "heading": "Soda Dungeon 2 Suggestions"
+  },
+  {
+   "name": "ServerDetailsEditor",
+   "description": "",
+   "url": "https://github.com/Shilo/ServerDetailsEditor",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2017-11-29T15:03:22Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": "ServerDetailsEditor"
+  },
+  {
+   "name": "SFMLTiledTest",
+   "description": "SFML tiled map test for Retropaint.",
+   "url": "https://github.com/Shilo/SFMLTiledTest",
+   "homepage": "https://www.sfml-dev.org/",
+   "stars": 1,
+   "archived": false,
+   "created": "2020-08-16T22:37:24Z",
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "sfml",
+    "tmx"
+   ],
+   "release": {
+    "tag": "1.0",
+    "published": "2020-08-17T09:47:07Z",
+    "url": "https://github.com/Shilo/SFMLTiledTest/releases/tag/1.0"
+   },
+   "heading": "SFMLTiledTest"
+  },
+  {
+   "name": "Shilo",
+   "description": "Profile README",
+   "url": "https://github.com/Shilo/Shilo",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-12-05T14:04:42Z",
+   "language": "Python",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "SimplySay",
+   "description": "Less to read, everything you need.",
+   "url": "https://github.com/Shilo/SimplySay",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-10-29T19:53:05Z",
+   "language": "JavaScript",
+   "topics": [],
+   "release": null,
+   "heading": "SimplySay"
+  },
+  {
+   "name": "SpriteSheetEditor",
+   "description": "Web app to import a sprite sheet, edit the frames and sheet size, and export to a new sprite sheet. (Credit: Created by Shane, THANK YOU!)",
+   "url": "https://github.com/Shilo/SpriteSheetEditor",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2018-02-25T19:41:18Z",
+   "language": "HTML",
+   "topics": [],
+   "release": null,
+   "heading": "SpriteSheetEditor"
+  },
+  {
+   "name": "Terraria-Enchanted-Mirrors",
+   "description": "Terraria mod with various enchanted mirrors. (For tModLoader v0.10.0.2 and Terraria v1.3.5.2)",
+   "url": "https://github.com/Shilo/Terraria-Enchanted-Mirrors",
+   "homepage": "https://github.com/blushiemagic/tModLoader",
+   "stars": 0,
+   "archived": false,
+   "created": "2017-07-02T19:10:36Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": "Terraria Enchanted Mirrors"
+  },
+  {
+   "name": "Terraria-EverCraze-Mod",
+   "description": "Terraria mod with an EverCrazy amount of features. (For tModLoader v0.10.0.2 and Terraria v1.3.5.2)",
+   "url": "https://github.com/Shilo/Terraria-EverCraze-Mod",
+   "homepage": "https://github.com/blushiemagic/tModLoader",
+   "stars": 0,
+   "archived": false,
+   "created": "2017-07-03T02:09:37Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": "Terraria EverCraze Mod"
+  },
+  {
+   "name": "Texture-Universalizer",
+   "description": "Tool to create universal textures for iOS",
+   "url": "https://github.com/Shilo/Texture-Universalizer",
+   "homepage": "",
+   "stars": 3,
+   "archived": false,
+   "created": "2011-05-23T05:47:22Z",
+   "language": "Objective-C",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "toadoku",
+   "description": "Hop into a calmer kind of Sudoku. A frog-themed puzzle game with 100,000 certified puzzles, saved progress and offline play.",
+   "url": "https://github.com/Shilo/toadoku",
+   "homepage": "https://shilo.github.io/toadoku/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-11-02T01:04:16Z",
+   "language": "TypeScript",
+   "topics": [
+    "browser-game",
+    "casual-game",
+    "cozy-game",
+    "frogs",
+    "github-pages",
+    "indexeddb",
+    "logic-game",
+    "mobile-game",
+    "offline",
+    "offline-first",
+    "progressive-web-app",
+    "puzzle-game",
+    "pwa",
+    "sudoku",
+    "sudoku-game",
+    "svelte",
+    "svelte5",
+    "typescript",
+    "vite",
+    "web-game"
+   ],
+   "release": null,
+   "heading": "Toadoku"
+  },
+  {
+   "name": "tyle-map-editor",
+   "description": "Y not map faster?  A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.",
+   "url": "https://github.com/Shilo/tyle-map-editor",
+   "homepage": "",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-05-01T17:43:09Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "<img src=\"icon.png\" width=\"32\" alt=\"Tyle Map Editor Icon\"> Tyle Map Editor"
+  },
+  {
+   "name": "typed-text",
+   "description": "",
+   "url": "https://github.com/Shilo/typed-text",
+   "homepage": "https://shilo.github.io/typed-text/",
+   "stars": 1,
+   "archived": false,
+   "created": "2025-11-11T15:45:43Z",
+   "language": "Svelte",
+   "topics": [
+    "animated-text",
+    "typed-text",
+    "typewriter-effect"
+   ],
+   "release": {
+    "tag": "v1.2",
+    "published": "2025-11-23T09:38:35Z",
+    "url": "https://github.com/Shilo/typed-text/releases/tag/v1.2"
+   },
+   "heading": "TypedText"
+  },
+  {
+   "name": "unidote",
+   "description": "Cure for cross-engine headaches. A minimal C# scaffold with an engine-agnostic core plus Unity and Godot wrappers.",
+   "url": "https://github.com/Shilo/unidote",
+   "homepage": "https://shilo.github.io/unidote/",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-04-15T20:21:32Z",
+   "language": "Shell",
+   "topics": [],
+   "release": {
+    "tag": "v0.1.2",
+    "published": "2026-04-18T10:54:54Z",
+    "url": "https://github.com/Shilo/unidote/releases/tag/v0.1.2"
+   },
+   "heading": "Unidote"
+  },
+  {
+   "name": "Unity-2D-Robot-Boy-Multiplayer",
+   "description": "2D multiplayer physics test created with Unity.",
+   "url": "https://github.com/Shilo/Unity-2D-Robot-Boy-Multiplayer",
+   "homepage": "",
+   "stars": 2,
+   "archived": false,
+   "created": "2016-10-03T18:32:46Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "Unity-3D-Multiplayer-Example",
+   "description": "3D Multiplayer Game build with Unity, based on the following tutorial: https://unity3d.com/learn/tutorials/topics/multiplayer-networking",
+   "url": "https://github.com/Shilo/Unity-3D-Multiplayer-Example",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2016-10-03T18:17:49Z",
+   "language": "C#",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "unity-dark-mode",
+   "description": "Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.",
+   "url": "https://github.com/Shilo/unity-dark-mode",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-04-10T17:31:30Z",
+   "language": "C++",
+   "topics": [
+    "dark-mode",
+    "dark-theme",
+    "theme",
+    "unity",
+    "unity-editor",
+    "windows"
+   ],
+   "release": {
+    "tag": "v0.1",
+    "published": "2026-04-10T19:56:03Z",
+    "url": "https://github.com/Shilo/unity-dark-mode/releases/tag/v0.1"
+   },
+   "heading": "Unity Dark Mode Mod"
+  },
+  {
+   "name": "unity-fullscreen-play",
+   "description": "\"Play Fullscreen\" option to have Game tab fill entire screen while playing. Escape or F11 to exit fullscreen.",
+   "url": "https://github.com/Shilo/unity-fullscreen-play",
+   "homepage": "",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-04-08T14:32:25Z",
+   "language": "C#",
+   "topics": [],
+   "release": {
+    "tag": "v0.6.0",
+    "published": "2026-04-13T23:27:24Z",
+    "url": "https://github.com/Shilo/unity-fullscreen-play/releases/tag/v0.6.0"
+   },
+   "heading": "Unity Fullscreen Play"
+  },
+  {
+   "name": "VirtuCadePrototype",
+   "description": "",
+   "url": "https://github.com/Shilo/VirtuCadePrototype",
+   "homepage": "https://shilo.github.io/VirtuCadePrototype/",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-05-12T16:09:29Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": null
+  },
+  {
+   "name": "VirtuCore",
+   "description": "VirtuCade Shared foundation addon for related Godot plugins, providing reusable scripts, editor plugin base classes, utilities, and common assets used across the Virtu plugin suite.",
+   "url": "https://github.com/Shilo/VirtuCore",
+   "homepage": "",
+   "stars": 0,
+   "archived": false,
+   "created": "2026-05-06T18:10:01Z",
+   "language": "GDScript",
+   "topics": [],
+   "release": null,
+   "heading": "VirtuCore"
+  },
+  {
+   "name": "whisper-i18n",
+   "description": "Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit. https://shilo.github.io/whisper-i18n/demo",
+   "url": "https://github.com/Shilo/whisper-i18n",
+   "homepage": "https://shilo.github.io/whisper-i18n/",
+   "stars": 2,
+   "archived": false,
+   "created": "2026-03-01T15:33:34Z",
+   "language": "JavaScript",
+   "topics": [
+    "angular",
+    "i18n",
+    "internationalization",
+    "javascript",
+    "l10n",
+    "lazy-loading",
+    "lit",
+    "localization",
+    "preact",
+    "react",
+    "solidjs",
+    "svelte",
+    "svelte5",
+    "translation",
+    "translation-editor",
+    "typescript",
+    "vanilla-js",
+    "vue",
+    "web-components"
+   ],
+   "release": {
+    "tag": "v3.0.2",
+    "published": "2026-12-09T12:19:48Z",
+    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2"
+   },
+   "heading": "Whisper i18n 🤫"
+  }
+ ],
+ "gists": [
+  {
+   "id": "003607927ed979b8b5a88f948aaa34dd",
+   "description": "Engine-agnostic virtual joystick for C#: Dynamic, Fixed and Follow types, dead zone, analog strength, single-finger tracking and preview mode. No nodes, no dependencies.",
+   "url": "https://gist.github.com/Shilo/003607927ed979b8b5a88f948aaa34dd",
+   "stars": 0,
+   "fork": false,
+   "created": "2026-11-24T05:05:30Z",
+   "files": [
+    {
+     "name": "VirtualJoystick.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "af19dabd4d438ae8f40516b83cea7b3d",
+   "description": "Web game/app speed modifier. [Use responsibility, dont cheat multiplayer games]",
+   "url": "https://gist.github.com/Shilo/af19dabd4d438ae8f40516b83cea7b3d",
+   "stars": 0,
+   "fork": false,
+   "created": "2026-06-25T08:01:42Z",
+   "files": [
+    {
+     "name": "game_speed_injection.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "9afb6f95250e9329a23da8cb50cd70a5",
+   "description": "Automatically tile multiple Godot \"Run Instances\" windows launched from the editor, making local multiplayer testing easier. (Based on foxssake/netfox)",
+   "url": "https://gist.github.com/Shilo/9afb6f95250e9329a23da8cb50cd70a5",
+   "stars": 0,
+   "fork": false,
+   "created": "2026-05-27T10:36:48Z",
+   "files": [
+    {
+     "name": "run_instance_grid.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "8517464bca255b39c7afa7d323b23037",
+   "description": "Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)",
+   "url": "https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037",
+   "stars": 2,
+   "fork": false,
+   "created": "2026-04-16T06:12:01Z",
+   "files": [
+    {
+     "name": "vscode-markdown-preview-by-default.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "fd27621055966380d3e8912120bd955a",
+   "description": "Claude Code command: generate commit URLs from git remote",
+   "url": "https://gist.github.com/Shilo/fd27621055966380d3e8912120bd955a",
+   "stars": 0,
+   "fork": false,
+   "created": "2026-02-21T02:02:35Z",
+   "files": [
+    {
+     "name": "commit-url.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "2e064b7010ec172af89404ba0af34854",
+   "description": "Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.",
+   "url": "https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854",
+   "stars": 4,
+   "fork": false,
+   "created": "2026-02-19T02:07:44Z",
+   "files": [
+    {
+     "name": "claude_notify.md",
+     "language": "Markdown"
+    },
+    {
+     "name": "notify.ps1",
+     "language": "PowerShell"
+    },
+    {
+     "name": "settings.json",
+     "language": "JSON"
+    }
+   ]
+  },
+  {
+   "id": "9c24129a619344542ef9add15868118e",
+   "description": "VS Code: Run launch.json configs without the debugger toolbar — workaround using background tasks + instant-exit node to keep commands in the launch dropdown without attaching a debugger",
+   "url": "https://gist.github.com/Shilo/9c24129a619344542ef9add15868118e",
+   "stars": 0,
+   "fork": false,
+   "created": "2026-02-17T01:23:35Z",
+   "files": [
+    {
+     "name": "vscode-launch-without-debugger.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "3cb6c9f7a2ac05d1801d2bc34f646e88",
+   "description": "Claude Code status line (for Windows): {progress bar} {context %} | {tokens used/max} | {cost} | {api duration} | {model}",
+   "url": "https://gist.github.com/Shilo/3cb6c9f7a2ac05d1801d2bc34f646e88",
+   "stars": 1,
+   "fork": false,
+   "created": "2026-02-10T06:03:07Z",
+   "files": [
+    {
+     "name": "claude_statusline.md",
+     "language": "Markdown"
+    },
+    {
+     "name": "settings.json",
+     "language": "JSON"
+    },
+    {
+     "name": "statusline.ps1",
+     "language": "PowerShell"
+    }
+   ]
+  },
+  {
+   "id": "0fe7bd8a2b496917f4a88dadc7568c12",
+   "description": "EP12 - The One File to Rule Them All",
+   "url": "https://gist.github.com/Shilo/0fe7bd8a2b496917f4a88dadc7568c12",
+   "stars": 0,
+   "fork": true,
+   "created": "2026-02-04T13:09:01Z",
+   "files": [
+    {
+     "name": "code-editor-rules.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "62e74e920232efabe3d6bf6e3893b99c",
+   "description": "Svelte 5 ref wrapper for universal reactivity. (Not sure if it's useful)",
+   "url": "https://gist.github.com/Shilo/62e74e920232efabe3d6bf6e3893b99c",
+   "stars": 0,
+   "fork": false,
+   "created": "2025-10-22T14:05:47Z",
+   "files": [
+    {
+     "name": "ref.svelte.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "0af20532bb959bbf3d93d61efdccbc4c",
+   "description": "Godot 4 container that automatically sets margins based on touch screen safe area.",
+   "url": "https://gist.github.com/Shilo/0af20532bb959bbf3d93d61efdccbc4c",
+   "stars": 0,
+   "fork": false,
+   "created": "2025-02-09T11:12:40Z",
+   "files": [
+    {
+     "name": "SafeAreaContainer.cs",
+     "language": "C#"
+    },
+    {
+     "name": "safe_area_container.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "cdc948254c4c89a392d5ec75b4dff2a4",
+   "description": "Godot 4 PackedScene extension to get export property value based on property name.",
+   "url": "https://gist.github.com/Shilo/cdc948254c4c89a392d5ec75b4dff2a4",
+   "stars": 0,
+   "fork": false,
+   "created": "2025-01-20T06:37:19Z",
+   "files": [
+    {
+     "name": "PackedSceneExtension.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "30c08aa1c902e1bfc3dc1cd345a29f66",
+   "description": "Godot 4 Trail2D.",
+   "url": "https://gist.github.com/Shilo/30c08aa1c902e1bfc3dc1cd345a29f66",
+   "stars": 1,
+   "fork": false,
+   "created": "2025-01-08T10:14:55Z",
+   "files": [
+    {
+     "name": "trial_2d.gd",
+     "language": "GDScript"
+    },
+    {
+     "name": "x_mouse_trail_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "d63d543e050f8570a4637f9afa0869c8",
+   "description": "Godot 4 Node extension for getting Node2D bounding box based on descendents.",
+   "url": "https://gist.github.com/Shilo/d63d543e050f8570a4637f9afa0869c8",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-28T08:40:54Z",
+   "files": [
+    {
+     "name": "Node2DExtension.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "ebac01e4ef0a3e93d9dae6dffeb164fb",
+   "description": "Godot 4 more advanced version of the `TouchScreenButton` class that allows for more customization and control over the button's behavior.",
+   "url": "https://gist.github.com/Shilo/ebac01e4ef0a3e93d9dae6dffeb164fb",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-24T15:00:46Z",
+   "files": [
+    {
+     "name": "TOLTouchScreenButton.cs",
+     "language": "C#"
+    },
+    {
+     "name": "TOLTouchScreenButton.shader",
+     "language": "GLSL"
+    }
+   ]
+  },
+  {
+   "id": "5bc4cfa9b8910fdec4e6c773704a8c3b",
+   "description": "Godot 4 shader to create icon decorations (bordered and optional circle).",
+   "url": "https://gist.github.com/Shilo/5bc4cfa9b8910fdec4e6c773704a8c3b",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-24T11:37:07Z",
+   "files": [
+    {
+     "name": "icon_decoration.shader",
+     "language": "GLSL"
+    }
+   ]
+  },
+  {
+   "id": "46711a5807e9b28cac2a2029665cd299",
+   "description": "Godot 4 simple canvas item shader to add inner border.",
+   "url": "https://gist.github.com/Shilo/46711a5807e9b28cac2a2029665cd299",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-24T11:09:06Z",
+   "files": [
+    {
+     "name": "inner_border.shader",
+     "language": "GLSL"
+    }
+   ]
+  },
+  {
+   "id": "aeadccfaf26d4a31160291ba553b7a2e",
+   "description": "Godot 4 simple canvas item shader to create a circle mask.",
+   "url": "https://gist.github.com/Shilo/aeadccfaf26d4a31160291ba553b7a2e",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-24T10:29:59Z",
+   "files": [
+    {
+     "name": "bordered_circle_mask.shader",
+     "language": "GLSL"
+    },
+    {
+     "name": "circle_mask.shader",
+     "language": "GLSL"
+    }
+   ]
+  },
+  {
+   "id": "5ab2dc75a9f2eb4a05b95803a4227989",
+   "description": "CollisionPolygon2D editor tool to copy-paste polygon global position",
+   "url": "https://gist.github.com/Shilo/5ab2dc75a9f2eb4a05b95803a4227989",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-09T09:13:49Z",
+   "files": [
+    {
+     "name": "Region.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "7455417ddc05bdd74b186be1f6ce6694",
+   "description": "Godot 4 GodotObject helper methods.",
+   "url": "https://gist.github.com/Shilo/7455417ddc05bdd74b186be1f6ce6694",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-03T18:18:23Z",
+   "files": [
+    {
+     "name": "GodotObjectExtension.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "2ff99de189db1743c000ddbf9954d66f",
+   "description": "Godot 4 various helpful editor tool buttons for development.",
+   "url": "https://gist.github.com/Shilo/2ff99de189db1743c000ddbf9954d66f",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-12-02T08:32:16Z",
+   "files": [
+    {
+     "name": "dev_tool.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "137a2bd13b14f69df1f5a8011f48a710",
+   "description": "Godot 4 VisibleOnScreenEnabler2D subclass that will also hide enable_node to stop rendering also.",
+   "url": "https://gist.github.com/Shilo/137a2bd13b14f69df1f5a8011f48a710",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-26T05:42:16Z",
+   "files": [
+    {
+     "name": "visible_on_screen_activator_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "6a0fc903f79cb75686a1583a5ae7fe28",
+   "description": "Godot 4 tool to screenshot viewport when \"screenshot\" export boolean is pressed.",
+   "url": "https://gist.github.com/Shilo/6a0fc903f79cb75686a1583a5ae7fe28",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-07T09:23:01Z",
+   "files": [
+    {
+     "name": "screenshot_viewport_tool.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "c0274f2b4bcab51d0da514ccf9a476e5",
+   "description": "Godot 4 method to screenshot at resource path viewport with or without transparent background.",
+   "url": "https://gist.github.com/Shilo/c0274f2b4bcab51d0da514ccf9a476e5",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-07T09:02:15Z",
+   "files": [
+    {
+     "name": "screenshot_viewport.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "30f0bb56f5ec6d7fd6705d06be5a7cd9",
+   "description": "FPS counter in Godot 4.",
+   "url": "https://gist.github.com/Shilo/30f0bb56f5ec6d7fd6705d06be5a7cd9",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-07T07:25:41Z",
+   "files": [
+    {
+     "name": "fps_counter.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "925a24772cc867be748cea2f791452ca",
+   "description": "Number formatt method to add thousand separator to number strings.",
+   "url": "https://gist.github.com/Shilo/925a24772cc867be748cea2f791452ca",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-07T07:23:29Z",
+   "files": [
+    {
+     "name": "format_number.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "13bf65846678b88dbc544db8634fe3d0",
+   "description": "Godot 4 shader for 2d fog for ColorRect. Useful for top down games. Note: Use Parallax2D and seamless NoiseTexture2D for best results.",
+   "url": "https://gist.github.com/Shilo/13bf65846678b88dbc544db8634fe3d0",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-11-05T16:57:44Z",
+   "files": [
+    {
+     "name": "fog2d.gdshader",
+     "language": "GDShader"
+    }
+   ]
+  },
+  {
+   "id": "cdc3edc9256dd20f11cd79091c563e71",
+   "description": "Godot toggle button for toggle state icon.",
+   "url": "https://gist.github.com/Shilo/cdc3edc9256dd20f11cd79091c563e71",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-10-05T10:42:40Z",
+   "files": [
+    {
+     "name": "toggle_button.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "b2583d09475a7d0e38dd6eef89c066d0",
+   "description": "Polygon circle example. (Godot 4)",
+   "url": "https://gist.github.com/Shilo/b2583d09475a7d0e38dd6eef89c066d0",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-07-22T07:03:35Z",
+   "files": [
+    {
+     "name": "polygon_circle.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "812c6ac61059e37d91af0132cf5055f6",
+   "description": "Dynamic circle polygon shape with start and end angles. (Godot 4)",
+   "url": "https://gist.github.com/Shilo/812c6ac61059e37d91af0132cf5055f6",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-07-22T07:00:29Z",
+   "files": [
+    {
+     "name": "circle_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "ad80095dd2b1cf962f315222398adc06",
+   "description": "Color utility methods. [Godot 4]",
+   "url": "https://gist.github.com/Shilo/ad80095dd2b1cf962f315222398adc06",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-06-26T04:37:04Z",
+   "files": [
+    {
+     "name": "color_util.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "eaf01c95f3625a91d2a9052347cdd8e6",
+   "description": "Godot GDScript eval helper function.",
+   "url": "https://gist.github.com/Shilo/eaf01c95f3625a91d2a9052347cdd8e6",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-06-26T02:31:37Z",
+   "files": [
+    {
+     "name": "eval.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "8261517c7a523a6bc0003ea222e722ff",
+   "description": "Understand GIST file list order.",
+   "url": "https://gist.github.com/Shilo/8261517c7a523a6bc0003ea222e722ff",
+   "stars": 0,
+   "fork": true,
+   "created": "2024-06-25T04:32:34Z",
+   "files": [
+    {
+     "name": "!GIST file list order - summary.md",
+     "language": "Markdown"
+    },
+    {
+     "name": "#z_Sample_Punctuation.txt",
+     "language": "Text"
+    },
+    {
+     "name": "-_Sample_Punctuation.txt",
+     "language": "Text"
+    },
+    {
+     "name": "1_Sample_Digits.txt",
+     "language": "Text"
+    },
+    {
+     "name": "A_Sample_Upper.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "c70c8e960c02fe4c3d953f01aa4f4a1b",
+   "description": "Godot 4 generic wrapper for holding any value.  Allows passing a value between functions by reference instead of value (copy).",
+   "url": "https://gist.github.com/Shilo/c70c8e960c02fe4c3d953f01aa4f4a1b",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-06-25T04:20:48Z",
+   "files": [
+    {
+     "name": "value_holder.gd",
+     "language": "GDScript"
+    },
+    {
+     "name": "z__example.gd",
+     "language": "GDScript"
+    },
+    {
+     "name": "z__example.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "2595c48b589e84112eb5b0c0f49af0bf",
+   "description": "Godot EditorScript to align selected Node2Ds to current mouse position.",
+   "url": "https://gist.github.com/Shilo/2595c48b589e84112eb5b0c0f49af0bf",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-06-23T06:10:43Z",
+   "files": [
+    {
+     "name": "align_node2d_to_mouse_editor_script.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "cdba9ffba3cb34497f52f04a72ac4ca7",
+   "description": "Twitch Javascript injected script to simulate reward redemption.",
+   "url": "https://gist.github.com/Shilo/cdba9ffba3cb34497f52f04a72ac4ca7",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-05-26T04:08:55Z",
+   "files": [
+    {
+     "name": "twitch_redeem_reward.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "e8d6cd7a6af1dcf3806fe1a76b4685ac",
+   "description": "Godot 4 example on how to toggle @export visibility and readonly.",
+   "url": "https://gist.github.com/Shilo/e8d6cd7a6af1dcf3806fe1a76b4685ac",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-04-01T03:53:29Z",
+   "files": [
+    {
+     "name": "export_inspector_toggle_example.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "4489e033e65b03156d866287d798e8c6",
+   "description": "Godot 4 modular sway component to bounce the y position of a parent, up and down.",
+   "url": "https://gist.github.com/Shilo/4489e033e65b03156d866287d798e8c6",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-30T23:28:10Z",
+   "files": [
+    {
+     "name": "sway_component.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "5abc29c73a8bd38cb302a50cdf509a53",
+   "description": "Godot 4, PixelDream Line2D node for better line width and anti-aliasing.",
+   "url": "https://gist.github.com/Shilo/5abc29c73a8bd38cb302a50cdf509a53",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-29T02:37:43Z",
+   "files": [
+    {
+     "name": "pd_line_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "42b6818a5b3178bbbb3b794fd1bc8593",
+   "description": "Godot Rigidbody2D that allows for movement and jump input. Input is relative the gravity direction. Useful for \"Super Mario Galaxy\" type planet game.",
+   "url": "https://gist.github.com/Shilo/42b6818a5b3178bbbb3b794fd1bc8593",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-23T16:26:39Z",
+   "files": [
+    {
+     "name": "space_player.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "85508a0d31dee4661187d73b59aed026",
+   "description": "Godot 4 dynamic tileset resource which uses a gradient texture to create solid colored tiles.",
+   "url": "https://gist.github.com/Shilo/85508a0d31dee4661187d73b59aed026",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-13T06:21:33Z",
+   "files": [
+    {
+     "name": "color_tileset_tiles.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "9e21b5fd09f974c5540d8322fe55f17e",
+   "description": "Godot Log AutoLoad. Helper methods to prefix network status in message.",
+   "url": "https://gist.github.com/Shilo/9e21b5fd09f974c5540d8322fe55f17e",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-08T07:02:57Z",
+   "files": [
+    {
+     "name": "log.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "53036f19e0eab86bea4a3891deb8a70f",
+   "description": "Class helper methods to compare global/custom classes (class_name) in Godot 4.",
+   "url": "https://gist.github.com/Shilo/53036f19e0eab86bea4a3891deb8a70f",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-05T00:36:49Z",
+   "files": [
+    {
+     "name": "ClassUtil.gd",
+     "language": "GDScript"
+    },
+    {
+     "name": "test.gd",
+     "language": "GDScript"
+    },
+    {
+     "name": "test.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "2141895e5dd0b920f4509be963f242da",
+   "description": "Godot 4 extensions for Node.",
+   "url": "https://gist.github.com/Shilo/2141895e5dd0b920f4509be963f242da",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-03-01T13:37:37Z",
+   "files": [
+    {
+     "name": "NodeExtensions.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "340599c74d8d877825ddbf3b4db24321",
+   "description": "Simple Benchmark performance methods in Godot.",
+   "url": "https://gist.github.com/Shilo/340599c74d8d877825ddbf3b4db24321",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-02-21T04:47:40Z",
+   "files": [
+    {
+     "name": "benchmark.cs",
+     "language": "C#"
+    },
+    {
+     "name": "benchmark.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "0fc572849fa0143a55e7c5e524a745a4",
+   "description": "Audio manager singleton that pools audio players.",
+   "url": "https://gist.github.com/Shilo/0fc572849fa0143a55e7c5e524a745a4",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-02-10T13:22:45Z",
+   "files": [
+    {
+     "name": "SoundManager.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "165fd1be7488d87f66c898807b242fb6",
+   "description": "Simple camera shake script in Godot 4.",
+   "url": "https://gist.github.com/Shilo/165fd1be7488d87f66c898807b242fb6",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-02-09T03:36:48Z",
+   "files": [
+    {
+     "name": "Camera.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "b2f1e7f58f476184e1960623690c3097",
+   "description": "Simple runtime tilemap editor that will draw the a terrain from a tileset. (Left click = place, Right click = remove, Middle click = pan)",
+   "url": "https://gist.github.com/Shilo/b2f1e7f58f476184e1960623690c3097",
+   "stars": 0,
+   "fork": false,
+   "created": "2024-02-04T12:15:39Z",
+   "files": [
+    {
+     "name": "TileMapEditor.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "c2a8cc05d131432f3b8c5f237acc413b",
+   "description": "Godot tool for auto syncing position and size of collision shape 3d with a target mesh instance 3d. (GDScript or C#)",
+   "url": "https://gist.github.com/Shilo/c2a8cc05d131432f3b8c5f237acc413b",
+   "stars": 0,
+   "fork": false,
+   "created": "2023-10-24T14:41:48Z",
+   "files": [
+    {
+     "name": "AutoCollisionShape3D.cs",
+     "language": "C#"
+    },
+    {
+     "name": "auto_collision_shape_3d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "ae51a977ad6b1c3cc4775f1d3053118f",
+   "description": "Godot 2d character ability to push rigid bodies.",
+   "url": "https://gist.github.com/Shilo/ae51a977ad6b1c3cc4775f1d3053118f",
+   "stars": 0,
+   "fork": false,
+   "created": "2023-10-17T03:48:54Z",
+   "files": [
+    {
+     "name": "character_push_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "e8ef6ea371c847b9267967b78d162412",
+   "description": "Godot tool for drawing 2d collision shapes. (C# or GDScript)",
+   "url": "https://gist.github.com/Shilo/e8ef6ea371c847b9267967b78d162412",
+   "stars": 0,
+   "fork": false,
+   "created": "2023-10-17T01:18:23Z",
+   "files": [
+    {
+     "name": "ColorCollisionShape2D.cs",
+     "language": "C#"
+    },
+    {
+     "name": "color_collision_shape_2d.gd",
+     "language": "GDScript"
+    }
+   ]
+  },
+  {
+   "id": "9946ab212c4943547ce3d98ccf13db66",
+   "description": "Simplest possible HTML template",
+   "url": "https://gist.github.com/Shilo/9946ab212c4943547ce3d98ccf13db66",
+   "stars": 0,
+   "fork": true,
+   "created": "2023-06-21T14:20:33Z",
+   "files": [
+    {
+     "name": "index.html",
+     "language": "HTML"
+    }
+   ]
+  },
+  {
+   "id": "b0ada8d5ce4f38517e870935be8466e8",
+   "description": "Roblox studio scripting tricks. (Examples)",
+   "url": "https://gist.github.com/Shilo/b0ada8d5ce4f38517e870935be8466e8",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-22T08:18:10Z",
+   "files": [
+    {
+     "name": "CastCPPVoidToNil.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "ExitScript.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "RestartScript.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "8a2abf060f962d6ce3a9a134822e537f",
+   "description": "Nothing to nil casting test in LUA.",
+   "url": "https://gist.github.com/Shilo/8a2abf060f962d6ce3a9a134822e537f",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-17T08:46:38Z",
+   "files": [
+    {
+     "name": "NilNothingTest.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "Output.text",
+     "language": null
+    }
+   ]
+  },
+  {
+   "id": "7c78d1400d28187562f287ae09db6b13",
+   "description": "Collision group manager that allows automatically setting collision groups via Instance Attributes (CollisionGroup) in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/7c78d1400d28187562f287ae09db6b13",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-16T07:10:57Z",
+   "files": [
+    {
+     "name": "CollisionGroupManager.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "07af4cc28432b066d2aae3a166cbb496",
+   "description": "Flexible gui tooltip system for Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/07af4cc28432b066d2aae3a166cbb496",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-15T13:02:43Z",
+   "files": [
+    {
+     "name": "Example.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "README",
+     "language": null
+    },
+    {
+     "name": "Tooltip.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "0b2d5139da78735d7ac798af44584b6d",
+   "description": "Click to move example in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/0b2d5139da78735d7ac798af44584b6d",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-14T09:37:26Z",
+   "files": [
+    {
+     "name": "ClickToMove.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "ClickToMoveDrag.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "0a8be06d6137b77e87e77a1ee390bf6e",
+   "description": "Tool helper methods to get player and character objects in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/0a8be06d6137b77e87e77a1ee390bf6e",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-14T08:53:40Z",
+   "files": [
+    {
+     "name": "ToolHelpers.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "6196b6826a2897b4e6d5c2ec2fe81807",
+   "description": "Lua function to lerp between min and max numbers.",
+   "url": "https://gist.github.com/Shilo/6196b6826a2897b4e6d5c2ec2fe81807",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-14T05:25:59Z",
+   "files": [
+    {
+     "name": "Lerp.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "89760320f7cd284253f1723d3e89eff1",
+   "description": "Test for shallow comparing tables in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/89760320f7cd284253f1723d3e89eff1",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-11T10:24:09Z",
+   "files": [
+    {
+     "name": "TestTableComparison.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "3cf2b9f3fb504d46a32572100be58a90",
+   "description": "Dynamic persistent leaderstats via DataStore. (ModuleScript in Roblox Studio).",
+   "url": "https://gist.github.com/Shilo/3cf2b9f3fb504d46a32572100be58a90",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-08T23:18:45Z",
+   "files": [
+    {
+     "name": "LeaderstatsDataStoreManager.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "TestExample.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "0efd24aa52e3061920ff81168126867e",
+   "description": "Mouse tooltip for showing name of hovered part. (StarterGui LocalScript in Roblox Studio)",
+   "url": "https://gist.github.com/Shilo/0efd24aa52e3061920ff81168126867e",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-08T05:55:38Z",
+   "files": [
+    {
+     "name": "PartTooltip.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "README",
+     "language": null
+    }
+   ]
+  },
+  {
+   "id": "ecefc83214d3b168061e3ff8d94b9578",
+   "description": "[EXPERIMENTAL] Server script to clone children from StarterPlayer folder into Player. (Requires scripts to be disabled and have RunContext = Server, to be able to run in Player object.)",
+   "url": "https://gist.github.com/Shilo/ecefc83214d3b168061e3ff8d94b9578",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-05T23:51:37Z",
+   "files": [
+    {
+     "name": "StarterPlayer.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "b6bfe6875deb060cf1eb96845c4045b9",
+   "description": "Simple damage tagging system for Roblox studio.",
+   "url": "https://gist.github.com/Shilo/b6bfe6875deb060cf1eb96845c4045b9",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-09-02T08:53:56Z",
+   "files": [
+    {
+     "name": "TagHumanoid.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "8361ef28f02796935f4647223dfa3347",
+   "description": "Flexible chat command system for Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/8361ef28f02796935f4647223dfa3347",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-08-30T06:20:45Z",
+   "files": [
+    {
+     "name": "ChatCommandManager.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "ExampleUsage.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "9655cf85a8a691da28157d7a69fdf6d7",
+   "description": "Command bar script for finding any part on middle click in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/9655cf85a8a691da28157d7a69fdf6d7",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-08-27T09:24:25Z",
+   "files": [
+    {
+     "name": "EditorFindPart.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "RemoveEditorFindPart.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "ecf6962ea0f24a9ce78302154ac8a23d",
+   "description": "Un-optimized holstering system for tools in Roblox Studio.",
+   "url": "https://gist.github.com/Shilo/ecf6962ea0f24a9ce78302154ac8a23d",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-08-26T10:44:14Z",
+   "files": [
+    {
+     "name": "Holster.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "b57a7651c714b35a3ac67e766f9d49d6",
+   "description": "Spirit world instancing and transition system. (Mostly client-side)",
+   "url": "https://gist.github.com/Shilo/b57a7651c714b35a3ac67e766f9d49d6",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-07-27T07:51:26Z",
+   "files": [
+    {
+     "name": "SpiritManager.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "SpiritManagerLocal.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "_README.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "c6632b7b809ff1f23af0490100f65b39",
+   "description": "Customizable key binds for Mouse/Shift Lock for Roblox Studio. (Put in StarterPlayerScripts folder)",
+   "url": "https://gist.github.com/Shilo/c6632b7b809ff1f23af0490100f65b39",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-07-27T04:13:55Z",
+   "files": [
+    {
+     "name": "MouseLockKeyBind.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "de7c87b676f7c87bbc9c8044390e8714",
+   "description": "Proximity camera shake for Roblox Studio. (Put in StarterCharacterScripts folder)",
+   "url": "https://gist.github.com/Shilo/de7c87b676f7c87bbc9c8044390e8714",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-07-26T06:38:42Z",
+   "files": [
+    {
+     "name": "ProximityCameraShake.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "1171637febcaaee32a99686278263623",
+   "description": "Player Team manager based on ranks and groups. For Roblox Studio games. Created for @Vr_Xt.",
+   "url": "https://gist.github.com/Shilo/1171637febcaaee32a99686278263623",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-07-18T06:28:06Z",
+   "files": [
+    {
+     "name": "RankedTeamManager.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "5173c7d16122a18408fd528b7881e75d",
+   "description": "Roblox wrapper server Script for teleportation to Places.",
+   "url": "https://gist.github.com/Shilo/5173c7d16122a18408fd528b7881e75d",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-07-10T01:38:50Z",
+   "files": [
+    {
+     "name": "ExampleLocalScript.lua",
+     "language": "Lua"
+    },
+    {
+     "name": "SHTeleportService.lua",
+     "language": "Lua"
+    }
+   ]
+  },
+  {
+   "id": "febe8e1306a388cd3a44a0abc60ca612",
+   "description": "Android Java helper class for handling HTTP GET requests. (Requires Java 11+)",
+   "url": "https://gist.github.com/Shilo/febe8e1306a388cd3a44a0abc60ca612",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-25T01:12:39Z",
+   "files": [
+    {
+     "name": "HttpClientManager.java",
+     "language": "Java"
+    },
+    {
+     "name": "HttpClientManagerResult.java",
+     "language": "Java"
+    },
+    {
+     "name": "MainActivity.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "8119fd369b923eae9e443ebdf12816e4",
+   "description": "How to search gists",
+   "url": "https://gist.github.com/Shilo/8119fd369b923eae9e443ebdf12816e4",
+   "stars": 0,
+   "fork": true,
+   "created": "2022-06-25T00:57:26Z",
+   "files": [
+    {
+     "name": "Search my gists.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "844f60898fb3f30de846e405bbf7a63a",
+   "description": "How to search my own Gists",
+   "url": "https://gist.github.com/Shilo/844f60898fb3f30de846e405bbf7a63a",
+   "stars": 0,
+   "fork": true,
+   "created": "2022-06-25T00:57:09Z",
+   "files": [
+    {
+     "name": "Gists.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "4608d9f4b8a2775d7c4afb182e0d25f9",
+   "description": "Java helper class for handling HTTP GET requests. (Requires Java 11+)",
+   "url": "https://gist.github.com/Shilo/4608d9f4b8a2775d7c4afb182e0d25f9",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-24T23:29:08Z",
+   "files": [
+    {
+     "name": "App.java",
+     "language": "Java"
+    },
+    {
+     "name": "HttpClientManager.java",
+     "language": "Java"
+    },
+    {
+     "name": "HttpClientManagerResult.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "aa8edee7105256524ca9dcd9f1d13d3f",
+   "description": "Dirty benchmarking for legacy and new networking GET requests. (Java)",
+   "url": "https://gist.github.com/Shilo/aa8edee7105256524ca9dcd9f1d13d3f",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-24T22:11:26Z",
+   "files": [
+    {
+     "name": "Benchmark.java",
+     "language": "Java"
+    },
+    {
+     "name": "_results.txt",
+     "language": "Text"
+    },
+    {
+     "name": "results_full.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "d619945b8f53672a585f68bc15fda241",
+   "description": "Java mimic Javascript timeout.",
+   "url": "https://gist.github.com/Shilo/d619945b8f53672a585f68bc15fda241",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-19T15:52:12Z",
+   "files": [
+    {
+     "name": "Utils.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "e5ae91c75bf9f63233b550d3cf430a7d",
+   "description": "String additions to simplify handling.",
+   "url": "https://gist.github.com/Shilo/e5ae91c75bf9f63233b550d3cf430a7d",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-08T18:46:58Z",
+   "files": [
+    {
+     "name": "String+Addition.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "bd463c155b312a8d9230962d04a80e93",
+   "description": "clamp() in Swift",
+   "url": "https://gist.github.com/Shilo/bd463c155b312a8d9230962d04a80e93",
+   "stars": 0,
+   "fork": true,
+   "created": "2022-06-08T15:08:49Z",
+   "files": [
+    {
+     "name": "Clamp.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "ab05525cb632283386b7a0dff4cba91d",
+   "description": "Swift extension for getting app info.",
+   "url": "https://gist.github.com/Shilo/ab05525cb632283386b7a0dff4cba91d",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-06T07:18:55Z",
+   "files": [
+    {
+     "name": "Bundle+Additions.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "3051650f3f889d30ddb4d9e10e3335f4",
+   "description": "Swift extension for Task sleeping in milliseconds.",
+   "url": "https://gist.github.com/Shilo/3051650f3f889d30ddb4d9e10e3335f4",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-06T07:16:19Z",
+   "files": [
+    {
+     "name": "Task+Addition.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "0e1045d190c945f8fe4da9a706559bc3",
+   "description": "Split string once (on first occurrence) in javascript.",
+   "url": "https://gist.github.com/Shilo/0e1045d190c945f8fe4da9a706559bc3",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-06-05T08:07:42Z",
+   "files": [
+    {
+     "name": "Utils.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "bbabb442cf7d96fd97cf68a1fe5bb88c",
+   "description": "Swift mimic Javascript timeout.",
+   "url": "https://gist.github.com/Shilo/bbabb442cf7d96fd97cf68a1fe5bb88c",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-05-29T15:18:35Z",
+   "files": [
+    {
+     "name": "Utils.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "612349a452197951f3567219a36e84a1",
+   "description": "Simple and dirty MacOS key simulating. (Based on: https://github.com/meowmeowmeowcat/keypress )",
+   "url": "https://gist.github.com/Shilo/612349a452197951f3567219a36e84a1",
+   "stars": 1,
+   "fork": false,
+   "created": "2022-05-27T13:24:59Z",
+   "files": [
+    {
+     "name": "KeyboardManager.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "994ae1baa715ba4c24b2a076c755b487",
+   "description": "Mac virtual keycodes",
+   "url": "https://gist.github.com/Shilo/994ae1baa715ba4c24b2a076c755b487",
+   "stars": 0,
+   "fork": true,
+   "created": "2022-05-27T12:09:32Z",
+   "files": [
+    {
+     "name": "mac-keycodes",
+     "language": null
+    }
+   ]
+  },
+  {
+   "id": "dd7532941e5f24006709309bf485f6fc",
+   "description": "Virtual keycodes similar to Carbon.HIToolbox.Events.",
+   "url": "https://gist.github.com/Shilo/dd7532941e5f24006709309bf485f6fc",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-05-27T07:54:38Z",
+   "files": [
+    {
+     "name": "Events.swift",
+     "language": "Swift"
+    },
+    {
+     "name": "KeyCodes.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "c8163aa1c8f5181428a8fa800a7b49af",
+   "description": "ReactJS WPM counter. (And MUI library)",
+   "url": "https://gist.github.com/Shilo/c8163aa1c8f5181428a8fa800a7b49af",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-05-26T12:43:48Z",
+   "files": [
+    {
+     "name": ".WPMCounter.js",
+     "language": "JavaScript"
+    },
+    {
+     "name": "Config.js",
+     "language": "JavaScript"
+    },
+    {
+     "name": "Utils.js",
+     "language": "JavaScript"
+    },
+    {
+     "name": "WPMCounter.css",
+     "language": "CSS"
+    }
+   ]
+  },
+  {
+   "id": "8d265a40a599cb1c407bbd223a938fba",
+   "description": "UITextDocumentProxy additions for text input reading and deleting.",
+   "url": "https://gist.github.com/Shilo/8d265a40a599cb1c407bbd223a938fba",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-05-23T15:58:49Z",
+   "files": [
+    {
+     "name": "UITextDocumentProxy+Additions.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "560bb4ea5e41f5bb06f82f0cc90e0721",
+   "description": "Android check if color is dark",
+   "url": "https://gist.github.com/Shilo/560bb4ea5e41f5bb06f82f0cc90e0721",
+   "stars": 0,
+   "fork": true,
+   "created": "2022-05-07T01:01:01Z",
+   "files": [
+    {
+     "name": "gistfile1.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "983f570f4bf72ad062df630c7816ca40",
+   "description": "How to multi-selection JSON values in VSCode",
+   "url": "https://gist.github.com/Shilo/983f570f4bf72ad062df630c7816ca40",
+   "stars": 0,
+   "fork": false,
+   "created": "2022-02-07T14:20:55Z",
+   "files": [
+    {
+     "name": "vscode_multi_selection_json.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "73240a5005575a89a92cc6b30d31d4e6",
+   "description": "Output Steam titles in Humble Bundle \"Humble Choice\" page.",
+   "url": "https://gist.github.com/Shilo/73240a5005575a89a92cc6b30d31d4e6",
+   "stars": 0,
+   "fork": false,
+   "created": "2021-12-30T21:29:07Z",
+   "files": [
+    {
+     "name": "output_humble_bundle_choice_steam_titles.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "742efcf242c6ed254f0f8a2fc49beebd",
+   "description": "Output Steam titles in Humble Bundle \"Keys & Entitlements\" page.",
+   "url": "https://gist.github.com/Shilo/742efcf242c6ed254f0f8a2fc49beebd",
+   "stars": 0,
+   "fork": false,
+   "created": "2021-12-30T20:48:07Z",
+   "files": [
+    {
+     "name": "output_humble_bundle_steam_titles.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "3827de1c4532bb1fe22c34bb11cce452",
+   "description": "Javascript to replace \"~~\" to html strikethrough tags.",
+   "url": "https://gist.github.com/Shilo/3827de1c4532bb1fe22c34bb11cce452",
+   "stars": 0,
+   "fork": false,
+   "created": "2020-11-05T09:33:39Z",
+   "files": [
+    {
+     "name": "strikethrough.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "29a3cbd994ba81dd4ae607adc24cae5e",
+   "description": "Unity class to handle pointer click events.",
+   "url": "https://gist.github.com/Shilo/29a3cbd994ba81dd4ae607adc24cae5e",
+   "stars": 0,
+   "fork": false,
+   "created": "2020-09-07T00:38:34Z",
+   "files": [
+    {
+     "name": "PointerHandler.cs",
+     "language": "C#"
+    },
+    {
+     "name": "Utils.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "bf547162d5da5b19571a111832ac6447",
+   "description": "Hide Discord typing status with one line Javascript CSS injection.",
+   "url": "https://gist.github.com/Shilo/bf547162d5da5b19571a111832ac6447",
+   "stars": 0,
+   "fork": false,
+   "created": "2020-09-01T09:06:35Z",
+   "files": [
+    {
+     "name": "hide_discord_typing.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "e317e1fb2e3b929e2ccb94db48941e44",
+   "description": "Hide Discord blocked messages with one line Javascript CSS injection.",
+   "url": "https://gist.github.com/Shilo/e317e1fb2e3b929e2ccb94db48941e44",
+   "stars": 0,
+   "fork": false,
+   "created": "2020-08-27T10:47:12Z",
+   "files": [
+    {
+     "name": "hide_blocked_messages.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "7797f8aaa8b8ca120d2931d6b88fef3e",
+   "description": "css: cross browser opacity",
+   "url": "https://gist.github.com/Shilo/7797f8aaa8b8ca120d2931d6b88fef3e",
+   "stars": 0,
+   "fork": true,
+   "created": "2019-12-23T09:21:48Z",
+   "files": [
+    {
+     "name": "cross-browser-opacity.css",
+     "language": "CSS"
+    }
+   ]
+  },
+  {
+   "id": "ac0adb6ca427b61d737fd25c77e6c853",
+   "description": "Preserve pixelation when scaling pixel art with CSS - https://builtvisible.com/image-scaling-in-css/",
+   "url": "https://gist.github.com/Shilo/ac0adb6ca427b61d737fd25c77e6c853",
+   "stars": 0,
+   "fork": true,
+   "created": "2019-12-23T09:13:09Z",
+   "files": [
+    {
+     "name": "preserve-pixelation.scss",
+     "language": "SCSS"
+    }
+   ]
+  },
+  {
+   "id": "9a52eb89c5c36c7a8fff2fb3db714c0b",
+   "description": "Hide Twitch subscription badges. Why? I don't know. For fun.",
+   "url": "https://gist.github.com/Shilo/9a52eb89c5c36c7a8fff2fb3db714c0b",
+   "stars": 0,
+   "fork": false,
+   "created": "2019-09-27T07:09:50Z",
+   "files": [
+    {
+     "name": "_how_to_in_chrome.md",
+     "language": "Markdown"
+    },
+    {
+     "name": "hide_sub_badges.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "22bbb14c60f598d51e276d9e64196024",
+   "description": "Unity camera extensions to hide/show specific layers.",
+   "url": "https://gist.github.com/Shilo/22bbb14c60f598d51e276d9e64196024",
+   "stars": 0,
+   "fork": false,
+   "created": "2019-07-04T10:43:06Z",
+   "files": [
+    {
+     "name": "CameraExtensions.cs",
+     "language": "C#"
+    }
+   ]
+  },
+  {
+   "id": "27775543191ab8eb2acb06d08773230b",
+   "description": "Command prompt command to trace Unity logs in runtime on android via logcat.",
+   "url": "https://gist.github.com/Shilo/27775543191ab8eb2acb06d08773230b",
+   "stars": 0,
+   "fork": false,
+   "created": "2019-07-03T19:07:44Z",
+   "files": [
+    {
+     "name": "logcat_unity_debug.bat",
+     "language": "Batchfile"
+    }
+   ]
+  },
+  {
+   "id": "de5462a11212d32b3d0d3174318e5d88",
+   "description": "Batch script to automatically save Aseprite file into layer images for easy import into external animation applications such as Spine and Spriter Pro. (Batch script has to be in same directory and same filename as Aseprite file)",
+   "url": "https://gist.github.com/Shilo/de5462a11212d32b3d0d3174318e5d88",
+   "stars": 1,
+   "fork": false,
+   "created": "2019-04-27T09:50:28Z",
+   "files": [
+    {
+     "name": "export_aseprite_layers.bat",
+     "language": "Batchfile"
+    }
+   ]
+  },
+  {
+   "id": "62337e724048a14c90491f10aa124f38",
+   "description": "Javascript snippit to hide/censor price tags on a website. (Note: seems to break interaction with the site, use at own risk)",
+   "url": "https://gist.github.com/Shilo/62337e724048a14c90491f10aa124f38",
+   "stars": 0,
+   "fork": false,
+   "created": "2019-02-11T03:07:23Z",
+   "files": [
+    {
+     "name": "price_censor.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "4100c7abffc2ed9675c64bcfba31ac5b",
+   "description": "AutoHotkey script to replace selected text.",
+   "url": "https://gist.github.com/Shilo/4100c7abffc2ed9675c64bcfba31ac5b",
+   "stars": 1,
+   "fork": false,
+   "created": "2019-02-06T11:59:32Z",
+   "files": [
+    {
+     "name": "ReplaceSelectedText.ahk",
+     "language": "AutoHotkey"
+    }
+   ]
+  },
+  {
+   "id": "07c3f14739546e9d1bae25d907a4cbb0",
+   "description": "JavaScript: Find the angle between two points",
+   "url": "https://gist.github.com/Shilo/07c3f14739546e9d1bae25d907a4cbb0",
+   "stars": 0,
+   "fork": true,
+   "created": "2018-09-04T06:57:31Z",
+   "files": [
+    {
+     "name": "angle-between-points.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "760e342e99451210594d18e604618fcb",
+   "description": "Javascript snippet to aspect fit bounds in bounds.",
+   "url": "https://gist.github.com/Shilo/760e342e99451210594d18e604618fcb",
+   "stars": 1,
+   "fork": false,
+   "created": "2018-08-21T04:04:21Z",
+   "files": [
+    {
+     "name": "aspect_fit_bounds_in_bounds.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "7c47ab383a70e36a51792e11b2e95cbb",
+   "description": "Jekyll page that will list quotes in all the posts.",
+   "url": "https://gist.github.com/Shilo/7c47ab383a70e36a51792e11b2e95cbb",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-08-17T08:16:40Z",
+   "files": [
+    {
+     "name": "jekyll_blog_quotes.md.html",
+     "language": "HTML"
+    }
+   ]
+  },
+  {
+   "id": "d66009a55777218fa153d46829096491",
+   "description": "Blogger page that will list quotes in all the posts.",
+   "url": "https://gist.github.com/Shilo/d66009a55777218fa153d46829096491",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-08-17T04:36:49Z",
+   "files": [
+    {
+     "name": "blogger_quotes.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "d90fb70bcc3496042e12a9d94e99e7d4",
+   "description": "Command prompt batch files to list folder and file names of current folder.",
+   "url": "https://gist.github.com/Shilo/d90fb70bcc3496042e12a9d94e99e7d4",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-07-26T11:03:17Z",
+   "files": [
+    {
+     "name": "_list_folder_content_to_cmd.bat",
+     "language": "Batchfile"
+    },
+    {
+     "name": "_list_folder_content_to_txt.bat",
+     "language": "Batchfile"
+    }
+   ]
+  },
+  {
+   "id": "b3c88bb745d3306ebab6c209ef395041",
+   "description": "YouTube.com \"big theater mode\" injection. Gives the video full height when in theater mode.",
+   "url": "https://gist.github.com/Shilo/b3c88bb745d3306ebab6c209ef395041",
+   "stars": 1,
+   "fork": false,
+   "created": "2018-07-13T11:25:04Z",
+   "files": [
+    {
+     "name": "youtube_big_theater_mode_injection.js",
+     "language": "JavaScript"
+    },
+    {
+     "name": "youtube_big_theater_mode_injection_instructions.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "3388cd9ea9e94eac7e1823364b39c87f",
+   "description": "YouTube.com fullscreen injection to put the video in fullscreen. (Scrubber disabled due to issues with the fullscreen mode)",
+   "url": "https://gist.github.com/Shilo/3388cd9ea9e94eac7e1823364b39c87f",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-07-11T18:11:04Z",
+   "files": [
+    {
+     "name": "youtube_fullscreen_injection.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "8f010b73ffbcb808d13228075e18e0c0",
+   "description": "Quiettube7.com fullscreen injection to put the video in fullscreen.",
+   "url": "https://gist.github.com/Shilo/8f010b73ffbcb808d13228075e18e0c0",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-07-11T13:28:35Z",
+   "files": [
+    {
+     "name": "quietube_fullscreen_injection.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "d1d7bf310376b0c0b02fc47a1d73a597",
+   "description": "One Line Javascript CSS Injection.",
+   "url": "https://gist.github.com/Shilo/d1d7bf310376b0c0b02fc47a1d73a597",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-07-11T12:39:52Z",
+   "files": [
+    {
+     "name": "css_injection.js",
+     "language": "JavaScript"
+    },
+    {
+     "name": "css_injection_jquery.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "6c73a60841ce5897a7b59028d47f9dce",
+   "description": "Vylocity snippet to track ping/latency.",
+   "url": "https://gist.github.com/Shilo/6c73a60841ce5897a7b59028d47f9dce",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-02-26T08:24:49Z",
+   "files": [
+    {
+     "name": "ping.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "c6f81e336eefabc72e7423109b5969a7",
+   "description": "VyScript to implement open world warping. When colliding with the map edge, it will automatically warp to the next map. (Vylocity engine: http://vylocity.com/)",
+   "url": "https://gist.github.com/Shilo/c6f81e336eefabc72e7423109b5969a7",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-02-21T13:37:25Z",
+   "files": [
+    {
+     "name": "open_world_warping.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "c723d452aa803b8d2829f0c78f7f9e18",
+   "description": "VyScript to detect what side of map void the player bumps into. (Vylocity engine: http://vylocity.com/)",
+   "url": "https://gist.github.com/Shilo/c723d452aa803b8d2829f0c78f7f9e18",
+   "stars": 0,
+   "fork": false,
+   "created": "2018-02-21T00:33:41Z",
+   "files": [
+    {
+     "name": "map_void_collision.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "b3f581ef937dfc22466ca579176492d2",
+   "description": "Create dot files/directories (ie .file) on Windows",
+   "url": "https://gist.github.com/Shilo/b3f581ef937dfc22466ca579176492d2",
+   "stars": 0,
+   "fork": true,
+   "created": "2018-01-04T05:42:41Z",
+   "files": [
+    {
+     "name": "gistfile1.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "939f1ba9b500c90811f94a29a2d27710",
+   "description": "spoilerAlert.plugin.js",
+   "url": "https://gist.github.com/Shilo/939f1ba9b500c90811f94a29a2d27710",
+   "stars": 0,
+   "fork": true,
+   "created": "2017-12-18T13:27:22Z",
+   "files": [
+    {
+     "name": "spoilerAlert.plugin.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "f0b56b04d6684e1c37f1e96de1a14551",
+   "description": "Swift snippet for jumping to a specific PDF page in WKWebView.",
+   "url": "https://gist.github.com/Shilo/f0b56b04d6684e1c37f1e96de1a14551",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-07-31T22:35:39Z",
+   "files": [
+    {
+     "name": "ViewController.swift",
+     "language": "Swift"
+    }
+   ]
+  },
+  {
+   "id": "ba51345a3923ad92ca48e77c599010a8",
+   "description": "EOServ log spells to errors.log, inside method \"void ESF::Read(const std::string& filename)\" at approximately line 311.",
+   "url": "https://gist.github.com/Shilo/ba51345a3923ad92ca48e77c599010a8",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T21:50:28Z",
+   "files": [
+    {
+     "name": "eodata_spells.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "fc1c5949c406a138947d1fd66f9c9f87",
+   "description": "EOServ log classes to errors.log, inside method \"void ECF::Read(const std::string& filename)\" at approximately line 397.",
+   "url": "https://gist.github.com/Shilo/fc1c5949c406a138947d1fd66f9c9f87",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T21:00:40Z",
+   "files": [
+    {
+     "name": "eodata_classes.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "a8f12e547afcfe2439942f5b68ffdfee",
+   "description": "EOServ log NPCs to errors.log, inside method \"void ENF::Read(const std::string& filename)\" at approximately line 213.",
+   "url": "https://gist.github.com/Shilo/a8f12e547afcfe2439942f5b68ffdfee",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T20:13:26Z",
+   "files": [
+    {
+     "name": "eodata_npcs.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "6b5879c27963566703e4baf27a510d8f",
+   "description": "EOServ log items to errors.log, inside method \"void EIF::Read(const std::string& filename)\" at approximately line 115.",
+   "url": "https://gist.github.com/Shilo/6b5879c27963566703e4baf27a510d8f",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T15:48:05Z",
+   "files": [
+    {
+     "name": "eodata_items.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "1702f3a9c33ca45339abaff97329ecb9",
+   "description": "EOServ log weapon items to errors.log, inside method \"void EIF::Read(const std::string& filename)\" at approximately line 115.",
+   "url": "https://gist.github.com/Shilo/1702f3a9c33ca45339abaff97329ecb9",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T15:18:50Z",
+   "files": [
+    {
+     "name": "eodata_weapons.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "b24229e207bda1be798e4292e15d1f22",
+   "description": "EOServ log passive/aggressive NPCs to errors.log, inside method \"void ENF::Read(const std::string& filename)\" at approximately line 213.",
+   "url": "https://gist.github.com/Shilo/b24229e207bda1be798e4292e15d1f22",
+   "stars": 0,
+   "fork": false,
+   "created": "2017-03-08T10:48:47Z",
+   "files": [
+    {
+     "name": "eodata_monsters.cpp",
+     "language": "C++"
+    }
+   ]
+  },
+  {
+   "id": "9bc1f17ad0c88574091170197c528ceb",
+   "description": "Angular2 + TypeScript file size Pipe/Filter. Convert bytes into largest possible unit. e.g. 1024 => 1 KB",
+   "url": "https://gist.github.com/Shilo/9bc1f17ad0c88574091170197c528ceb",
+   "stars": 0,
+   "fork": true,
+   "created": "2016-11-02T01:15:58Z",
+   "files": [
+    {
+     "name": "file-size.pipe.ts",
+     "language": "TypeScript"
+    }
+   ]
+  },
+  {
+   "id": "e62b8d559bbbc6c917720d6bb5b80728",
+   "description": "Terminal command to add svn ignores via \".gitignore\" file.",
+   "url": "https://gist.github.com/Shilo/e62b8d559bbbc6c917720d6bb5b80728",
+   "stars": 1,
+   "fork": false,
+   "created": "2016-09-06T03:08:51Z",
+   "files": [
+    {
+     "name": "svn_ignore.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "76f8428d010916b50a4461418cba33cb",
+   "description": "Disable warning  \"PerformSelector may cause a leak because its selector is unknown\"",
+   "url": "https://gist.github.com/Shilo/76f8428d010916b50a4461418cba33cb",
+   "stars": 0,
+   "fork": true,
+   "created": "2016-08-06T06:09:40Z",
+   "files": [
+    {
+     "name": "gistfile1.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "3d5c062e7e7db686d5b5fc62b8ed1e12",
+   "description": "iOS - Set navigation button bar item image to not render tint color.",
+   "url": "https://gist.github.com/Shilo/3d5c062e7e7db686d5b5fc62b8ed1e12",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-07-16T11:08:10Z",
+   "files": [
+    {
+     "name": "NavigationController.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "94ad6e957714c6151aa702e0cdf49794",
+   "description": "iOS - Dynamically load navigation bar title image with interpolation. How to use: Set navigation title as \"{image_name_here}\"",
+   "url": "https://gist.github.com/Shilo/94ad6e957714c6151aa702e0cdf49794",
+   "stars": 1,
+   "fork": false,
+   "created": "2016-07-16T11:06:49Z",
+   "files": [
+    {
+     "name": "NavigationController.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "71c3d41ebf43e148a72da2f8796f6980",
+   "description": "Terminal command to append \"@2x\" to file names inside current directory.",
+   "url": "https://gist.github.com/Shilo/71c3d41ebf43e148a72da2f8796f6980",
+   "stars": 1,
+   "fork": false,
+   "created": "2016-07-16T10:26:01Z",
+   "files": [
+    {
+     "name": "filename_append_2x.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "b35aacaade8e88c5e5ea84f9abda3c4e",
+   "description": "Windows command to trace and report network access issues.",
+   "url": "https://gist.github.com/Shilo/b35aacaade8e88c5e5ea84f9abda3c4e",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-06-06T12:15:52Z",
+   "files": [
+    {
+     "name": "tracert_network.bat",
+     "language": "Batchfile"
+    }
+   ]
+  },
+  {
+   "id": "e5c40e8231669f1cfd379a4727dde70a",
+   "description": "OS X Useful Terminal Commands",
+   "url": "https://gist.github.com/Shilo/e5c40e8231669f1cfd379a4727dde70a",
+   "stars": 1,
+   "fork": false,
+   "created": "2016-06-02T17:45:08Z",
+   "files": [
+    {
+     "name": "defaults.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "25c1e5985cd93e1b4ef173a37574c0fe",
+   "description": "Java class to get system.",
+   "url": "https://gist.github.com/Shilo/25c1e5985cd93e1b4ef173a37574c0fe",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-05-31T10:45:36Z",
+   "files": [
+    {
+     "name": "SystemUtils.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "5d052ceb48197cb58e657571412e18d9",
+   "description": "Unity3D .gitignore for team collaboration",
+   "url": "https://gist.github.com/Shilo/5d052ceb48197cb58e657571412e18d9",
+   "stars": 0,
+   "fork": true,
+   "created": "2016-05-28T04:26:55Z",
+   "files": [
+    {
+     "name": ".gitignore",
+     "language": "Ignore List"
+    }
+   ]
+  },
+  {
+   "id": "207c7ba4a604b7811b77ff17be8580f3",
+   "description": "Java \"setTimeout\" equivalent. (Credit: Oleg Mikhailov, http://stackoverflow.com/a/36842856)",
+   "url": "https://gist.github.com/Shilo/207c7ba4a604b7811b77ff17be8580f3",
+   "stars": 2,
+   "fork": false,
+   "created": "2016-05-27T02:29:05Z",
+   "files": [
+    {
+     "name": "JavaSetTimeout.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "42b594a86c2ef2838703e8a5ab661476",
+   "description": "Helpful Windows Apps",
+   "url": "https://gist.github.com/Shilo/42b594a86c2ef2838703e8a5ab661476",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-05-16T06:37:41Z",
+   "files": [
+    {
+     "name": "windows_apps.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "69db0af46c5d1d719d57101b50673771",
+   "description": "Minecraft Spigot Server Command Snippets",
+   "url": "https://gist.github.com/Shilo/69db0af46c5d1d719d57101b50673771",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-05-15T09:27:41Z",
+   "files": [
+    {
+     "name": "Commands.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "de766ad8653ded188d0c691f34e6a7f7",
+   "description": "How to Pin Batch File To Task Bar",
+   "url": "https://gist.github.com/Shilo/de766ad8653ded188d0c691f34e6a7f7",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-05-14T04:50:24Z",
+   "files": [
+    {
+     "name": "Instructions.md",
+     "language": "Markdown"
+    }
+   ]
+  },
+  {
+   "id": "2dc7694d3095f30ca5abecad4bf95ef3",
+   "description": "AutoHotKey script for auto clicking via shift+`. (Change system cursor tutorial: https://autohotkey.com/board/topic/32608-changing-the-system-cursor/)",
+   "url": "https://gist.github.com/Shilo/2dc7694d3095f30ca5abecad4bf95ef3",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-05-03T22:01:00Z",
+   "files": [
+    {
+     "name": "AutoClicker.ahk",
+     "language": "AutoHotkey"
+    }
+   ]
+  },
+  {
+   "id": "31c2cce24a2f044879e47a8e06edb5a1",
+   "description": "Manually localize strings on the fly. (_curLang needs to be defined)",
+   "url": "https://gist.github.com/Shilo/31c2cce24a2f044879e47a8e06edb5a1",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-04-21T13:49:37Z",
+   "files": [
+    {
+     "name": "ViewController.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "d48262b3179ea45e35cfe88b6f0fb393",
+   "description": "Prepend all png files with @2x. ('-L' is for handling symbolic links. '-type f' is for finding files only.)",
+   "url": "https://gist.github.com/Shilo/d48262b3179ea45e35cfe88b6f0fb393",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-04-19T10:15:25Z",
+   "files": [
+    {
+     "name": "echo_2x.cmd",
+     "language": "Batchfile"
+    },
+    {
+     "name": "rename_2x.cmd",
+     "language": "Batchfile"
+    }
+   ]
+  },
+  {
+   "id": "a5d0e35b1b28b20ec5a1d3d26655c0da",
+   "description": "Perfect Conversation with Mr. Boss, AKA Benjamin.",
+   "url": "https://gist.github.com/Shilo/a5d0e35b1b28b20ec5a1d3d26655c0da",
+   "stars": 1,
+   "fork": false,
+   "created": "2016-04-14T09:32:53Z",
+   "files": [
+    {
+     "name": "Perfect_Convo_With_Boss.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "b44caacb2243ce87e663e9cd7e167ec2",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/b44caacb2243ce87e663e9cd7e167ec2",
+   "stars": 0,
+   "fork": true,
+   "created": "2016-04-03T05:56:33Z",
+   "files": [
+    {
+     "name": "Unity Right Click Open Folder.reg",
+     "language": "Windows Registry Entries"
+    }
+   ]
+  },
+  {
+   "id": "5d3f4f0545c3ab63249e",
+   "description": "CGSize aspect fit and fill.",
+   "url": "https://gist.github.com/Shilo/5d3f4f0545c3ab63249e",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-02-04T22:43:44Z",
+   "files": [
+    {
+     "name": "CGSizeAspectFitAndFill.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "8c1f0e1fecf13b80361f",
+   "description": "Time-based Forumula For Finding Value Between Two Values",
+   "url": "https://gist.github.com/Shilo/8c1f0e1fecf13b80361f",
+   "stars": 0,
+   "fork": false,
+   "created": "2016-01-04T07:39:59Z",
+   "files": [
+    {
+     "name": "TimeBasedValueBetweenTwoValues.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "148eea57561b6e183dec",
+   "description": "Terminal script/executable to open current directory in Unity (Mac).",
+   "url": "https://gist.github.com/Shilo/148eea57561b6e183dec",
+   "stars": 0,
+   "fork": false,
+   "created": "2015-03-19T09:00:19Z",
+   "files": [
+    {
+     "name": "Unity_Mac.command",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "2b008976393b551646dc",
+   "description": "Terminal command to open Unity editor with a specific project.",
+   "url": "https://gist.github.com/Shilo/2b008976393b551646dc",
+   "stars": 0,
+   "fork": false,
+   "created": "2015-03-18T12:57:23Z",
+   "files": [
+    {
+     "name": "OpenUnityProject.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "eb30e98eb1d48a6d365e",
+   "description": "Terminal command to recursively delete .meta files.",
+   "url": "https://gist.github.com/Shilo/eb30e98eb1d48a6d365e",
+   "stars": 0,
+   "fork": false,
+   "created": "2015-03-18T10:44:44Z",
+   "files": [
+    {
+     "name": "DeleteMetaFiles.bat",
+     "language": "Batchfile"
+    },
+    {
+     "name": "DeleteMetaFiles.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "f95b4ee7a7f75d8f5c69",
+   "description": "Terminal command to change iOS Simulator's last scale to 25%.",
+   "url": "https://gist.github.com/Shilo/f95b4ee7a7f75d8f5c69",
+   "stars": 0,
+   "fork": false,
+   "created": "2015-01-12T12:36:13Z",
+   "files": [
+    {
+     "name": "gistfile1.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "3c3edccf5005ebb6b032",
+   "description": "Objective-C methods for retrieving iOS device models and pixels per inch.",
+   "url": "https://gist.github.com/Shilo/3c3edccf5005ebb6b032",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-12-08T14:02:31Z",
+   "files": [
+    {
+     "name": "UIDevice+Additions.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "UIDevice+Additions.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "fa77678cd0207e1bad6a",
+   "description": "Objective-C methods for retrieving iOS device models. (More info here: http://www.everyi.com/by-identifier/ipod-iphone-ipad-specs-by-model-identifier.html)",
+   "url": "https://gist.github.com/Shilo/fa77678cd0207e1bad6a",
+   "stars": 3,
+   "fork": false,
+   "created": "2014-11-25T13:08:42Z",
+   "files": [
+    {
+     "name": "DeviceManager.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "DeviceManager.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "71a2e2e2cb679082f544",
+   "description": "A Sparrow 2.x extension for handling shake/motion events.",
+   "url": "https://gist.github.com/Shilo/71a2e2e2cb679082f544",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-11-21T12:40:21Z",
+   "files": [
+    {
+     "name": "SHShakeEvent.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHShakeEvent.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "7626b50eb408f4ecfed4",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/7626b50eb408f4ecfed4",
+   "stars": 1,
+   "fork": true,
+   "created": "2014-11-06T03:04:59Z",
+   "files": [
+    {
+     "name": "color.m",
+     "language": "MATLAB"
+    }
+   ]
+  },
+  {
+   "id": "fd7c6f6933b27e99924b",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/fd7c6f6933b27e99924b",
+   "stars": 0,
+   "fork": true,
+   "created": "2014-10-27T21:37:22Z",
+   "files": [
+    {
+     "name": "Desktop\\Windows\\Command line\\cURL\\download facebook profile images.snip",
+     "language": "Vim Snippet"
+    }
+   ]
+  },
+  {
+   "id": "03c6abdfb6843d4322fc",
+   "description": "Open Settings app with iOS 8",
+   "url": "https://gist.github.com/Shilo/03c6abdfb6843d4322fc",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-10-05T12:35:42Z",
+   "files": [
+    {
+     "name": "OpenSettings.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "5499eec0114f4783459b",
+   "description": "iOS 8 Custom Keyboard Orientation Handling",
+   "url": "https://gist.github.com/Shilo/5499eec0114f4783459b",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-10-05T09:06:31Z",
+   "files": [
+    {
+     "name": "KeyboardViewController.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "bce405a0cf1a4ed9c344",
+   "description": "Thunderbird Instructions.",
+   "url": "https://gist.github.com/Shilo/bce405a0cf1a4ed9c344",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-09-22T20:23:34Z",
+   "files": [
+    {
+     "name": "thunderbird_instructions.doc",
+     "language": null
+    }
+   ]
+  },
+  {
+   "id": "e470c28b24127f78795f",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/e470c28b24127f78795f",
+   "stars": 1,
+   "fork": true,
+   "created": "2014-09-02T10:31:17Z",
+   "files": [
+    {
+     "name": "gistfile1.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "605c944d989713a4d37c",
+   "description": "Terminal command to create dummy images.",
+   "url": "https://gist.github.com/Shilo/605c944d989713a4d37c",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-09-02T10:25:02Z",
+   "files": [
+    {
+     "name": "create_dummy_images.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "1e8d7b23ebf03e0aac84",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/1e8d7b23ebf03e0aac84",
+   "stars": 0,
+   "fork": true,
+   "created": "2014-08-09T09:10:20Z",
+   "files": [
+    {
+     "name": "weather.java",
+     "language": "Java"
+    }
+   ]
+  },
+  {
+   "id": "6511f1520d7608e7dba3",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/6511f1520d7608e7dba3",
+   "stars": 0,
+   "fork": true,
+   "created": "2014-08-09T09:10:17Z",
+   "files": [
+    {
+     "name": "gistfile1.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "e0f65c6be0aff74c51c0",
+   "description": "[This script no longer works, because the game is rendered via canvas tag.] Auto type javascript injection for www.nitrotype.com. (Warning: Too high of WPM will be detected by the anti-cheat engine)",
+   "url": "https://gist.github.com/Shilo/e0f65c6be0aff74c51c0",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-23T15:36:56Z",
+   "files": [
+    {
+     "name": "nitrotype_hack_2.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "b981f78ce39934e4f247",
+   "description": "[This script no longer works, because the game is rendered via canvas tag.] Auto type javascript injection for www.nitrotype.com. (Warning: Too high of WPM will be detected by the anti-cheat engine)",
+   "url": "https://gist.github.com/Shilo/b981f78ce39934e4f247",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-23T14:49:33Z",
+   "files": [
+    {
+     "name": "nitrotype_hack.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "58e82f259c80893ef1c9",
+   "description": "Category for Sparrow to fix stretching and center stage on auto rotation.",
+   "url": "https://gist.github.com/Shilo/58e82f259c80893ef1c9",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-03T14:08:51Z",
+   "files": [
+    {
+     "name": "SPStage+AutoRotationFix.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPStage+AutoRotationFix.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "228fb44222e0c73d9b8b",
+   "description": "Category for Sparrow to change the color of SPViewController auto rotation border.",
+   "url": "https://gist.github.com/Shilo/228fb44222e0c73d9b8b",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-03T14:06:07Z",
+   "files": [
+    {
+     "name": "SPViewController+AutoRotationBorderColor.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPViewController+AutoRotationBorderColor.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6d98cbf608158e512e04",
+   "description": "Category for Sparrow to fix stretching on auto rotation. (Alternative)",
+   "url": "https://gist.github.com/Shilo/6d98cbf608158e512e04",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-02T15:14:53Z",
+   "files": [
+    {
+     "name": "SPStage+AutoRotationFix.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPStage+AutoRotationFix.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1868ad4980603eece8a0",
+   "description": "Category for Sparrow to fix stretching on auto rotation.",
+   "url": "https://gist.github.com/Shilo/1868ad4980603eece8a0",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-07-02T15:14:35Z",
+   "files": [
+    {
+     "name": "SPViewController+AutoRotationFix.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPViewController+AutoRotationFix.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "ae1189d1f363e46d81f7",
+   "description": "",
+   "url": "https://gist.github.com/Shilo/ae1189d1f363e46d81f7",
+   "stars": 0,
+   "fork": true,
+   "created": "2014-07-02T08:51:20Z",
+   "files": [
+    {
+     "name": "gistfile1.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "b81ac8fa6ee998b68611",
+   "description": "Terminal command to automatically open new document upon start of TextEdit.",
+   "url": "https://gist.github.com/Shilo/b81ac8fa6ee998b68611",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-08T03:17:16Z",
+   "files": [
+    {
+     "name": "TextEdit_Auto_New_Doc.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "e8c02d6b0bd8c5e91de9",
+   "description": "Terminal command to disable OS X Mavericks (10.9) \"App Nap\" feature for a specific application.",
+   "url": "https://gist.github.com/Shilo/e8c02d6b0bd8c5e91de9",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-06T12:05:51Z",
+   "files": [
+    {
+     "name": "Terminal_Disable_App_Nap.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "64c13cff47bba813236e",
+   "description": "Terminal command to disable OS X Mavericks (10.9) \"App Nap\" feature for a specific application.",
+   "url": "https://gist.github.com/Shilo/64c13cff47bba813236e",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-06T12:04:49Z",
+   "files": [
+    {
+     "name": "Disable_App_Nap.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "3c5f153f5c29682e81b4",
+   "description": "Javascript to make any website editable.",
+   "url": "https://gist.github.com/Shilo/3c5f153f5c29682e81b4",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-06T11:05:19Z",
+   "files": [
+    {
+     "name": "Website_Editable.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "a0816611682acd7b1739",
+   "description": "Terminal command to hide all desktop icons on wallpaper only.",
+   "url": "https://gist.github.com/Shilo/a0816611682acd7b1739",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-06T10:17:40Z",
+   "files": [
+    {
+     "name": "Hide_Desktop_Icons.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "d98bd397a020baf526ca",
+   "description": "Terminal command to disable keyboard character accent menu on key press and hold event.",
+   "url": "https://gist.github.com/Shilo/d98bd397a020baf526ca",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-06T10:13:00Z",
+   "files": [
+    {
+     "name": "Disable_Key_Accent_Menu.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "f77e464f935b2ee0a30c",
+   "description": "Terminal command to print system logs",
+   "url": "https://gist.github.com/Shilo/f77e464f935b2ee0a30c",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-06-05T08:03:07Z",
+   "files": [
+    {
+     "name": "Trace_System_Log.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "10634206",
+   "description": "Objective-C code to run a blank app delegate on Test.",
+   "url": "https://gist.github.com/Shilo/10634206",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-04-14T10:03:23Z",
+   "files": [
+    {
+     "name": "main.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "10633955",
+   "description": "AppleScript to hide iOS Simulator when you run Xcode Tests.",
+   "url": "https://gist.github.com/Shilo/10633955",
+   "stars": 0,
+   "fork": true,
+   "created": "2014-04-14T09:59:40Z",
+   "files": [
+    {
+     "name": "Instructions.md",
+     "language": "Markdown"
+    },
+    {
+     "name": "Tests.scpt",
+     "language": "AppleScript"
+    }
+   ]
+  },
+  {
+   "id": "10351308",
+   "description": "Objective-C macros for timing processes.",
+   "url": "https://gist.github.com/Shilo/10351308",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-04-10T07:24:24Z",
+   "files": [
+    {
+     "name": "TimerMacros.m",
+     "language": "MATLAB"
+    }
+   ]
+  },
+  {
+   "id": "10269268",
+   "description": "Terminal git commands to merge github original repo into forked repo.",
+   "url": "https://gist.github.com/Shilo/10269268",
+   "stars": 1,
+   "fork": false,
+   "created": "2014-04-09T13:17:12Z",
+   "files": [
+    {
+     "name": "Merge_Forked_Repo.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "8265850",
+   "description": "A motion blur extension for Sparrow 2.0.",
+   "url": "https://gist.github.com/Shilo/8265850",
+   "stars": 0,
+   "fork": false,
+   "created": "2014-01-05T08:32:26Z",
+   "files": [
+    {
+     "name": "SHMotionBlurSprite.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHMotionBlurSprite.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "7820638",
+   "description": "Objective-C snippet to create globally unique strings.",
+   "url": "https://gist.github.com/Shilo/7820638",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-12-06T08:52:48Z",
+   "files": [
+    {
+     "name": "UUIDString.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "7783144",
+   "description": "OS X Terminal command to toggle desktop item visibility. (Only affects desktop wallpaper, you may still access the desktop items from Finder)",
+   "url": "https://gist.github.com/Shilo/7783144",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-12-04T06:14:45Z",
+   "files": [
+    {
+     "name": "Toggle_OSX_Desktop.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "7747623",
+   "description": "Javascript snippet to make a webpage editable on the client side.",
+   "url": "https://gist.github.com/Shilo/7747623",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-12-02T10:26:44Z",
+   "files": [
+    {
+     "name": "EditableWebsite.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "7210063",
+   "description": "Objective-C snippet for retrieving the call stack information. Useful for finding private classes/methods.",
+   "url": "https://gist.github.com/Shilo/7210063",
+   "stars": 3,
+   "fork": false,
+   "created": "2013-10-29T06:47:32Z",
+   "files": [
+    {
+     "name": "CallStackSnippet.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "7131885",
+   "description": "Bash script command to recursively remove \".svn\" directory from currently directory.",
+   "url": "https://gist.github.com/Shilo/7131885",
+   "stars": 1,
+   "fork": false,
+   "created": "2013-10-24T05:34:54Z",
+   "files": [
+    {
+     "name": "remove_svn_dirs.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "6959081",
+   "description": "Regular Expression to match all comma characters outside of double quote phrases and single quote phrases.",
+   "url": "https://gist.github.com/Shilo/6959081",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-10-13T07:18:38Z",
+   "files": [
+    {
+     "name": "match_commas_outside_double_and_single_quotes.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "6959068",
+   "description": "Regular Expression to match all comma characters outside of double quote phrases.",
+   "url": "https://gist.github.com/Shilo/6959068",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-10-13T07:17:00Z",
+   "files": [
+    {
+     "name": "match_commas_outside_double_quotes.txt",
+     "language": "Text"
+    }
+   ]
+  },
+  {
+   "id": "6956594",
+   "description": "Bash shell script to install Sparrow 2.0 documentation library to Xcode (Supports Xcode 5.0). Script filename extension can be renamed to .command to make it executable.",
+   "url": "https://gist.github.com/Shilo/6956594",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-10-13T00:35:07Z",
+   "files": [
+    {
+     "name": "install_sparrow_docset.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "6788791",
+   "description": "A category for NSObject to perform delayed blocks.",
+   "url": "https://gist.github.com/Shilo/6788791",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-10-02T03:30:59Z",
+   "files": [
+    {
+     "name": "NSObject+PerformBlock.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSObject+PerformBlock.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6666320",
+   "description": "A category for NSAttributedString and NSMutableAttributedString to easily get or set sub-attributes.",
+   "url": "https://gist.github.com/Shilo/6666320",
+   "stars": 4,
+   "fork": false,
+   "created": "2013-09-23T03:50:04Z",
+   "files": [
+    {
+     "name": "NSAttributedString+Attributes.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSAttributedString+Attributes.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6577834",
+   "description": "An extension for Sparrow that allows alpha handing of texture-based objects. (Sparrow 2.X)",
+   "url": "https://gist.github.com/Shilo/6577834",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-16T08:08:35Z",
+   "files": [
+    {
+     "name": "SHAlphaButton.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaButton.m",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaImage.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaImage.m",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaTexture.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6535434",
+   "description": "Sparrow category to set iOS 7 status bar visibility from iOS 6- plist value \"UIStatusBarHidden\". (Recommended to use \"View controller-based status bar appearance\" instead)",
+   "url": "https://gist.github.com/Shilo/6535434",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-12T10:20:52Z",
+   "files": [
+    {
+     "name": "SPViewController+StatusBar.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPViewController+StatusBar.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6534107",
+   "description": "Chrome browser extension script to toggle fullscreen windowed mode for YouTube videos.",
+   "url": "https://gist.github.com/Shilo/6534107",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-12T07:43:53Z",
+   "files": [
+    {
+     "name": "MeTube.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "6533462",
+   "description": "Chrome browser extension script to force scrollbars on any tab.",
+   "url": "https://gist.github.com/Shilo/6533462",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-12T05:54:09Z",
+   "files": [
+    {
+     "name": "force_scrollbar.js",
+     "language": "JavaScript"
+    }
+   ]
+  },
+  {
+   "id": "6525098",
+   "description": "Bash shell script to clean, archive, and package xcode project. (Script extension can be renamed to .command to make it executable. Script must be located in the same directory as the .xcodeproj file)",
+   "url": "https://gist.github.com/Shilo/6525098",
+   "stars": 3,
+   "fork": false,
+   "created": "2013-09-11T15:17:30Z",
+   "files": [
+    {
+     "name": "ArchiveAndPackageApp.sh",
+     "language": "Shell"
+    }
+   ]
+  },
+  {
+   "id": "6491946",
+   "description": "A subclass of NSScanner that scans values from a NSMutableAttributedString or NSMutableString object.",
+   "url": "https://gist.github.com/Shilo/6491946",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-09T05:51:41Z",
+   "files": [
+    {
+     "name": "XDMutableScanner.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "XDMutableScanner.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6476241",
+   "description": "A UIScrollView subclass that will allow a specified GLKViewController to continue rendering, while scrolling. It will also allow touches to be passed to a Sparrow view if property 'passTouchEventsToSparrow' is YES.",
+   "url": "https://gist.github.com/Shilo/6476241",
+   "stars": 1,
+   "fork": false,
+   "created": "2013-09-07T14:55:34Z",
+   "files": [
+    {
+     "name": "XDSPScrollView.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "XDSPScrollView.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6474058",
+   "description": "A UIScrollView subclass that will allow a specified GLKViewController to continue rendering, while scrolling.",
+   "url": "https://gist.github.com/Shilo/6474058",
+   "stars": 2,
+   "fork": false,
+   "created": "2013-09-07T09:07:20Z",
+   "files": [
+    {
+     "name": "XDGLScrollView.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "XDGLScrollView.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6433502",
+   "description": "A SPTexture category to handle GLKTextureLoaderErrorDataPreprocessingFailure error.",
+   "url": "https://gist.github.com/Shilo/6433502",
+   "stars": 1,
+   "fork": false,
+   "created": "2013-09-04T06:50:30Z",
+   "files": [
+    {
+     "name": "SPTexture+PNGErrorHandler.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTexture+PNGErrorHandler.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6410161",
+   "description": "A category for NSString to count the number of occurrences of characters.",
+   "url": "https://gist.github.com/Shilo/6410161",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-02T07:37:49Z",
+   "files": [
+    {
+     "name": "NSString+CharacterCount.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSString+CharacterCount.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6409813",
+   "description": "Customizable string XML parser for NSString, NSMutableString, NSAttributedString, and NSMutableAttributedString.",
+   "url": "https://gist.github.com/Shilo/6409813",
+   "stars": 2,
+   "fork": false,
+   "created": "2013-09-02T06:36:03Z",
+   "files": [
+    {
+     "name": "NSString+XML.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSString+XML.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6409077",
+   "description": "A category for NSString to reverse string.",
+   "url": "https://gist.github.com/Shilo/6409077",
+   "stars": 4,
+   "fork": false,
+   "created": "2013-09-02T03:50:06Z",
+   "files": [
+    {
+     "name": "NSString+Reverse.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSString+Reverse.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6404003",
+   "description": "A category for NSAttributedString and NSMutableAttributedString for custom XML parsing.\r\n(OLD VERSION, see: https://gist.github.com/Shilo/6409813)",
+   "url": "https://gist.github.com/Shilo/6404003",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-09-01T11:56:01Z",
+   "files": [
+    {
+     "name": "NSAttributedString+XML.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSAttributedString+XML.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6397570",
+   "description": "NSString category for string splitting with a limit.",
+   "url": "https://gist.github.com/Shilo/6397570",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-31T11:03:27Z",
+   "files": [
+    {
+     "name": "NSString+ComponentsLimit.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "NSString+ComponentsLimit.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6389843",
+   "description": "A Sparrow 2.X extension for polygon-shaped images.",
+   "url": "https://gist.github.com/Shilo/6389843",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-30T13:27:15Z",
+   "files": [
+    {
+     "name": "SHPolygon.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPolygon.m",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPolygonImage.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPolygonImage.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6389816",
+   "description": "A Sparrow 2.X extension for polygon shapes.",
+   "url": "https://gist.github.com/Shilo/6389816",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-30T13:23:51Z",
+   "files": [
+    {
+     "name": "SHPolygon.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPolygon.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6364072",
+   "description": "An extension for Sparrow that allows 9-slice scaling of images and buttons.",
+   "url": "https://gist.github.com/Shilo/6364072",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-28T09:26:32Z",
+   "files": [
+    {
+     "name": "XDImage.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "XDImage.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6291619",
+   "description": "An extension for Sparrow that takes advantage of GLKView's snapshot method to create UIImages of specific display objects.",
+   "url": "https://gist.github.com/Shilo/6291619",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-21T08:06:58Z",
+   "files": [
+    {
+     "name": "SPDisplayObject+Snapshot.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPDisplayObject+Snapshot.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6291317",
+   "description": "An extension for Sparrow that allows highly customizable activity indicators. (Bought to you by XIDA Design & Technik)",
+   "url": "https://gist.github.com/Shilo/6291317",
+   "stars": 1,
+   "fork": false,
+   "created": "2013-08-21T07:29:44Z",
+   "files": [
+    {
+     "name": "XDSpinner.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "XDSpinner.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6238338",
+   "description": "An extension for Sparrow that allows event listening for SPViewController's \"willRotateToInterfaceOrientation:\", \"willAnimateRotationToInterfaceOrientation:duration:\", and \"didRotateFromInterfaceOrientation:\" methods.",
+   "url": "https://gist.github.com/Shilo/6238338",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-15T04:48:58Z",
+   "files": [
+    {
+     "name": "SHRotateEvent.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHRotateEvent.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6219205",
+   "description": "AppleScript snippet to create a new file in the selected folder location, with a user-defined file name, and open file.",
+   "url": "https://gist.github.com/Shilo/6219205",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-13T08:54:22Z",
+   "files": [
+    {
+     "name": "OpenNewNamedTextFile.applescript",
+     "language": "AppleScript"
+    }
+   ]
+  },
+  {
+   "id": "6219065",
+   "description": "AppleScript snippet to create a file at a specific location.",
+   "url": "https://gist.github.com/Shilo/6219065",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-13T08:33:42Z",
+   "files": [
+    {
+     "name": "OpenFile.applescript",
+     "language": "AppleScript"
+    }
+   ]
+  },
+  {
+   "id": "6218993",
+   "description": "AppleScript snippet to create a new file in the selected folder location.",
+   "url": "https://gist.github.com/Shilo/6218993",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-13T08:18:57Z",
+   "files": [
+    {
+     "name": "CreateNewFile.applescript",
+     "language": "AppleScript"
+    }
+   ]
+  },
+  {
+   "id": "6149589",
+   "description": "A static class with math utility.",
+   "url": "https://gist.github.com/Shilo/6149589",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-04T07:35:16Z",
+   "files": [
+    {
+     "name": "SHMath.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHMath.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6149310",
+   "description": "A category for Sparrow that allows setting the repeat total time and repeat start values of properties.",
+   "url": "https://gist.github.com/Shilo/6149310",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-08-04T05:36:46Z",
+   "files": [
+    {
+     "name": "SPTween+RepeatValues.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTween+RepeatValues.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6145901",
+   "description": "A category for Sparrow that draws rounded lines via SPTexture and Core Graphics.",
+   "url": "https://gist.github.com/Shilo/6145901",
+   "stars": 1,
+   "fork": false,
+   "created": "2013-08-03T09:49:22Z",
+   "files": [
+    {
+     "name": "SPTexture+Line.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTexture+Line.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "6017433",
+   "description": "A category for Sparrow 2.X that allows a bitmap SPTextField to justify align.",
+   "url": "https://gist.github.com/Shilo/6017433",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-07-17T03:23:20Z",
+   "files": [
+    {
+     "name": "SPTextField+Justify.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTextField+Justify.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "5962180",
+   "description": "A category for Sparrow 2.X that allows a SPQuad (or subclass) to get/set red, green, and blue color components.",
+   "url": "https://gist.github.com/Shilo/5962180",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-07-09T23:18:38Z",
+   "files": [
+    {
+     "name": "SPQuad+ColorComponents.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPQuad+ColorComponents.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "5941312",
+   "description": "A category for Sparrow 2.X that allows a SPDisplayObject to be dynamically converted to a UIImage.",
+   "url": "https://gist.github.com/Shilo/5941312",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-07-06T21:12:22Z",
+   "files": [
+    {
+     "name": "SPDisplayObject+Image.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPDisplayObject+Image.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "5794447",
+   "description": "An extension for Sparrow 2.0 to render the stage background transparent and non-opaque, allowing interactions with UIKit elements behind the Sparrow view.",
+   "url": "https://gist.github.com/Shilo/5794447",
+   "stars": 0,
+   "fork": false,
+   "created": "2013-06-17T03:16:55Z",
+   "files": [
+    {
+     "name": "SPStage+Transparency.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPStage+Transparency.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "3903607",
+   "description": "An extension for Sparrow that allows SPImage/SPTexture to load web files, NSData, and asynchronously. (Requires ARC)",
+   "url": "https://gist.github.com/Shilo/3903607",
+   "stars": 0,
+   "fork": false,
+   "created": "2012-10-17T03:50:51Z",
+   "files": [
+    {
+     "name": "SPTexture+Web.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTexture+Web.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "2145531",
+   "description": "A NSString category that allows spacing between characters.",
+   "url": "https://gist.github.com/Shilo/2145531",
+   "stars": 0,
+   "fork": false,
+   "created": "2012-03-21T07:54:41Z",
+   "files": [
+    {
+     "name": "NSString+Spacing.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "2027039",
+   "description": "An extension for Sparrow that allows alpha handing of texture-based objects. (Sparrow 1.X)",
+   "url": "https://gist.github.com/Shilo/2027039",
+   "stars": 0,
+   "fork": false,
+   "created": "2012-03-13T05:43:22Z",
+   "files": [
+    {
+     "name": "SHAlphaButton.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaButton.m",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaImage.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaImage.m",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAlphaTexture.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "2026581",
+   "description": "A simple static class to output semi-accurate memory usage and free memory during runtime.",
+   "url": "https://gist.github.com/Shilo/2026581",
+   "stars": 0,
+   "fork": false,
+   "created": "2012-03-13T03:39:48Z",
+   "files": [
+    {
+     "name": "MemoryManager.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "MemoryManager.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "2019733",
+   "description": "A category for Sparrow that allows blend modes.",
+   "url": "https://gist.github.com/Shilo/2019733",
+   "stars": 0,
+   "fork": false,
+   "created": "2012-03-12T04:09:46Z",
+   "files": [
+    {
+     "name": "SHBlendModes.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHBlendModes.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1357383",
+   "description": "A category for Sparrow that allows erasing of a SPRenderTexture.",
+   "url": "https://gist.github.com/Shilo/1357383",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-11T06:52:47Z",
+   "files": [
+    {
+     "name": "SPRenderTexture+Erase.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPRenderTexture+Erase.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1354358",
+   "description": "A category for Sparrow 1.X that allows a SPDisplayObject to be dynamically converted to a UIImage.",
+   "url": "https://gist.github.com/Shilo/1354358",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-11-10T07:35:27Z",
+   "files": [
+    {
+     "name": "SPDisplayObject+Image.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPDisplayObject+Image.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1354110",
+   "description": "A category for Sparrow that allows shadows on a SPTextField.",
+   "url": "https://gist.github.com/Shilo/1354110",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-10T04:25:00Z",
+   "files": [
+    {
+     "name": "SPTextField+Shadow.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTextField+Shadow.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1353975",
+   "description": "A simple category for Sparrow that allows one to change the loopability of a SPDisplayObject.",
+   "url": "https://gist.github.com/Shilo/1353975",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-10T02:55:46Z",
+   "files": [
+    {
+     "name": "SPDisplayObject+Loopability.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPDisplayObject+Loopability.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1353807",
+   "description": "A simple category that allows one to easily set/get UIView rotation.",
+   "url": "https://gist.github.com/Shilo/1353807",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-11-10T01:30:15Z",
+   "files": [
+    {
+     "name": "UIView+Additions.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1353798",
+   "description": "A UIViewController subclass that allows one to easily set the allowed orientations and content orientation.",
+   "url": "https://gist.github.com/Shilo/1353798",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-10T01:24:28Z",
+   "files": [
+    {
+     "name": "OrientatedViewController.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "OrientatedViewController.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1353522",
+   "description": "A simple category for Sparrow that allows one to auto size an SPTextField.",
+   "url": "https://gist.github.com/Shilo/1353522",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-09T23:24:10Z",
+   "files": [
+    {
+     "name": "SPTextField+AutoSize.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTextField+AutoSize.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1350553",
+   "description": "A simple Objective-C wrapper that allows easier use of Associated Objects.",
+   "url": "https://gist.github.com/Shilo/1350553",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-11-09T05:56:09Z",
+   "files": [
+    {
+     "name": "NSObject+AssociatedValues.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1346532",
+   "description": "A Sparrow category that allows support for iPad resolution.",
+   "url": "https://gist.github.com/Shilo/1346532",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-11-07T23:28:06Z",
+   "files": [
+    {
+     "name": "Sparrow+SupportPadResolution.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1346529",
+   "description": "A simple pinch event extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/1346529",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-11-07T23:27:02Z",
+   "files": [
+    {
+     "name": "SHPinchEvent.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPinchEvent.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1346513",
+   "description": "A simple clipped sprite extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/1346513",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-11-07T23:23:28Z",
+   "files": [
+    {
+     "name": "SHClippedSprite.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHClippedSprite.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1292152",
+   "description": "A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.",
+   "url": "https://gist.github.com/Shilo/1292152",
+   "stars": 25,
+   "fork": false,
+   "created": "2011-10-17T07:43:55Z",
+   "files": [
+    {
+     "name": "UIImage+Additions.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1292151",
+   "description": "A SPTexture category for Sparrow that will replace or remove colors.",
+   "url": "https://gist.github.com/Shilo/1292151",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-10-17T07:43:23Z",
+   "files": [
+    {
+     "name": "SPTexture+Additions.h",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1218553",
+   "description": "A simple overflow text extension for Sparrow.",
+   "url": "https://gist.github.com/Shilo/1218553",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-09-15T04:41:45Z",
+   "files": [
+    {
+     "name": "SHOverflowTextField.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHOverflowTextField.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "1085941",
+   "description": "A simple animatable color extension for Sparrow.",
+   "url": "https://gist.github.com/Shilo/1085941",
+   "stars": 2,
+   "fork": false,
+   "created": "2011-07-16T02:54:48Z",
+   "files": [
+    {
+     "name": "SHAnimatableColor.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHAnimatableColor.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "988167",
+   "description": "Brian Ensor's extension for Sparrow's SPTextField class.",
+   "url": "https://gist.github.com/Shilo/988167",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-05-24T05:03:18Z",
+   "files": [
+    {
+     "name": "SPTextField.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SPTextField.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "893746",
+   "description": "A simple finger trail extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/893746",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-30T02:22:36Z",
+   "files": [
+    {
+     "name": "SHFingerTrail.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHFingerTrail.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "888135",
+   "description": "A simple splash screen extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/888135",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-26T08:32:26Z",
+   "files": [
+    {
+     "name": "SHSplashScreen.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHSplashScreen.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "882536",
+   "description": "A simple swipe event extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/882536",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-23T02:57:41Z",
+   "files": [
+    {
+     "name": "SHSwipeEvent.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHSwipeEvent.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "878254",
+   "description": "A simple shake event extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/878254",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-20T10:24:41Z",
+   "files": [
+    {
+     "name": "SHShakeEvent.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHShakeEvent.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "878049",
+   "description": "A robust thumbstick extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/878049",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-03-20T03:35:53Z",
+   "files": [
+    {
+     "name": "SHThumbstick.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHThumbstick.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "878014",
+   "description": "A simple polygon extension for Sparrow 1.X. (OLD VERSION)",
+   "url": "https://gist.github.com/Shilo/878014",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-03-20T02:47:08Z",
+   "files": [
+    {
+     "name": "SHPolygonOld.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHPolygonOld.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "870359",
+   "description": "A simple circle extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/870359",
+   "stars": 1,
+   "fork": false,
+   "created": "2011-03-15T05:50:30Z",
+   "files": [
+    {
+     "name": "SHCircle.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHCircle.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "870334",
+   "description": "A simple motion blur extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/870334",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-15T05:01:36Z",
+   "files": [
+    {
+     "name": "SHMotionBlurSprite.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHMotionBlurSprite.m",
+     "language": "Objective-C"
+    }
+   ]
+  },
+  {
+   "id": "870169",
+   "description": "A simple line extension for Sparrow",
+   "url": "https://gist.github.com/Shilo/870169",
+   "stars": 0,
+   "fork": false,
+   "created": "2011-03-15T01:14:59Z",
+   "files": [
+    {
+     "name": "SHLine.h",
+     "language": "Objective-C"
+    },
+    {
+     "name": "SHLine.m",
+     "language": "Objective-C"
+    }
+   ]
+  }
+ ]
+}

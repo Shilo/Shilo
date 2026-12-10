@@ -1,0 +1,46 @@
+{
+  "_comment": "Who you are. Counts in {braces} are computed on every refresh: {years} from coding_since, {languages} from data/skills.json, {repos} {gists} {stars} {since} from GitHub.",
+  "user": "Shilo",
+  "coding_since": 2001,
+  "tagline": "builds open source tools for game and software developers",
+  "work": {
+    "name": "XIDA",
+    "url": "https://www.xida.net/",
+    "does": "building web, mobile and Unity apps"
+  },
+  "header": {
+    "image": null,
+    "image_example": {
+      "path": "assets/your-image.png",
+      "width": 120,
+      "height": 120,
+      "pixelated": true
+    },
+    "rows": [
+      {
+        "key": "Builds",
+        "value": "Open source tools for game and software devs"
+      },
+      {
+        "key": "Uptime",
+        "value": ["{years}+ years", "{languages}+ languages", "32oz Mountain Dew"]
+      },
+      {
+        "key": "Languages",
+        "pick": ["JavaScript", "TypeScript", "Python", "C#", "C++", "Kotlin", "Lua", "Dart", "Swift", "Objective-C"]
+      },
+      {
+        "key": "Engines",
+        "pick": ["Unity", "Godot", "GameMaker", "Construct", "PixiJS", "Phaser", "libGDX", "Matter.js"]
+      },
+      {
+        "key": "Frameworks",
+        "pick": ["Node.js", "React", "jQuery", "Express", ".NET", "Angular", "Flutter", "Svelte", "Electron", "Ionic"]
+      },
+      {
+        "key": "Shared",
+        "value": ["{repos}+ repos", "{gists}+ gists", "{stars}+ stars"]
+      }
+    ]
+  }
+}
