@@ -47,7 +47,7 @@ def own_gists(snapshot):
 
 def counts(snapshot, today):
     repos, gists = snapshot["repos"], [g for g in snapshot["gists"] if not g["fork"]]
-    years = today.year - IDENTITY["coding_since"]
+    years = today.year - IDENTITY["coding_since_roughly"]
     first = min([year(r["created"]) for r in repos] + [year(g["created"]) for g in gists] or [today.year])
     return {
         # Exact, comma-grouped counts: they are fetched fresh on every run.

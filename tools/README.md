@@ -19,7 +19,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 ## Where each section comes from
 
 - **Header card:** rows from `identity.json`.
-  - `{years}` is counted from `coding_since`.
+  - `{years}` is counted from `coding_since_roughly`, a round year, and shown floored to 5 (25+, 30+), so it never reveals an exact age.
   - `{languages}` is the size of the Skills language list.
   - `{repos}`, `{gists}` and `{stars}` are exact counts from GitHub (stars cover repos and gists).
 - **Intro:** the template's prose, filled with the same counts. The first year comes from your oldest repo or gist.
