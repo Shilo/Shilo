@@ -5,17 +5,36 @@
     "SD2-Caffeine-Mod": "SD2 Caffeine Mod",
     "mimic": "Mimic",
     "bongo-cat-catnip-mod": "Bongo Cat Catnip Mod",
-    "unity-dark-mode": "Unity Dark Mode"
+    "unity-dark-mode": "Unity Dark Mode",
+    "claude-plugins": "Claude Code Plugins"
   },
   "words": {
     "_comment": "Casing for words in names built from slugs and gist file names.",
-    "vscode": "VS Code", "ui": "UI", "api": "API", "fps": "FPS", "2d": "2D", "3d": "3D",
-    "js": "JS", "ai": "AI", "gd": "GD", "npc": "NPC", "pwa": "PWA", "rg": "RG", "uiimage": "UIImage"
+    "vscode": "VS Code",
+    "ui": "UI",
+    "api": "API",
+    "fps": "FPS",
+    "2d": "2D",
+    "3d": "3D",
+    "js": "JS",
+    "ai": "AI",
+    "gd": "GD",
+    "npc": "NPC",
+    "pwa": "PWA",
+    "rg": "RG",
+    "uiimage": "UIImage",
+    "url": "URL"
   },
   "third_party_hosts": [
-    "github.com", "store.steampowered.com", "ionicframework.com", "www.sfml-dev.org", "download.microsoft.com"
+    "github.com",
+    "store.steampowered.com",
+    "ionicframework.com",
+    "www.sfml-dev.org",
+    "download.microsoft.com"
   ],
-  "exclude_repos": ["Shilo"],
+  "exclude_repos": [
+    "Shilo"
+  ],
   "featured": {
     "_comment": "Featured shows the first four pinned repositories. Pin order on your GitHub profile is the order here.",
     "count": 4,
@@ -49,49 +68,83 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos, archived repos and repos without a description are skipped. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects.",
+    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects.",
     "groups": [
       {
         "title": "Tools",
         "open": true,
-        "topics": ["web-app", "image-editor", "asset-browser"],
+        "topics": [
+          "web-app",
+          "image-editor",
+          "asset-browser"
+        ],
         "repos": []
       },
       {
         "title": "Libraries",
         "open": true,
-        "topics": ["i18n", "css-framework", "library"],
-        "repos": ["bronze-ui"]
+        "topics": [
+          "i18n",
+          "css-framework",
+          "library"
+        ],
+        "repos": [
+          "bronze-ui"
+        ]
       },
       {
         "title": "Godot and Unity add-ons",
-        "topics": ["godot-addon", "godot-plugin", "unity-editor", "unitypackage"],
-        "repos": ["tyle-map-editor", "unidote", "unity-fullscreen-play"]
+        "topics": [
+          "godot-addon",
+          "godot-plugin",
+          "unity-editor",
+          "unitypackage"
+        ],
+        "repos": [
+          "tyle-map-editor",
+          "unidote",
+          "unity-fullscreen-play"
+        ]
       },
       {
         "title": "Claude Code plugins",
-        "topics": ["claude", "claude-code"],
-        "repos": ["claude-loves-shelly", "godot-deep-review"]
+        "topics": [
+          "claude",
+          "claude-code"
+        ],
+        "repos": [
+          "claude-loves-shelly",
+          "godot-deep-review"
+        ]
       },
       {
         "title": "Apps and games",
-        "topics": ["web-game", "browser-game", "puzzle-game", "planner"],
+        "topics": [
+          "web-game",
+          "browser-game",
+          "puzzle-game",
+          "planner"
+        ],
         "repos": []
       },
       {
         "title": "Mods",
-        "topics": ["mod"],
-        "repos": []
+        "topics": [
+          "mod"
+        ],
+        "repos": [
+          "SD2-Caffeine-Mod"
+        ]
       }
     ],
-    "limit": 8
+    "limit": 10
   },
   "releases": {
     "limit": 6,
     "max_age_days": 90
   },
   "gists": {
-    "_comment": "Top gists: the most starred, plus the newest one from the last fresh_days. Forks and gists without a description are skipped.",
+    "_comment": "Top gists: the most interesting (stars, fading with age), plus the newest one from the last fresh_days. Forks and gists without a description are skipped. Put gist ids in include to always show them first.",
     "top": 3,
     "more": 8,
     "fresh_days": 60,
@@ -99,7 +152,8 @@
     "exclude": [],
     "titles": {
       "2e064b7010ec172af89404ba0af34854": "Claude Code Notify",
-      "9afb6f95250e9329a23da8cb50cd70a5": "Run Instance Grid"
+      "9afb6f95250e9329a23da8cb50cd70a5": "Run Instance Grid",
+      "30c08aa1c902e1bfc3dc1cd345a29f66": "Trail2D"
     }
   }
 }

@@ -39,45 +39,47 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Tools
 
-- **[Pixilate](https://shilo.github.io/pixilate)**: Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
-- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)**: Keep your PixelLab art packed in one place. Browse, search, play and organize images.
+- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
+- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize images.
 
 ### Libraries
 
-- **[Bronze UI](https://shilo.github.io/bronze-ui)**: A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.
-- **[Whisper i18n](https://shilo.github.io/whisper-i18n)**: Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
+- **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.
+- **[Whisper i18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
 
 ### Gists
 
-- **[UIImage+Additions](https://gist.github.com/Shilo/1292152)**: A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.
 - **[Claude Code Notify](https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854)**: Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.
+- **[UIImage+Additions](https://gist.github.com/Shilo/1292152)**: A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.
 - **[VirtualJoystick](https://gist.github.com/Shilo/003607927ed979b8b5a88f948aaa34dd)**: Engine-agnostic virtual joystick for C#: Dynamic, Fixed and Follow types, dead zone, analog strength, single-finger tracking and preview mode. No nodes, no dependencies.
 
 <details>
-<summary><b>More projects</b>: 14 more across 4 categories</summary>
+<summary><b>More projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
 **Godot and Unity add-ons**
-- **[Mimic](https://shilo.github.io/mimic)**: Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
+- **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 - **[Tyle Map Editor](https://github.com/Shilo/tyle-map-editor)**: Y not map faster? A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.
-- **[PentaTile](https://shilo.github.io/PentaTile)**: Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
-- **[PackRat](https://shilo.github.io/pack-rat)**: Your helpful little companion to fetch, stash, and mount your cheesy content. PackRat is a lightweight Godot addon that downloads, verifies, caches, and mounts DLC/content packs at runtime. Use it for worlds, mods, patches, skins, episodes, asset bundles, or standalone downloadable files.
+- **[PentaTile](https://shilo.github.io/PentaTile)** · [Source](https://github.com/Shilo/PentaTile): Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
+- **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. PackRat is a lightweight Godot addon that downloads, verifies, caches, and mounts DLC/content packs at runtime. Use it for worlds, mods, patches, skins, episodes, asset bundles, or standalone downloadable files.
 - **[Unity Fullscreen Play](https://github.com/Shilo/unity-fullscreen-play)**: "Play Fullscreen" option to have Game tab fill entire screen while playing. Escape or F11 to exit fullscreen.
 - **[PolyPet](https://github.com/Shilo/PolyPet)**: Acute-ly polygon pet creator. Procedural 2D generator inspired by Tamagotchi, Peridot, and Geometry Wars. Supports Unity 6.4+ and Godot .NET 4.6+.
 - **[NeoCade Theme](https://github.com/Shilo/NeoCade-Theme)**: NeoCade is a Godot 4.6 UI Theme addon for polished, accessible, arcade-inspired Control styling. It is designed as a drop-in theme resource for game runtime UI, optional Godot Editor use, and all six Godot export targets: Windows, macOS, Linux, iOS, Android, and Web.
-- **[Unidote](https://shilo.github.io/unidote)**: Cure for cross-engine headaches. A minimal C# scaffold with an engine-agnostic core plus Unity and Godot wrappers.
+- **[Unidote](https://shilo.github.io/unidote)** · [Source](https://github.com/Shilo/unidote): Cure for cross-engine headaches. A minimal C# scaffold with an engine-agnostic core plus Unity and Godot wrappers.
+- **[Unity Dark Mode](https://github.com/Shilo/unity-dark-mode)**: Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.
 
 **Claude Code plugins**
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
-- **[Shilo Claude Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
+- **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
 
 **Apps and games**
-- **[Toadoku](https://shilo.github.io/toadoku)**: Hop into a calmer kind of Sudoku. A frog-themed puzzle game with 100,000 certified puzzles, saved progress and offline play.
+- **[Toadoku](https://shilo.github.io/toadoku)** · [Source](https://github.com/Shilo/toadoku): Hop into a calmer kind of Sudoku. A frog-themed puzzle game with 100,000 certified puzzles, saved progress and offline play.
 - **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan and share Backpack Tech builds for Run! Goddess.
 
 **Mods**
+- **[SD2 Caffeine Mod](https://github.com/Shilo/SD2-Caffeine-Mod)**: A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.
 - **[Bongo Cat Catnip Mod](https://github.com/Shilo/bongo-cat-catnip-mod)**: Catnip-infused mod that brings out Bongo Cat's zoomies and purrs. Includes quality of life features and fixes. Free, safe, and no cheats.
 
 </details>
@@ -87,16 +89,16 @@ I work across the front end, back end and game engines, building tools, engine a
 
 [All gists](https://gist.github.com/Shilo)
 
+- **[VS Code Markdown Preview By Default](https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037)**: Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)
+- **[Claude Statusline](https://gist.github.com/Shilo/3cb6c9f7a2ac05d1801d2bc34f646e88)**: Claude Code status line (for Windows): {progress bar} {context %} | {tokens used/max} | {cost} | {api duration} | {model}
+- **[Trail2D](https://gist.github.com/Shilo/30c08aa1c902e1bfc3dc1cd345a29f66)**: Godot 4 Trail2D.
 - **[NSAttributedString+Attributes](https://gist.github.com/Shilo/6666320)**: A category for NSAttributedString and NSMutableAttributedString to easily get or set sub-attributes.
 - **[NSString+Reverse](https://gist.github.com/Shilo/6409077)**: A category for NSString to reverse string.
 - **[DeviceManager](https://gist.github.com/Shilo/fa77678cd0207e1bad6a)**: Objective-C methods for retrieving iOS device models.
 - **[CallStackSnippet](https://gist.github.com/Shilo/7210063)**: Objective-C snippet for retrieving the call stack information. Useful for finding private classes/methods.
 - **[ArchiveAndPackageApp](https://gist.github.com/Shilo/6525098)**: Bash shell script to clean, archive, and package xcode project. (Script extension can be renamed to .command to make it executable. Script must be located in the same directory as the .xcodeproj file)
-- **[VS Code Markdown Preview By Default](https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037)**: Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)
-- **[JavaSetTimeout](https://gist.github.com/Shilo/207c7ba4a604b7811b77ff17be8580f3)**: Java "setTimeout" equivalent. (Credit: Oleg Mikhailov)
-- **[XDGLScrollView](https://gist.github.com/Shilo/6474058)**: A UIScrollView subclass that will allow a specified GLKViewController to continue rendering, while scrolling.
 
-**By language:** Objective-C 73 · JavaScript 27 · GDScript 24 · Lua 20 · Shell 17 · C# 15 · Markdown 9 · Swift 8
+**By language:** Objective-C 73 · JavaScript 27 · GDScript 24 · Lua 20 · Shell 17 · C# 15 · Swift 8 · Java 6
 
 </details>
 
@@ -122,11 +124,11 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | PixelDoll, PixelLab Pip, Pixilate and 30 more projects | GDScript, TypeScript, JavaScript, HTML | 33 repos · 8 gists |
-| 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 15 repos · 41 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 28 repos · 8 gists |
+| 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
-| 2018–2020 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 21 gists |
-| 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX | 13 repos · 28 gists |
+| 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
+| 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX | 12 repos · 28 gists |
 | 2011–2014 | iOS tools and about 70 Objective-C gists, mostly extensions for the Sparrow game framework | Objective-C, Node.js | 2 repos · 94 gists |
 
 </details>

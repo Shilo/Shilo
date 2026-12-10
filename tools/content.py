@@ -28,6 +28,11 @@ def plus(n):
     return max(step, n // step * step)
 
 
+def md_inline(s):
+    """Escape plain text for a Markdown line: no stray emphasis, code spans or @mentions."""
+    return re.sub(r"([\\*_`\[\]<>])", r"\\\1", s).replace("@", "&#64;")
+
+
 def md_text(s):
     """Escape characters that would break Markdown link text."""
     return re.sub(r"([\[\]\\*_`<>])", r"\\\1", s)
@@ -109,7 +114,7 @@ def gist_title(gist):
         return title
     first = gist["files"][0]["name"] if gist["files"] else gist["id"]
     stem = first.rsplit(".", 1)[0] if "." in first.lstrip(".") else first
-    return humanize(stem)
+    return humanize(stem.replace(".", " "))  # ref.svelte.js -> Ref Svelte
 
 
 # --------------------------------------------------------------- descriptions

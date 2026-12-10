@@ -59,12 +59,15 @@ def main(argv=()):
     svgs = build_header.render(render.counts(snapshot, today))
 
     # Everything rendered without errors: now write.
-    if "--offline" not in argv:
-        github.save_snapshot(snapshot)
     update_featured.commit_images(*featured[1:])
+    changed = bool(featured[1])
     for theme, svg in svgs.items():
-        write_if_changed(ROOT / "assets" / f"header-{theme}.svg", svg)
-    write_if_changed(README, text)
+        changed |= write_if_changed(ROOT / "assets" / f"header-{theme}.svg", svg)
+    changed |= write_if_changed(README, text)
+    # The snapshot follows the visible output: a star or topic that changes nothing a visitor
+    # sees doesn't make a commit. It is always written the first time.
+    if "--offline" not in argv and (changed or github.load_snapshot() is None):
+        github.save_snapshot(snapshot)
 
 
 if __name__ == "__main__":

@@ -29,11 +29,11 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Recently shipped:** each repo's latest release from the last 90 days, newest first.
 - **Tools, Libraries and More projects:** the categories in `showcase.json`.
   - A repo joins the first category whose topics or explicit `repos` list match it.
-  - Featured, archived and undescribed repos are skipped.
+  - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
   - Sorted by stars, then newest.
   - Categories marked `open` get their own heading. The rest sit under "More projects".
   - To add a project, give it a matching topic on GitHub.
-- **Gists:** the most starred gists, plus your newest from the last 60 days.
+- **Gists:** the most starred gists (older stars count for less, so old gists don't crowd out recent work), plus your newest from the last 60 days. Put a gist id in `include` to always show it.
   - Titles come from the first file name; `titles` in `showcase.json` overrides one.
   - "More gists" lists the next ones and a per-language count.
 - **Skills:** `skills.json`.
@@ -53,11 +53,11 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 
 A release workflow in another repo can call `gh api repos/Shilo/Shilo/dispatches -f event_type=refresh-profile`. That needs a token with access to this repo.
 
-1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus all public gists. It saves the result to `generated/github.json`, leaving out volatile fields so unchanged data means no commit.
+1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus all public gists. It saves the result to `generated/github.json`, which is only committed along with a visible change, so a new star alone makes no commit.
 2. `render.py` builds the README from the template, the data files and that snapshot. `build_header.py` draws the card, and `update_featured.py` builds the cards.
 3. The bot commits only when something changed. After 50 quiet days it makes an empty commit, so GitHub doesn't pause the schedule.
 
-**Gist stars:** the Actions token can't read gists through GraphQL. Without help, the refresh reads them through REST, which has no stars, and keeps the star counts from the last snapshot. For live stars, add a repository secret `PROFILE_TOKEN`: a classic personal access token with **no scopes** (public data only).
+**Gist stars:** the Actions token can't read gists through GraphQL. Without help, the refresh reads them through REST, which has no stars, and keeps the star counts from the last snapshot. For live stars, add a repository secret `PROFILE_TOKEN`: a classic personal access token with **no scopes** (public data only). If it expires, runs fall back to the Actions token and warn you; nothing breaks.
 
 **If GitHub is down:** a failed profile or repo fetch changes nothing. A failed pin or gist fetch reuses the last snapshot.
 

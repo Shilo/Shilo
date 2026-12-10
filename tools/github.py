@@ -9,6 +9,7 @@ import json
 import os
 import shutil
 import subprocess
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -65,31 +66,41 @@ PIN_FIELDS = (
 )
 
 
-def token():
-    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if tok:
-        return tok
-    # Local convenience: fall back to the GitHub CLI's token if it is installed.
-    if shutil.which("gh"):
+def tokens():
+    """Tokens to try in order: PROFILE_TOKEN (reads gist stars), then the Actions or local token."""
+    found = [os.environ.get(k) for k in ("PROFILE_TOKEN", "GITHUB_TOKEN", "GH_TOKEN")]
+    found = [t for t in dict.fromkeys(found) if t]
+    if not found and shutil.which("gh"):  # local convenience: the GitHub CLI's login
         out = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True)
         if out.returncode == 0 and out.stdout.strip():
-            return out.stdout.strip()
-    return None
+            found.append(out.stdout.strip())
+    return found
+
+
+def token():
+    return next(iter(tokens()), None)
 
 
 def _request(url, data=None, auth=True):
+    """Tries each token in turn, so an expired PROFILE_TOKEN falls back to the Actions token."""
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-refresh"}
     if data is not None:
         headers["Content-Type"] = "application/json"
-    if auth and (tok := token()):
-        headers["Authorization"] = f"Bearer {tok}"
-    req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=60) as res:
-        return json.load(res)
+    candidates = tokens() if auth else []
+    for i, tok in enumerate(candidates or [None]):
+        attempt = dict(headers, **({"Authorization": f"Bearer {tok}"} if tok else {}))
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=attempt), timeout=60) as res:
+                return json.load(res)
+        except urllib.error.HTTPError as e:
+            if e.code != 401 or i == len(candidates) - 1:
+                raise
+            e.close()
+            print(f"::warning::A GitHub token was rejected (401); trying the next one. Replace PROFILE_TOKEN if it expired.")
 
 
 def _graphql(query, variables):
-    if not token():
+    if not tokens():
         raise RuntimeError("no GITHUB_TOKEN / GH_TOKEN and no `gh auth token`")
     data = _request(f"{API}/graphql", json.dumps({"query": query, "variables": variables}).encode())
     if "errors" in data:
@@ -105,6 +116,7 @@ def readme_heading(text):
     import re
     if not text:
         return None
+    text = re.sub(r"^(```|~~~).*?^\1", "", text, flags=re.M | re.S)  # "# comments" inside code blocks
     match = re.search(r"^#[ \t]+(.+?)[ \t#]*$|<h1[^>]*>(.*?)</h1>", text, re.M | re.I)
     return (match[1] or match[2]).strip() if match else None
 
@@ -146,7 +158,8 @@ def validate_pins(profile):
         raise ValueError("invalid item in GitHub pin list")
     if any(node["__typename"] == "Repository" and set(PIN_FIELDS) - node.keys() for node in nodes):
         raise ValueError("incomplete repository in GitHub pin list")
-    return [_pin(node) for node in nodes]
+    # Only public pins are kept, so a local run with a full-access token never records a private repo.
+    return [_pin(node) for node in nodes if node["__typename"] == "Gist" or node["visibility"] == "PUBLIC"]
 
 
 def gist_url(owner, gist_id):
@@ -198,11 +211,12 @@ def fetch_gists_graphql(login):
 
 
 def fetch_gists_rest(login, previous):
-    """REST works with the Actions token but has no star or fork data: reuse it from the last snapshot."""
+    """Public REST listing (no token: the Actions token is refused here). It has no star or fork
+    data, so those are reused from the last snapshot."""
     known = {g["id"]: g for g in previous or []}
     gists, page = [], 1
     while True:
-        batch = _request(f"{API}/users/{login}/gists?per_page=100&page={page}")
+        batch = _request(f"{API}/users/{login}/gists?per_page=100&page={page}", auth=False)
         for g in batch:
             if g.get("public") is not True:  # an owner's own token also lists secret gists
                 continue

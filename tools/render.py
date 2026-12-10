@@ -11,7 +11,7 @@ from html import escape
 import build_header
 import update_featured
 from content import (HISTORY, IDENTITY, ROOT, SHOWCASE, SKILLS, USER, clean_description,
-                     display_name, gist_title, md_text, plus, project_link)
+                     display_name, gist_title, md_inline, md_text, plus, project_link)
 
 TEMPLATE = ROOT / "templates" / "README.md"
 SEP = " · "
@@ -29,6 +29,14 @@ def year(stamp):
 def by_stars(items):
     """Most stars first; ties go to the newest."""
     return sorted(sorted(items, key=lambda x: x["created"], reverse=True), key=lambda x: -x["stars"])
+
+
+def by_interest(gists, today):
+    """Stars fade with age, so a 25-star gist from 2011 doesn't outrank this year's work forever."""
+    def score(g):
+        age = (today - datetime.fromisoformat(g["created"].replace("Z", "+00:00"))).days / 365.25
+        return g["stars"] / (1 + max(0.0, age))
+    return sorted(sorted(gists, key=lambda g: g["created"], reverse=True), key=lambda g: -score(g))
 
 
 def own_gists(snapshot):
@@ -61,9 +69,11 @@ def categorize(snapshot):
     groups = SHOWCASE["categories"]["groups"]
     out = {g["title"]: [] for g in groups}
     for repo in snapshot["repos"]:
-        if repo["name"] in skip or repo["archived"] or not repo["description"]:
+        if repo["name"] in skip or not repo["description"]:
             continue
         for g in groups:
+            if repo["archived"] and repo["name"] not in g["repos"]:  # archived only when named
+                continue
             if repo["name"] in g["repos"] or set(repo["topics"]) & set(g["topics"]):
                 out[g["title"]].append(repo)
                 break
@@ -75,7 +85,7 @@ def top_gists(snapshot, today):
     cfg = SHOWCASE["gists"]
     pool = own_gists(snapshot)
     by_id = {g["id"]: g for g in pool}
-    ranked = by_stars(pool)
+    ranked = by_interest(pool, today)
     picks = [by_id[i] for i in cfg["include"] if i in by_id][: cfg["top"]]
     fresh_cut = (today - timedelta(days=cfg["fresh_days"])).isoformat()
     newest = next((g for g in pool if g["created"] >= fresh_cut), None)  # pool is newest first
@@ -95,12 +105,14 @@ def top_gists(snapshot, today):
 
 def repo_line(repo, by_name):
     name = md_text(display_name(repo["name"], by_name))
-    desc = clean_description(repo["description"], f"{USER}/{repo['name']}")
-    return f"- **[{name}]({project_link(repo['url'], repo['homepage'])})**: {desc}"
+    desc = md_inline(clean_description(repo["description"], f"{USER}/{repo['name']}"))
+    link = project_link(repo["url"], repo["homepage"])
+    source = f" · [Source]({repo['url']})" if link != repo["url"] else ""
+    return f"- **[{name}]({link})**{source}: {desc}"
 
 
 def gist_line(gist):
-    desc = clean_description(gist["description"])
+    desc = md_inline(clean_description(gist["description"]))
     return f"- **[{md_text(gist_title(gist))}]({gist['url']})**: {desc}"
 
 
@@ -129,10 +141,9 @@ def projects_more(groups, by_name):
         if not g.get("open") and groups[g["title"]]:
             blocks.append(f"**{g['title']}**\n" + "\n".join(repo_line(r, by_name) for r in groups[g["title"]]))
     closed = [g["title"] for g in SHOWCASE["categories"]["groups"] if not g.get("open") and groups[g["title"]]]
-    total = sum(len(groups[t]) for t in closed)
     links = f"[All repositories](https://github.com/{USER}?tab=repositories)"
-    return (f"<details>\n<summary><b>More projects</b>: {total} more across "
-            f"{len(closed)} categories</summary>\n\n"
+    return (f"<details>\n<summary><b>More projects</b>: {SEP.join(closed)}"
+            f"</summary>\n\n"
             f"{links}\n\n" + "\n\n".join(blocks) + "\n\n</details>")
 
 
@@ -145,7 +156,8 @@ def gists_top(picks):
 def gists_more(snapshot, rest):
     cfg = SHOWCASE["gists"]
     gists = [g for g in snapshot["gists"] if not g["fork"]]
-    langs = Counter(f["language"] for g in gists for f in g["files"][:1] if f["language"])
+    langs = Counter(f["language"] for g in gists for f in g["files"][:1]
+                    if f["language"] and f["language"] not in ("Markdown", "Text"))
     by_lang = SEP.join(f"{escape(lang)} {n}" for lang, n in langs.most_common(8))
     lines = "\n".join(gist_line(g) for g in rest[: cfg["more"]])
     return (f"<details>\n<summary><b>More gists</b>: {len(gists)} public, most in "
@@ -178,7 +190,7 @@ def _shared(repos, gists):
 
 
 def history(snapshot, by_name, today):
-    repos = snapshot["repos"]
+    repos = [r for r in snapshot["repos"] if r["name"] not in SHOWCASE["exclude_repos"] and r["description"]]
     gists = [g for g in snapshot["gists"] if not g["fork"]]
 
     def within(items, a, b):
@@ -195,13 +207,17 @@ def history(snapshot, by_name, today):
     last = max(p["to"] for p in periods)
     if today.year > last:  # automatic row for the years after the hand-written ones
         a, b = last + 1, today.year
-        recent = sorted(within(repos, a, b), key=lambda r: -r["stars"])
-        names = [display_name(r["name"], by_name) for r in recent[:3]]
-        more = len(recent) - len(names)
-        what = ", ".join(names) + (f" and {more} more projects" if more > 0 else "")
+        recent = by_stars(within(repos, a, b))
+        skip = featured_names(snapshot)
+        names = [display_name(r["name"], by_name) for r in recent if r["name"] not in skip][:3]
+        what = ("The featured projects above, plus " if skip & {r["name"] for r in recent} else "") + ", ".join(names)
         langs = Counter(r["language"] for r in recent if r["language"])
         rows.append((_years(a, b), what, ", ".join(l for l, _ in langs.most_common(4)),
                      _shared(recent, within(gists, a, b))))
+    covered = {y for p in periods for y in range(p["from"], p["to"] + 1)}
+    for y in sorted({year(x["created"]) for x in repos + gists} - covered):
+        if y <= last:
+            print(f"::warning::data/history.json: no period covers {y}, so its work isn't in the Timeline")
     for p in periods:
         a, b = p["from"], p["to"]
         what = re.sub(r"\{gists:([^}]+)\}", lambda m: gist_count(m, a, b), p["what"])

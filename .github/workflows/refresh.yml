@@ -28,8 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: "3.13"
       - name: Test generators
@@ -38,8 +38,10 @@ jobs:
         run: python tools/refresh.py
         env:
           # Optional PROFILE_TOKEN: a classic token with no scopes. It lets GraphQL read gist stars,
-          # which the Actions token can't; without it, stars carry over from generated/github.json.
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          # which the Actions token can't. If it is missing or expired, the run falls back to
+          # GITHUB_TOKEN and carries gist stars over from generated/github.json.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
           git add README.md assets/header-dark.svg assets/header-light.svg generated

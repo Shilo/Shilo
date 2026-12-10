@@ -138,6 +138,49 @@ class SectionTests(unittest.TestCase):
         self.assertNotIn("### Tools", text)  # its only repo is featured
 
 
+class ReviewFixTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(redirect_stdout(StringIO()))
+
+    def test_old_stars_fade(self):
+        snap = snapshot(gists=[gist("old", 25, created="2011-01-01T00:00:00Z"),
+                               gist("recent", 4, created="2026-01-01T00:00:00Z"),
+                               gist("mid", 1, created="2013-01-01T00:00:00Z")])
+        self.assertEqual([g["id"] for g in render.by_interest(snap["gists"], TODAY)], ["recent", "old", "mid"])
+
+    def test_archived_only_when_named(self):
+        snap = snapshot(repos=[repo("SD2-Caffeine-Mod", archived=True), repo("gone", topics=["mod"], archived=True)])
+        self.assertEqual([r["name"] for r in render.categorize(snap)["Mods"]], ["SD2-Caffeine-Mod"])
+
+    def test_descriptions_are_markdown_safe(self):
+        line = render.gist_line(gist("a", description="Set my_var *now* via `x` and ping @someone"))
+        self.assertIn(r"my\_var \*now\* via \`x\` and ping &#64;someone", line)
+
+    def test_project_line_adds_source_link(self):
+        line = render.repo_line(repo("a", homepage="https://a.example/"), {})
+        self.assertIn("**[A](https://a.example)** · [Source](https://github.com/Shilo/a):", line)
+
+    def test_heading_ignores_code_blocks_and_private_pins_dropped(self):
+        self.assertIsNone(github.readme_heading("Intro\n```bash\n# install deps\n```\n"))
+        user = {"itemShowcase": {"hasPinnedItems": True},
+                "pinnedItems": {"totalCount": 2, "nodes": [pin("pub"), dict(pin("priv"), visibility="PRIVATE")]}}
+        self.assertEqual([p["name"] for p in github.validate_pins(user)], ["pub"])
+
+    def test_expired_token_falls_back(self):
+        import urllib.error
+        calls = []
+
+        def fake_open(req, timeout):
+            calls.append(req.get_header("Authorization"))
+            if len(calls) == 1:
+                raise urllib.error.HTTPError(req.full_url, 401, "Bad credentials", {}, None)
+            return StringIO('{"ok": true}')
+        with (patch.dict("os.environ", {"PROFILE_TOKEN": "dead", "GITHUB_TOKEN": "live"}, clear=False),
+              patch("urllib.request.urlopen", fake_open)):
+            self.assertEqual(github._request("https://api.github.com/x"), {"ok": True})
+        self.assertEqual(calls, ["Bearer dead", "Bearer live"])
+
+
 class FetchFallbackTests(unittest.TestCase):
     def setUp(self):
         self.enterContext(redirect_stdout(StringIO()))
