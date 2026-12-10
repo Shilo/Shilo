@@ -1,7 +1,7 @@
 {
   "_comment": "Who you are. Counts in {braces} are computed on every refresh: {years} from coding_since_roughly (a round year, shown floored to 5: 25+, 30+), {languages} from data/skills.json, {repos} {gists} {stars} {since} from GitHub.",
   "user": "Shilo",
-  "coding_since_roughly": 2000,
+  "coding_since_roughly": 1998,
   "tagline": "builds open source tools for game and software developers",
   "work": {
     "name": "XIDA",
