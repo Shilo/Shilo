@@ -94,12 +94,12 @@ I work across the front end, back end and game engines, building tools, engine a
 
 - **[VS Code Markdown Preview By Default](https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037)**: Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)
 - **[Claude Statusline](https://gist.github.com/Shilo/3cb6c9f7a2ac05d1801d2bc34f646e88)**: Claude Code status line (for Windows): {progress bar} {context %} | {tokens used/max} | {cost} | {api duration} | {model}
+- **[Game Speed Injection](https://gist.github.com/Shilo/af19dabd4d438ae8f40516b83cea7b3d)**: Web game/app speed modifier. \[Use responsibility, dont cheat multiplayer games\]
 - **[Trail2D](https://gist.github.com/Shilo/30c08aa1c902e1bfc3dc1cd345a29f66)**: Godot 4 Trail2D.
-- **[NSAttributedString+Attributes](https://gist.github.com/Shilo/6666320)**: A category for NSAttributedString and NSMutableAttributedString to easily get or set sub-attributes.
-- **[NSString+Reverse](https://gist.github.com/Shilo/6409077)**: A category for NSString to reverse string.
-- **[DeviceManager](https://gist.github.com/Shilo/fa77678cd0207e1bad6a)**: Objective-C methods for retrieving iOS device models.
-- **[CallStackSnippet](https://gist.github.com/Shilo/7210063)**: Objective-C snippet for retrieving the call stack information. Useful for finding private classes/methods.
-- **[ArchiveAndPackageApp](https://gist.github.com/Shilo/6525098)**: Bash shell script to clean, archive, and package xcode project. (Script extension can be renamed to .command to make it executable. Script must be located in the same directory as the .xcodeproj file)
+- **[Run Instance Grid](https://gist.github.com/Shilo/9afb6f95250e9329a23da8cb50cd70a5)**: Automatically tile multiple Godot "Run Instances" windows launched from the editor, making local multiplayer testing easier. (Based on foxssake/netfox)
+- **[Commit URL](https://gist.github.com/Shilo/fd27621055966380d3e8912120bd955a)**: Claude Code command: generate commit URLs from git remote
+- **[VS Code Launch Without Debugger](https://gist.github.com/Shilo/9c24129a619344542ef9add15868118e)**: VS Code: Run launch.json configs without the debugger toolbar — workaround using background tasks + instant-exit node to keep commands in the launch dropdown without attaching a debugger
+- **[Ref Svelte](https://gist.github.com/Shilo/62e74e920232efabe3d6bf6e3893b99c)**: Svelte 5 ref wrapper for universal reactivity. (Not sure if it's useful)
 
 **By language:** Objective-C 73 · JavaScript 27 · GDScript 24 · Lua 20 · Shell 17 · C# 15 · Swift 8 · Java 6
 

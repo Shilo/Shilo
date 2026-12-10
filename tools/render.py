@@ -31,11 +31,12 @@ def by_stars(items):
     return sorted(sorted(items, key=lambda x: x["created"], reverse=True), key=lambda x: -x["stars"])
 
 
-def by_interest(gists, today):
-    """Stars fade with age, so a 25-star gist from 2011 doesn't outrank this year's work forever."""
+def by_interest(gists, today, bonus=0):
+    """Stars fade with age, so a 25-star gist from 2011 doesn't outrank this year's work forever.
+    A bonus counts every gist as starred, which lets fresh unstarred gists rise."""
     def score(g):
         age = (today - datetime.fromisoformat(g["created"].replace("Z", "+00:00"))).days / 365.25
-        return g["stars"] / (1 + max(0.0, age))
+        return (g["stars"] + bonus) / (1 + max(0.0, age))
     return sorted(sorted(gists, key=lambda g: g["created"], reverse=True), key=lambda g: -score(g))
 
 
@@ -100,7 +101,8 @@ def top_gists(snapshot, today):
             picks.append(g)
     if newest and newest not in picks and len(picks) < cfg["top"]:
         picks.append(newest)
-    rest = [g for g in ranked if g not in picks]
+    # The longer list favors recent work: one star from 2013 shouldn't beat last month's gist.
+    rest = [g for g in by_interest(pool, today, bonus=1) if g not in picks]
     return picks, rest
 
 
