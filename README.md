@@ -64,7 +64,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
-**Recently shipped:** [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
+**Recently shipped:** [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -110,8 +110,8 @@ I work across the front end, back end and game engines, building tools, engine a
 **Recent**
 - **[VS Code Markdown Preview By Default](https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037)**: Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)
 - **[Claude Statusline](https://gist.github.com/Shilo/3cb6c9f7a2ac05d1801d2bc34f646e88)**: Claude Code status line (for Windows): {progress bar} {context %} | {tokens used/max} | {cost} | {api duration} | {model}
-- **[Game Speed Injection](https://gist.github.com/Shilo/af19dabd4d438ae8f40516b83cea7b3d)**: Web game/app speed modifier. \[Use responsibility, dont cheat multiplayer games\]
 - **[Trail2D](https://gist.github.com/Shilo/30c08aa1c902e1bfc3dc1cd345a29f66)**: Godot 4 Trail2D.
+- **[Game Speed Injection](https://gist.github.com/Shilo/af19dabd4d438ae8f40516b83cea7b3d)**: Web game/app speed modifier. \[Use responsibility, dont cheat multiplayer games\]
 - **[Run Instance Grid](https://gist.github.com/Shilo/9afb6f95250e9329a23da8cb50cd70a5)**: Automatically tile multiple Godot "Run Instances" windows launched from the editor, making local multiplayer testing easier. (Based on foxssake/netfox)
 - **[Commit URL](https://gist.github.com/Shilo/fd27621055966380d3e8912120bd955a)**: Claude Code command: generate commit URLs from git remote
 - **[VS Code Launch Without Debugger](https://gist.github.com/Shilo/9c24129a619344542ef9add15868118e)**: VS Code: Run launch.json configs without the debugger toolbar — workaround using background tasks + instant-exit node to keep commands in the launch dropdown without attaching a debugger
