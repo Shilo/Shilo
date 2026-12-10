@@ -26,17 +26,18 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Featured:** your first four repository pins.
   - Name: an exception in `showcase.json` names, else the repo README's first heading, else the slug in Title Case.
   - Image: a curated image in `showcase.json` media, else the repo's custom social preview (cached under `assets/featured/`), else a generated title card.
-- **Recently shipped:** each repo's latest release from the last 90 days, newest first.
+- **Page layout:** Featured, Tools and Libraries are open. Skills, Projects, Gists and Timeline are collapsed sections, in that order.
+- **Recently shipped:** each repo's latest release from the last 90 days, newest first, at the top of the Projects section.
 - **Tools, Libraries and More projects:** the categories in `showcase.json`.
   - A repo joins the first category whose topics or explicit `repos` list match it.
   - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
   - Sorted by stars, then newest.
-  - Categories marked `open` get their own heading. The rest sit under "More projects".
+  - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
 - **Gists:** the most starred gists (older stars count for less, so old gists don't crowd out recent work), plus your newest from the last 60 days. Put a gist id in `include` to always show it.
   - Titles come from the first file name; `titles` in `showcase.json` overrides one.
-  - "More gists" lists the next ones and a per-language count.
+  - All gists sit in the collapsed Gists section: Popular first, then Recent (newer gists favored), then a per-language count.
 - **Skills:** `skills.json`.
 - **Timeline:** your rows from `history.json`.
   - The Shared column counts repos and gists created in each period.

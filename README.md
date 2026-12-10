@@ -35,8 +35,6 @@ I work across the front end, back end and game engines, building tools, engine a
   </tr>
 </table>
 
-**Recently shipped:** [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
-
 ### Tools
 
 - **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
@@ -48,7 +46,25 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Whisper i18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
 
 <details>
-<summary><b>More projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
+<summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>
+<br>
+
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Go · Kotlin · Lua · Ruby · Dart · Swift · VB.NET · Perl · GDScript · Delphi · Scratch · Luau · Visual Basic 6 · Objective-C · GLSL · HLSL · Batch · GML · ActionScript · AppleScript · AutoHotkey · BASIC · Objective-C++ · Godot Shading Language · DarkBASIC</td></tr>
+  <tr><td><b>Game engines</b></td><td>Unity · Godot · Roblox Studio · GameMaker · RPG Maker · Cocos Creator · Construct · GameSalad · Torque 2D</td></tr>
+  <tr><td><b>Game frameworks</b></td><td>Three.js · OpenGL ES · PixiJS · Phaser · libGDX · Cocos2d · Matter.js · XNA · Photon · Kaboom.js · Harmony · Starling · Sparrow</td></tr>
+  <tr><td><b>Front end</b></td><td>React · jQuery · Tailwind CSS · Angular · Bootstrap · Redux · Material UI · Svelte · SvelteKit · Adobe Flash · Adobe Flex</td></tr>
+  <tr><td><b>Back end and data</b></td><td>Node.js · MongoDB · Express · .NET · FastAPI · WordPress · Socket.IO · discord.py</td></tr>
+  <tr><td><b>Mobile and desktop</b></td><td>Flutter · Electron · Ionic · Tauri · Cordova · Capacitor · Jetpack Compose · Adobe AIR</td></tr>
+  <tr><td><b>Tools</b></td><td>Git · Docker · Vite · Playwright · Vitest · Jekyll</td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
+
+**Recently shipped:** [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16) · [PixelLab Pip v3.3.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.3.0)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -81,17 +97,17 @@ I work across the front end, back end and game engines, building tools, engine a
 
 </details>
 
-### Gists
+<details>
+<summary><b>Gists</b>: 228 public, most in Objective-C · JavaScript · GDScript</summary>
 
+[All gists](https://gist.github.com/Shilo)
+
+**Popular**
 - **[Claude Code Notify](https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854)**: Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.
 - **[UIImage+Additions](https://gist.github.com/Shilo/1292152)**: A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.
 - **[VirtualJoystick](https://gist.github.com/Shilo/003607927ed979b8b5a88f948aaa34dd)**: Engine-agnostic virtual joystick for C#: Dynamic, Fixed and Follow types, dead zone, analog strength, single-finger tracking and preview mode. No nodes, no dependencies.
 
-<details>
-<summary><b>More gists</b>: 228 public, most in Objective-C · JavaScript · GDScript</summary>
-
-[All gists](https://gist.github.com/Shilo)
-
+**Recent**
 - **[VS Code Markdown Preview By Default](https://gist.github.com/Shilo/8517464bca255b39c7afa7d323b23037)**: Open Markdown files in preview mode by default in VS Code (and forks like Cursor, Antigravity)
 - **[Claude Statusline](https://gist.github.com/Shilo/3cb6c9f7a2ac05d1801d2bc34f646e88)**: Claude Code status line (for Windows): {progress bar} {context %} | {tokens used/max} | {cost} | {api duration} | {model}
 - **[Game Speed Injection](https://gist.github.com/Shilo/af19dabd4d438ae8f40516b83cea7b3d)**: Web game/app speed modifier. \[Use responsibility, dont cheat multiplayer games\]
@@ -102,22 +118,6 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Ref Svelte](https://gist.github.com/Shilo/62e74e920232efabe3d6bf6e3893b99c)**: Svelte 5 ref wrapper for universal reactivity. (Not sure if it's useful)
 
 **By language:** Objective-C 73 · JavaScript 27 · GDScript 24 · Lua 20 · Shell 17 · C# 15 · Swift 8 · Java 6
-
-</details>
-
-<details>
-<summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>
-<br>
-
-<table>
-  <tr><td><b>Languages</b></td><td>JavaScript · TypeScript · HTML/CSS · SQL · Python · Bash · Java · C# · C++ · PowerShell · C · PHP · Go · Kotlin · Lua · Ruby · Dart · Swift · VB.NET · Perl · GDScript · Delphi · Scratch · Luau · Visual Basic 6 · Objective-C · GLSL · HLSL · Batch · GML · ActionScript · AppleScript · AutoHotkey · BASIC · Objective-C++ · Godot Shading Language · DarkBASIC</td></tr>
-  <tr><td><b>Game engines</b></td><td>Unity · Godot · Roblox Studio · GameMaker · RPG Maker · Cocos Creator · Construct · GameSalad · Torque 2D</td></tr>
-  <tr><td><b>Game frameworks</b></td><td>Three.js · OpenGL ES · PixiJS · Phaser · libGDX · Cocos2d · Matter.js · XNA · Photon · Kaboom.js · Harmony · Starling · Sparrow</td></tr>
-  <tr><td><b>Front end</b></td><td>React · jQuery · Tailwind CSS · Angular · Bootstrap · Redux · Material UI · Svelte · SvelteKit · Adobe Flash · Adobe Flex</td></tr>
-  <tr><td><b>Back end and data</b></td><td>Node.js · MongoDB · Express · .NET · FastAPI · WordPress · Socket.IO · discord.py</td></tr>
-  <tr><td><b>Mobile and desktop</b></td><td>Flutter · Electron · Ionic · Tauri · Cordova · Capacitor · Jetpack Compose · Adobe AIR</td></tr>
-  <tr><td><b>Tools</b></td><td>Git · Docker · Vite · Playwright · Vitest · Jekyll</td></tr>
-</table>
 
 </details>
 

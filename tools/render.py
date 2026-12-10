@@ -141,7 +141,7 @@ def highlights(groups, by_name):
     return "\n\n".join(blocks)
 
 
-def projects_more(groups, by_name):
+def projects_more(groups, by_name, shipped_line=""):
     blocks = []
     for g in SHOWCASE["categories"]["groups"]:
         if not g.get("open") and groups[g["title"]]:
@@ -150,29 +150,29 @@ def projects_more(groups, by_name):
     if not closed:
         return ""
     links = f"[All repositories](https://github.com/{USER}?tab=repositories)"
-    return (f"<details>\n<summary><b>More projects</b>: {SEP.join(closed)}"
-            f"</summary>\n\n"
+    top = f"{shipped_line}\n\n" if shipped_line else ""
+    return (f"<details>\n<summary><b>Projects</b>: {SEP.join(closed)}"
+            f"</summary>\n\n{top}"
             f"{links}\n\n" + "\n\n".join(blocks) + "\n\n</details>")
 
 
-def gists_top(picks):
-    if not picks:
-        return ""
-    return "### Gists\n\n" + "\n".join(gist_line(g) for g in picks)
-
-
-def gists_more(snapshot, rest):
+def gists_more(snapshot, rest, picks=()):
     cfg = SHOWCASE["gists"]
     gists = [g for g in snapshot["gists"] if not g["fork"]]
     langs = Counter(f["language"] for g in gists for f in g["files"][:1]
                     if f["language"] and f["language"] not in ("Markdown", "Text"))
     by_lang = SEP.join(f"{escape(lang)} {n}" for lang, n in langs.most_common(8))
-    lines = "\n".join(gist_line(g) for g in rest[: cfg["more"]])
     if not gists:
         return ""
-    return (f"<details>\n<summary><b>More gists</b>: {len(gists)} public, most in "
+    parts = [f"[All gists](https://gist.github.com/{USER})"]
+    if picks:
+        parts.append("**Popular**\n" + "\n".join(gist_line(g) for g in picks))
+    if rest[: cfg["more"]]:
+        parts.append("**Recent**\n" + "\n".join(gist_line(g) for g in rest[: cfg["more"]]))
+    parts.append(f"**By language:** {by_lang}")
+    return (f"<details>\n<summary><b>Gists</b>: {len(gists)} public, most in "
             f"{SEP.join(lang for lang, _ in langs.most_common(3))}</summary>\n\n"
-            f"[All gists](https://gist.github.com/{USER})\n\n{lines}\n\n**By language:** {by_lang}\n\n</details>")
+            + "\n\n".join(parts) + "\n\n</details>")
 
 
 def skills():
@@ -269,11 +269,9 @@ def readme(snapshot, featured_block, today):
         "gists_url": f"https://gist.github.com/{USER}",
         "work_name": work["name"], "work_url": work["url"], "work_does": work["does"],
         "featured": featured_block,
-        "shipped": shipped(snapshot, by_name, today),
         "highlights": highlights(groups, by_name),
-        "gists_top": gists_top(picks),
-        "projects_more": projects_more(groups, by_name),
-        "gists_more": gists_more(snapshot, rest),
+        "projects_section": projects_more(groups, by_name, shipped(snapshot, by_name, today)),
+        "gists_section": gists_more(snapshot, rest, picks),
         "skills": skills(),
         "history": history(snapshot, by_name, today),
     }

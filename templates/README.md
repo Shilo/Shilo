@@ -4,17 +4,13 @@ I work across the front end, back end and game engines, building tools, engine a
 
 {{featured}}
 
-{{shipped}}
-
 {{highlights}}
 
-{{projects_more}}
-
-{{gists_top}}
-
-{{gists_more}}
-
 {{skills}}
+
+{{projects_section}}
+
+{{gists_section}}
 
 {{history}}
 
