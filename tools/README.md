@@ -21,7 +21,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Header card:** rows from `identity.json`.
   - `{years}` is counted from `coding_since`.
   - `{languages}` is the size of the Skills language list.
-  - `{repos}`, `{gists}` and `{stars}` are counted on GitHub and rounded down (`228` → `200+`).
+  - `{repos}`, `{gists}` and `{stars}` are exact counts from GitHub (stars cover repos and gists).
 - **Intro:** the template's prose, filled with the same counts. The first year comes from your oldest repo or gist.
 - **Featured:** your first four repository pins.
   - Name: an exception in `showcase.json` names, else the repo README's first heading, else the slug in Title Case.

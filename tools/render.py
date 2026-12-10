@@ -11,7 +11,7 @@ from html import escape
 import build_header
 import update_featured
 from content import (HISTORY, IDENTITY, ROOT, SHOWCASE, SKILLS, USER, clean_description,
-                     display_name, gist_title, md_inline, md_text, plus, project_link)
+                     display_name, gist_title, md_inline, md_text, project_link)
 
 TEMPLATE = ROOT / "templates" / "README.md"
 SEP = " · "
@@ -50,11 +50,12 @@ def counts(snapshot, today):
     years = today.year - IDENTITY["coding_since"]
     first = min([year(r["created"]) for r in repos] + [year(g["created"]) for g in gists] or [today.year])
     return {
-        "repos": plus(len(repos)),
-        "gists": plus(len(gists)),
-        "stars": plus(sum(r["stars"] for r in repos)),
-        "years": max(5, years // 5 * 5),
-        "languages": plus(len(SKILLS["lists"]["languages"])),
+        # Exact, comma-grouped counts: they are fetched fresh on every run.
+        "repos": f"{len(repos):,}",
+        "gists": f"{len(gists):,}",
+        "stars": f"{sum(r['stars'] for r in repos) + sum(g['stars'] for g in gists):,}",
+        "years": max(5, years // 5 * 5),  # an age, not a count: stays "25+"
+        "languages": f"{len(SKILLS['lists']['languages']):,}",
         "since": first,
     }
 

@@ -23,7 +23,7 @@
       },
       {
         "key": "Uptime",
-        "value": ["{years}+ years", "{languages}+ languages", "32oz Mountain Dew"]
+        "value": ["{years}+ years", "{languages} languages", "32oz Mountain Dew"]
       },
       {
         "key": "Languages",
@@ -39,7 +39,7 @@
       },
       {
         "key": "Shared",
-        "value": ["{repos}+ repos", "{gists}+ gists", "{stars}+ stars"]
+        "value": ["{repos} repos", "{gists} gists", "{stars} stars"]
       }
     ]
   }

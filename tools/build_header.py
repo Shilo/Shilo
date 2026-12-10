@@ -138,7 +138,7 @@ def rows(counts):
 
 
 def title(counts):
-    return f"{USER} {IDENTITY['tagline']}. {counts['years']}+ years, {counts['languages']}+ languages."
+    return f"{USER} {IDENTITY['tagline']}. {counts['years']}+ years, {counts['languages']} languages."
 
 
 def render(counts):

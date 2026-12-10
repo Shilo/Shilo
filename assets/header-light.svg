@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="353" viewBox="0 0 640 353" role="img" aria-labelledby="t">
-<title id="t">Shilo builds open source tools for game and software developers. 25+ years, 30+ languages.</title>
+<title id="t">Shilo builds open source tools for game and software developers. 25+ years, 37 languages.</title>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:17px;white-space:pre}
 @keyframes blink{0%,49%{fill-opacity:1}50%,100%{fill-opacity:0}}
@@ -12,7 +12,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="28" y="79" fill="#9a5b13" font-weight="700">Builds</text>
 <text x="141" y="79" fill="#1f2328">Open source tools for game and software devs</text>
 <text x="28" y="106" fill="#9a5b13" font-weight="700">Uptime</text>
-<text x="141" y="106" fill="#1f2328">25+ years · 30+ languages · 32oz Mountain Dew</text>
+<text x="141" y="106" fill="#1f2328">25+ years · 37 languages · 32oz Mountain Dew</text>
 <text x="28" y="133" fill="#9a5b13" font-weight="700">Languages</text>
 <text x="141" y="133" fill="#1f2328">JavaScript · TypeScript · Python · C# · C++</text>
 <text x="141" y="160" fill="#1f2328">Kotlin · Lua · Dart · Swift · Objective-C</text>
@@ -23,6 +23,6 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="141" y="241" fill="#1f2328">Node.js · React · jQuery · Express · .NET</text>
 <text x="141" y="268" fill="#1f2328">Angular · Flutter · Svelte · Electron · Ionic</text>
 <text x="28" y="295" fill="#9a5b13" font-weight="700">Shared</text>
-<text x="141" y="295" fill="#1f2328">70+ repos · 200+ gists · 150+ stars</text>
+<text x="141" y="295" fill="#1f2328">71 repos · 228 gists · 247 stars</text>
 <text x="28" y="330"><tspan fill="#1a7f37">Shilo@GitHub</tspan><tspan fill="#656d76">:~$ </tspan><tspan class="cursor" fill="#1f2328">█</tspan></text>
 </svg>
