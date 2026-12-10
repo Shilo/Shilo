@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.error import URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from content import SHOWCASE, USER, clean_description, display_name, https_url, tidy_link
+from content import SHOWCASE, USER, clean_description, display_name, https_url, project_link
 from featured_thumbnail import render as render_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -114,14 +114,15 @@ def card(pin, downloads, used_images, repos_by_name, site):
     source = https_url(pin["url"], "github.com")
     if source is None:
         raise ValueError("invalid repository URL in GitHub pin list")
-    homepage = https_url(pin["homepageUrl"])
-    destination = tidy_link(homepage) if homepage else source
+    destination = project_link(source, pin["homepageUrl"])
     link = f'<a href="{escape(destination)}">'
     lines = ['    <td width="50%" valign="top">']
     path, alt = image_for(pin, name, downloads) or title_image(pin, name, downloads, site)
     used_images.add(path)
     lines.append(f'      {link}<img src="{escape(path)}" alt="{escape(alt)}"></a>')
-    title = f'<b>{link}{escape(name)}</a></b> · <a href="{escape(source)}">Source</a>'
+    title = f'<b>{link}{escape(name)}</a></b>'
+    if destination != source:
+        title += f' · <a href="{escape(source)}">Source</a>'
     lines.append("      <br>" + title)
     if description := description_for(pin):
         lines.append("      <br>" + escape(description, quote=False))

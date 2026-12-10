@@ -8,9 +8,9 @@ I work across the front end, back end and game engines, building tools, engine a
 
 {{highlights}}
 
-{{gists_top}}
-
 {{projects_more}}
+
+{{gists_top}}
 
 {{gists_more}}
 

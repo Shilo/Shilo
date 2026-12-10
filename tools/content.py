@@ -23,9 +23,11 @@ DESCRIPTION_URL = re.compile(r"<https?://[^\s<>]+>|https?://[^\s<>]+")
 
 
 def plus(n):
-    """Round down for "N+" counts: 104 -> 100, 252 -> 250, 47 -> 40."""
+    """Round down for "N+" counts: 104 -> 100, 252 -> 250, 47 -> 40. Under 10 stays exact."""
+    if n < 10:
+        return n
     step = 10 if n < 100 else 50
-    return max(step, n // step * step)
+    return n // step * step
 
 
 def md_inline(s):
@@ -104,7 +106,8 @@ def display_name(repo_name, repos_by_name=None):
     if name := SHOWCASE["names"].get(repo_name):
         return name
     repo = (repos_by_name or {}).get(repo_name)
-    if repo and (heading := clean_heading(repo.get("heading"))):
+    heading = clean_heading(repo.get("heading")) if repo else None
+    if heading and heading != repo_name:  # a heading that just repeats the slug gets Title Case below
         return heading
     return humanize(repo_name)
 

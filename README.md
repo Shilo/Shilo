@@ -29,7 +29,7 @@ I work across the front end, back end and game engines, building tools, engine a
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
-      <br><b><a href="https://github.com/Shilo/pixellab-pip">PixelLab Pip</a></b> · <a href="https://github.com/Shilo/pixellab-pip">Source</a>
+      <br><b><a href="https://github.com/Shilo/pixellab-pip">PixelLab Pip</a></b>
       <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.
     </td>
   </tr>
@@ -47,14 +47,8 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.
 - **[Whisper i18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
 
-### Gists
-
-- **[Claude Code Notify](https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854)**: Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.
-- **[UIImage+Additions](https://gist.github.com/Shilo/1292152)**: A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.
-- **[VirtualJoystick](https://gist.github.com/Shilo/003607927ed979b8b5a88f948aaa34dd)**: Engine-agnostic virtual joystick for C#: Dynamic, Fixed and Follow types, dead zone, analog strength, single-finger tracking and preview mode. No nodes, no dependencies.
-
 <details>
-<summary><b>More projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
+<summary><b>More projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -82,7 +76,16 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[SD2 Caffeine Mod](https://github.com/Shilo/SD2-Caffeine-Mod)**: A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.
 - **[Bongo Cat Catnip Mod](https://github.com/Shilo/bongo-cat-catnip-mod)**: Catnip-infused mod that brings out Bongo Cat's zoomies and purrs. Includes quality of life features and fixes. Free, safe, and no cheats.
 
+**Other recent projects**
+- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need.
+
 </details>
+
+### Gists
+
+- **[Claude Code Notify](https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854)**: Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.
+- **[UIImage+Additions](https://gist.github.com/Shilo/1292152)**: A UIImage category that will replace or remove colors. This allows multiple colors to be changed on a single image, unless it has alpha values.
+- **[VirtualJoystick](https://gist.github.com/Shilo/003607927ed979b8b5a88f948aaa34dd)**: Engine-agnostic virtual joystick for C#: Dynamic, Fixed and Follow types, dead zone, analog strength, single-finger tracking and preview mode. No nodes, no dependencies.
 
 <details>
 <summary><b>More gists</b>: 228 public, most in Objective-C · JavaScript · GDScript</summary>

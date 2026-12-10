@@ -68,7 +68,7 @@ class NamesTests(unittest.TestCase):
         self.assertEqual(project_link("https://github.com/Shilo/a", "http://insecure.example"), "https://github.com/Shilo/a")
         self.assertEqual(project_link("https://github.com/Shilo/a", "https://store.steampowered.com/app/1"),
                          "https://github.com/Shilo/a")
-        self.assertEqual((plus(71), plus(228), plus(9)), (70, 200, 10))
+        self.assertEqual((plus(71), plus(228), plus(9)), (70, 200, 9))
 
 
 class SectionTests(unittest.TestCase):
@@ -179,6 +179,79 @@ class ReviewFixTests(unittest.TestCase):
               patch("urllib.request.urlopen", fake_open)):
             self.assertEqual(github._request("https://api.github.com/x"), {"ok": True})
         self.assertEqual(calls, ["Bearer dead", "Bearer live"])
+
+
+class SecondReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(redirect_stdout(StringIO()))
+
+    def test_heading_forms(self):
+        h = github.readme_heading
+        self.assertEqual(h('<h1 align="center">\n<img src="x.png"><br>\nCool Tool\n</h1>\n\n# Install'),
+                         '<img src="x.png"><br> Cool Tool')
+        self.assertEqual(clean_heading(h('<h1 align="center">\n<img src="x.png"><br>\nCool Tool\n</h1>')), "Cool Tool")
+        self.assertEqual(h("Cool Tool\n===\n\n# License"), "Cool Tool")
+        self.assertIsNone(h("## Install\n\n# Later"))
+        self.assertIsNone(h("<!-- # hidden -->\nText only"))
+        self.assertEqual(display_name("bongo-cat-bingo", {"bongo-cat-bingo": repo("bongo-cat-bingo", heading="bongo-cat-bingo")}),
+                         "Bongo Cat Bingo")
+
+    def test_small_counts_are_exact(self):
+        self.assertEqual((plus(0), plus(7), plus(10)), (0, 7, 10))
+
+    def test_empty_sections_vanish(self):
+        self.assertEqual(render.projects_more({g["title"]: [] for g in render.SHOWCASE["categories"]["groups"]}, {}), "")
+        self.assertEqual(render.gists_more(snapshot(), []), "")
+
+    def test_timeline_auto_row(self):
+        snap = snapshot(repos=[repo("feat", created="2026-02-01T00:00:00Z")], pins=[pin("feat")])
+        self.assertIn("| 2026 | The featured projects above |", render.history(snap, {}, TODAY))
+        quiet = snapshot(repos=[repo("old", created="2024-01-01T00:00:00Z")])
+        self.assertNotIn("| 2026 |", render.history(quiet, {}, TODAY))
+
+    def test_recent_untagged_repo_is_caught(self):
+        snap = snapshot(repos=[repo("fresh", created="2026-10-01T00:00:00Z"),
+                               repo("ancient", created="2015-01-01T00:00:00Z")])
+        groups = render.categorize(snap, TODAY)
+        self.assertEqual([r["name"] for r in groups["Other recent projects"]], ["fresh"])
+
+    def test_featured_card_has_no_duplicate_source(self):
+        import update_featured
+        block = update_featured.build([pin("pixellab-pip")])[0]
+        self.assertNotIn("Source", block)
+        steam = dict(pin("mod"), homepageUrl="https://store.steampowered.com/app/1")
+        self.assertIn('<a href="https://github.com/Shilo/mod">', update_featured.build([steam])[0])
+
+    def test_unreachable_github_rebuilds_from_snapshot(self):
+        import refresh
+        snap = snapshot(repos=[repo("a")])
+        with (patch.object(github, "fetch_snapshot", side_effect=OSError("offline")),
+              patch.object(github, "load_snapshot", return_value=snap),
+              patch.object(github, "save_snapshot") as save,
+              patch.object(refresh, "write_if_changed", return_value=False) as write,
+              patch.object(refresh.update_featured, "commit_images")):
+            refresh.main([])
+        self.assertTrue(write.called)
+        save.assert_not_called()
+        with (patch.object(github, "fetch_snapshot", side_effect=OSError("offline")),
+              patch.object(github, "load_snapshot", return_value=None)):
+            refresh.main([])  # nothing to do, but no exception
+
+    def test_retries_server_errors_and_falls_back_to_no_token(self):
+        import urllib.error
+        calls = []
+
+        def fake_open(req, timeout):
+            calls.append(req.get_header("Authorization"))
+            if len(calls) == 1:
+                raise urllib.error.HTTPError(req.full_url, 502, "Bad gateway", {}, None)
+            if req.get_header("Authorization"):
+                raise urllib.error.HTTPError(req.full_url, 401, "Bad credentials", {}, None)
+            return StringIO("[]")
+        with (patch.dict("os.environ", {"PROFILE_TOKEN": "dead", "GITHUB_TOKEN": "dead2"}, clear=False),
+              patch("urllib.request.urlopen", fake_open), patch.object(github.time, "sleep")):
+            self.assertEqual(github._request("https://api.github.com/users/x/gists"), [])
+        self.assertEqual(calls, ["Bearer dead", "Bearer dead", "Bearer dead2", None])
 
 
 class FetchFallbackTests(unittest.TestCase):

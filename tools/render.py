@@ -63,8 +63,10 @@ def featured_names(snapshot):
             if p["nameWithOwner"].split("/")[0].casefold() == USER.casefold()}
 
 
-def categorize(snapshot):
-    """{group title: [repo, ...]} using data/showcase.json categories."""
+def categorize(snapshot, today=None):
+    """{group title: [repo, ...]} using data/showcase.json categories. A group with recent_days
+    catches any other repo created within that many days, so new work shows up untagged."""
+    today = today or today_utc()
     skip = featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
     groups = SHOWCASE["categories"]["groups"]
     out = {g["title"]: [] for g in groups}
@@ -72,13 +74,15 @@ def categorize(snapshot):
         if repo["name"] in skip or not repo["description"]:
             continue
         for g in groups:
-            if repo["archived"] and repo["name"] not in g["repos"]:  # archived only when named
+            if repo["archived"] and repo["name"] not in g.get("repos", []):  # archived only when named
                 continue
-            if repo["name"] in g["repos"] or set(repo["topics"]) & set(g["topics"]):
+            recent = "recent_days" in g and not repo["archived"] and (
+                repo["created"] >= (today - timedelta(days=g["recent_days"])).isoformat())
+            if repo["name"] in g.get("repos", []) or set(repo["topics"]) & set(g.get("topics", [])) or recent:
                 out[g["title"]].append(repo)
                 break
     limit = SHOWCASE["categories"]["limit"]
-    return {t: by_stars(rs)[:limit] for t, rs in out.items()}
+    return {g["title"]: by_stars(out[g["title"]])[:g.get("limit", limit)] for g in groups}
 
 
 def top_gists(snapshot, today):
@@ -141,6 +145,8 @@ def projects_more(groups, by_name):
         if not g.get("open") and groups[g["title"]]:
             blocks.append(f"**{g['title']}**\n" + "\n".join(repo_line(r, by_name) for r in groups[g["title"]]))
     closed = [g["title"] for g in SHOWCASE["categories"]["groups"] if not g.get("open") and groups[g["title"]]]
+    if not closed:
+        return ""
     links = f"[All repositories](https://github.com/{USER}?tab=repositories)"
     return (f"<details>\n<summary><b>More projects</b>: {SEP.join(closed)}"
             f"</summary>\n\n"
@@ -160,6 +166,8 @@ def gists_more(snapshot, rest):
                     if f["language"] and f["language"] not in ("Markdown", "Text"))
     by_lang = SEP.join(f"{escape(lang)} {n}" for lang, n in langs.most_common(8))
     lines = "\n".join(gist_line(g) for g in rest[: cfg["more"]])
+    if not gists:
+        return ""
     return (f"<details>\n<summary><b>More gists</b>: {len(gists)} public, most in "
             f"{SEP.join(lang for lang, _ in langs.most_common(3))}</summary>\n\n"
             f"[All gists](https://gist.github.com/{USER})\n\n{lines}\n\n**By language:** {by_lang}\n\n</details>")
@@ -200,7 +208,7 @@ def history(snapshot, by_name, today):
         word = match[1].casefold()
         n = sum(1 for g in within(gists, a, b)
                 if word in g["description"].casefold() or any(word == (f["language"] or "").casefold() for f in g["files"]))
-        return str(max(10, round(n / 10) * 10))
+        return str(n if n < 10 else round(n / 10) * 10)
 
     rows = []
     periods = sorted(HISTORY["periods"], key=lambda p: p["from"], reverse=True)
@@ -210,10 +218,14 @@ def history(snapshot, by_name, today):
         recent = by_stars(within(repos, a, b))
         skip = featured_names(snapshot)
         names = [display_name(r["name"], by_name) for r in recent if r["name"] not in skip][:3]
-        what = ("The featured projects above, plus " if skip & {r["name"] for r in recent} else "") + ", ".join(names)
+        has_featured = bool(skip & {r["name"] for r in recent})
+        what = ", ".join(names)
+        if has_featured:
+            what = "The featured projects above" + (f", plus {what}" if what else "")
         langs = Counter(r["language"] for r in recent if r["language"])
-        rows.append((_years(a, b), what, ", ".join(l for l, _ in langs.most_common(4)),
-                     _shared(recent, within(gists, a, b))))
+        if recent or within(gists, a, b):  # a fresh year with nothing shared yet gets no row
+            rows.append((_years(a, b), what, ", ".join(l for l, _ in langs.most_common(4)),
+                         _shared(recent, within(gists, a, b))))
     covered = {y for p in periods for y in range(p["from"], p["to"] + 1)}
     for y in sorted({year(x["created"]) for x in repos + gists} - covered):
         if y <= last:
@@ -245,7 +257,7 @@ def fill(template, values):
 def readme(snapshot, featured_block, today):
     by_name = {r["name"]: r for r in snapshot["repos"]}
     c = counts(snapshot, today)
-    groups = categorize(snapshot)
+    groups = categorize(snapshot, today)
     picks, rest = top_gists(snapshot, today)
     work = IDENTITY["work"]
     values = {

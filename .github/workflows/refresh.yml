@@ -34,31 +34,44 @@ jobs:
           python-version: "3.13"
       - name: Test generators
         run: python -m unittest discover -s tools
-      - name: Rebuild profile from GitHub
-        run: python tools/refresh.py
+      - name: Rebuild and publish
         env:
           # Optional PROFILE_TOKEN: a classic token with no scopes. It lets GraphQL read gist stars,
           # which the Actions token can't. If it is missing or expired, the run falls back to
-          # GITHUB_TOKEN and carries gist stars over from generated/github.json.
+          # GITHUB_TOKEN, and if GitHub is unreachable it rebuilds from generated/github.json.
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit if changed
         run: |
-          git add README.md assets/header-dark.svg assets/header-light.svg generated
-          if [ -d assets/featured ] || [ -n "$(git ls-files -- assets/featured)" ]; then
-            git add -A -- assets/featured ':(exclude,glob)assets/featured/*.tmp'
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh generated profile content"
-          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 50 * 86400 )) ]; then
-            # GitHub pauses scheduled workflows after 60 days without repository activity.
-            git commit --allow-empty -m "chore: keep scheduled profile refresh active"
-          else
-            exit 0
-          fi
-          # Generated files only: if main moved on, rebase onto it. A conflict fails the run
-          # and tomorrow's run rebuilds from the newer inputs.
-          git pull --rebase --quiet origin main
-          git push
+
+          # Rebuild and stage the generated files. Returns 1 when there is nothing to publish.
+          build_and_commit() {
+            python tools/refresh.py
+            git add README.md assets/header-dark.svg assets/header-light.svg generated
+            if [ -d assets/featured ] || [ -n "$(git ls-files -- assets/featured)" ]; then
+              git add -A -- assets/featured ':(exclude,glob)assets/featured/*.tmp'
+            fi
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "chore: refresh generated profile content"
+            elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 50 * 86400 )) ]; then
+              # GitHub pauses scheduled workflows after 60 days without repository activity.
+              git commit --quiet --allow-empty -m "chore: keep scheduled profile refresh active"
+            else
+              return 1
+            fi
+          }
+
+          build_and_commit || exit 0
+          # If main moved on meanwhile, rebuild on top of it rather than failing.
+          for attempt in 1 2 3; do
+            if git pull --rebase --quiet origin main && git push --quiet; then
+              echo "published"; exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "::warning::Push attempt $attempt failed; rebuilding on the latest main."
+            sleep $(( attempt * 5 ))
+            git fetch --quiet origin main && git reset --quiet --hard origin/main
+            build_and_commit || exit 0
+          done
+          echo "::warning::Could not publish after 3 attempts; the next run will try again."

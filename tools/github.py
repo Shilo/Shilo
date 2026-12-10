@@ -7,8 +7,10 @@ follower counts) are left out so an unchanged profile produces an unchanged snap
 """
 import json
 import os
+import re
 import shutil
 import subprocess
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -82,21 +84,37 @@ def token():
 
 
 def _request(url, data=None, auth=True):
-    """Tries each token in turn, so an expired PROFILE_TOKEN falls back to the Actions token."""
+    """Tries each token in turn (an expired PROFILE_TOKEN falls back to the Actions token, then to
+    no token for public REST endpoints), and retries brief network or server errors."""
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-refresh"}
     if data is not None:
         headers["Content-Type"] = "application/json"
-    candidates = tokens() if auth else []
+    candidates = (tokens() if auth else []) + ([None] if data is None or not auth else [])
+    last = None
     for i, tok in enumerate(candidates or [None]):
         attempt = dict(headers, **({"Authorization": f"Bearer {tok}"} if tok else {}))
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=attempt), timeout=60) as res:
-                return json.load(res)
-        except urllib.error.HTTPError as e:
-            if e.code != 401 or i == len(candidates) - 1:
+        for retry in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=attempt), timeout=60) as res:
+                    return json.load(res)
+            except urllib.error.HTTPError as e:
+                e.close()
+                last = e
+                if e.code in (500, 502, 503, 504) and retry < 2:
+                    time.sleep(2 * (retry + 1))
+                    continue
+                if e.code != 401:
+                    raise
+                print("::warning::A GitHub token was rejected (401); trying the next one."
+                      " Replace PROFILE_TOKEN if it expired.")
+                break
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                last = e
+                if retry < 2:
+                    time.sleep(2 * (retry + 1))
+                    continue
                 raise
-            e.close()
-            print(f"::warning::A GitHub token was rejected (401); trying the next one. Replace PROFILE_TOKEN if it expired.")
+    raise last
 
 
 def _graphql(query, variables):
@@ -111,14 +129,32 @@ def _graphql(query, variables):
 # ---------------------------------------------------------------- normalizing
 
 
+HEADING = re.compile(
+    r"^\#{1,6}[ \t]+(?P<atx>.+?)[ \t\#]*$"           # # Title
+    r"|<h[1-6][^>]*>(?P<html>.*?)</h[1-6]>"            # <h1>Title</h1>, may span lines
+    r"|^(?P<setext>[^\n]*\S[^\n]*)\n[ \t]*(?:=+|-+)[ \t]*$",  # Title + ===
+    re.M | re.I | re.S,
+)
+
+
 def readme_heading(text):
-    """First Markdown or HTML heading of a README, raw (content.display_name cleans it)."""
-    import re
+    """The README's first heading of any kind, raw (content.display_name cleans it). Only a
+    top-level heading counts: a README that opens with "## Install" has no name to offer."""
     if not text:
         return None
     text = re.sub(r"^(```|~~~).*?^\1", "", text, flags=re.M | re.S)  # "# comments" inside code blocks
-    match = re.search(r"^#[ \t]+(.+?)[ \t#]*$|<h1[^>]*>(.*?)</h1>", text, re.M | re.I)
-    return (match[1] or match[2]).strip() if match else None
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    match = HEADING.search(text)
+    if not match:
+        return None
+    if match["atx"] is not None and not match[0].startswith("# "):
+        return None
+    if match["html"] is not None and not match[0].lower().startswith("<h1"):
+        return None
+    if match["setext"] is not None and "=" not in match[0].split("\n", 1)[1]:
+        return None
+    value = next(v for v in (match["atx"], match["html"], match["setext"]) if v is not None)
+    return " ".join(value.split()) or None
 
 
 def _repo(node):

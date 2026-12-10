@@ -68,7 +68,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects.",
+    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it.",
     "groups": [
       {
         "title": "Tools",
@@ -135,6 +135,13 @@
         "repos": [
           "SD2-Caffeine-Mod"
         ]
+      },
+      {
+        "title": "Other recent projects",
+        "recent_days": 180,
+        "topics": [],
+        "repos": [],
+        "limit": 5
       }
     ],
     "limit": 10

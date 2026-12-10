@@ -32,7 +32,8 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
   - Sorted by stars, then newest.
   - Categories marked `open` get their own heading. The rest sit under "More projects".
-  - To add a project, give it a matching topic on GitHub.
+  - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
+  - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
 - **Gists:** the most starred gists (older stars count for less, so old gists don't crowd out recent work), plus your newest from the last 60 days. Put a gist id in `include` to always show it.
   - Titles come from the first file name; `titles` in `showcase.json` overrides one.
   - "More gists" lists the next ones and a per-language count.
@@ -59,7 +60,7 @@ A release workflow in another repo can call `gh api repos/Shilo/Shilo/dispatches
 
 **Gist stars:** the Actions token can't read gists through GraphQL. Without help, the refresh reads them through REST, which has no stars, and keeps the star counts from the last snapshot. For live stars, add a repository secret `PROFILE_TOKEN`: a classic personal access token with **no scopes** (public data only). If it expires, runs fall back to the Actions token and warn you; nothing breaks.
 
-**If GitHub is down:** a failed profile or repo fetch changes nothing. A failed pin or gist fetch reuses the last snapshot.
+**A run never fails because of GitHub.** Token order: `PROFILE_TOKEN`, then the Actions token, then no token for public endpoints. Brief network or server errors are retried. A failed pin or gist fetch reuses the last snapshot, and if GitHub is unreachable the whole page is rebuilt from it. If the push collides with another change, the run rebuilds on the latest `main` and retries. Only a failing test stops a run, so broken code never overwrites the README.
 
 ## Local commands
 
@@ -71,4 +72,4 @@ python -m unittest discover -s tools
 python tools/build_thumbnails.py   # re-crop screenshots from ../assets-src (needs Pillow)
 ```
 
-`generated/github.json` is also a clean, machine-readable record of your public work that other projects can read, such as the portfolio site, from `https://raw.githubusercontent.com/Shilo/Shilo/main/generated/github.json`.
+`generated/github.json` is a cache, not a live record: it is committed together with visible changes, so data that isn't shown (such as stars on unlisted repos) can lag behind GitHub.

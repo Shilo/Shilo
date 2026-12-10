@@ -4,10 +4,12 @@
     python tools/refresh.py --offline  # render from generated/github.json, no network
 
 Writes README.md, assets/header-*.svg, assets/featured/ and generated/github.json,
-each only when its content changed. Exits non-zero if the profile or repositories
-can't be fetched; pins and gists fall back to the last snapshot instead.
+each only when its content changed. GitHub trouble never fails a run: pins and gists
+fall back to the last snapshot, and if GitHub is unreachable the whole run renders
+from the last snapshot.
 """
 import sys
+from datetime import timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -29,30 +31,59 @@ def write_if_changed(path, content):
     return True
 
 
-def check_names(snapshot):
-    """Flag display-name exceptions for repos that no longer exist (renamed or deleted)."""
-    names = {r["name"] for r in snapshot["repos"]}
+def check_config(snapshot, today):
+    """Warn about data/showcase.json entries for repos or gists that no longer exist,
+    and mention recent repos that no category shows."""
+    repos = {r["name"] for r in snapshot["repos"]}
+    owned = {f"{USER}/{r}".casefold() for r in repos}
+    gists = {g["id"] for g in snapshot["gists"]}
+
+    def warn(where, key, kind):
+        print(f"::warning::data/showcase.json {where}: no public {kind} {key!r} (renamed or deleted?)")
+
     for key in SHOWCASE["names"]:
-        if not key.startswith("_") and key not in names:
-            print(f"::warning::data/showcase.json names: no public repo called {key!r}")
+        if not key.startswith("_") and key not in repos:
+            warn("names", key, "repo")
+    for key in SHOWCASE["exclude_repos"]:
+        if key not in repos:
+            warn("exclude_repos", key, "repo")
     for group in SHOWCASE["categories"]["groups"]:
-        for key in group["repos"]:
-            if key not in names:
-                print(f"::warning::data/showcase.json category {group['title']!r}: no public repo called {key!r}")
+        for key in group.get("repos", []):
+            if key not in repos:
+                warn(f"category {group['title']!r}", key, "repo")
+    for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"])):
+        for key in keys:
+            if not key.startswith("_") and key not in owned:
+                warn(where, key, "repo")
+    for list_name in ("include", "exclude", "titles"):
+        for key in SHOWCASE["gists"][list_name]:
+            if key not in gists:
+                warn(f"gists.{list_name}", key, "gist")
+    shown = {r["name"] for rs in render.categorize(snapshot, today).values() for r in rs}
+    shown |= render.featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
+    cutoff = (today - timedelta(days=180)).isoformat()
+    for r in snapshot["repos"]:
+        if r["created"] >= cutoff and r["description"] and not r["archived"] and r["name"] not in shown:
+            print(f"::notice::{r['name']} is new but not on the profile: give it a topic that a"
+                  " category in data/showcase.json matches.")
 
 
 def main(argv=()):
-    if "--offline" in argv:
-        snapshot = github.load_snapshot()
-        if snapshot is None:
-            sys.exit("refresh: no generated/github.json yet; run once online")
-    else:
+    offline = "--offline" in argv
+    snapshot = None
+    if not offline:
         try:
             snapshot = github.fetch_snapshot(USER)
         except Exception as e:
-            sys.exit(f"refresh: GitHub fetch failed, nothing changed ({e})")
-    check_names(snapshot)
+            print(f"::warning::GitHub fetch failed ({e}). Rebuilding from the last snapshot instead.")
+            offline = True
+    if snapshot is None:
+        snapshot = github.load_snapshot()
+        if snapshot is None:
+            print("::warning::No generated/github.json yet and GitHub is unreachable; nothing to do.")
+            return
     today = render.today_utc()
+    check_config(snapshot, today)
     by_name = {r["name"]: r for r in snapshot["repos"]}
     featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"])
     text = render.readme(snapshot, featured[0], today)
@@ -66,7 +97,7 @@ def main(argv=()):
     changed |= write_if_changed(README, text)
     # The snapshot follows the visible output: a star or topic that changes nothing a visitor
     # sees doesn't make a commit. It is always written the first time.
-    if "--offline" not in argv and (changed or github.load_snapshot() is None):
+    if not offline and (changed or github.load_snapshot() is None):
         github.save_snapshot(snapshot)
 
 
