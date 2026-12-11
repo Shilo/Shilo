@@ -188,9 +188,9 @@
     "ui"
    ],
    "release": {
-    "tag": "v0.3.16",
-    "published": "2026-11-27T15:44:29Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16"
+    "tag": "v0.3.18",
+    "published": "2026-12-10T23:45:37Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18"
    },
    "heading": "Bronze UI"
   },
@@ -928,7 +928,7 @@
    "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepage": "https://shilo.github.io/pixilate/",
-   "stars": 4,
+   "stars": 5,
    "archived": false,
    "created": "2026-10-22T00:42:56Z",
    "language": "TypeScript",

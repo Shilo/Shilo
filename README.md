@@ -64,7 +64,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
-**Recently shipped:** [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84) · [Bronze UI v0.3.16](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.16)
+**Recently shipped:** [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
