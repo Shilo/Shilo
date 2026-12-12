@@ -29,7 +29,7 @@
    "id": "R_kgDOWFlkzw",
    "name": "pixiful",
    "nameWithOwner": "Shilo/pixiful",
-   "description": "Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
+   "description": "Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser. Draw and animate with just the controls you need. Embed it in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
    "url": "https://github.com/Shilo/pixiful",
    "homepageUrl": "https://pixiful.app/",
    "visibility": "PUBLIC",
@@ -780,7 +780,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 50,
+   "stars": 51,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -807,9 +807,9 @@
     "unity"
    ],
    "release": {
-    "tag": "v2.0.71",
-    "published": "2026-12-07T15:25:23Z",
-    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71"
+    "tag": "v2.5.71",
+    "published": "2026-12-12T07:50:07Z",
+    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71"
    },
    "heading": "PixelDoll"
   },
@@ -852,7 +852,7 @@
    "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.",
    "url": "https://github.com/Shilo/pixellab-pip",
    "homepage": "",
-   "stars": 49,
+   "stars": 50,
    "archived": false,
    "created": "2026-06-23T11:48:40Z",
    "language": "Python",
@@ -887,7 +887,7 @@
   },
   {
    "name": "pixiful",
-   "description": "Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
+   "description": "Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser. Draw and animate with just the controls you need. Embed it in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
    "url": "https://github.com/Shilo/pixiful",
    "homepage": "https://pixiful.app/",
    "stars": 2,
@@ -917,9 +917,9 @@
     "zero-dependency"
    ],
    "release": {
-    "tag": "v0.0.84",
-    "published": "2026-12-04T22:32:02Z",
-    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.0.84"
+    "tag": "v0.5.13",
+    "published": "2026-12-12T07:44:21Z",
+    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.13"
    },
    "heading": "Pixiful"
   },

@@ -18,7 +18,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
       <br><b><a href="https://pixiful.app">Pixiful</a></b> · <a href="https://github.com/Shilo/pixiful">Source</a>
-      <br>Full of pixels, not tools. A fast, minimalist pixel-art editor for the browser that shows only the controls you need, and embeds in any web app as a web component.
+      <br>Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser. Draw and animate with just the controls you need. Embed it in any web app as a web component.
     </td>
   </tr>
   <tr>
@@ -64,7 +64,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
-**Recently shipped:** [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2) · [PixelDoll v2.0.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.0.71) · [Pixiful v0.0.84](https://github.com/Shilo/pixiful/releases/tag/v0.0.84)
+**Recently shipped:** [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
