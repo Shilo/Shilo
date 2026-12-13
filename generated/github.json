@@ -21,8 +21,8 @@
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
-   "usesCustomOpenGraphImage": false,
-   "openGraphImageUrl": null
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1429022445/5d1e67ae-2b78-4e0a-86e8-9916b484a182"
   },
   {
    "__typename": "Repository",
@@ -36,8 +36,8 @@
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
-   "usesCustomOpenGraphImage": false,
-   "openGraphImageUrl": null
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1482253519/965e76de-e695-4c91-8497-69b3a58b3dbf"
   },
   {
    "__typename": "Repository",
@@ -51,8 +51,8 @@
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
-   "usesCustomOpenGraphImage": false,
-   "openGraphImageUrl": null
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1408316427/b37b377f-0cbc-4984-883c-16422d2212dc"
   },
   {
    "__typename": "Repository",
@@ -81,8 +81,8 @@
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
-   "usesCustomOpenGraphImage": false,
-   "openGraphImageUrl": null
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1429078527/638a6897-a108-4bf3-b28c-128ffcda5a9b"
   },
   {
    "__typename": "Repository",
@@ -254,7 +254,7 @@
     "web-app"
    ],
    "release": null,
-   "heading": "Colorfetti"
+   "heading": "<a href=\"https://shilo.github.io/colorfetti/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"224\" alt=\"Colorfetti\"> </picture> </a>"
   },
   {
    "name": "Construct3-CubeyMultiplayerPlatformer",
@@ -403,6 +403,40 @@
    "topics": [],
    "release": null,
    "heading": "GD2JS"
+  },
+  {
+   "name": "GetContext",
+   "description": "Git client for AI-assisted development. Review changes across repos, convert review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.",
+   "url": "https://github.com/Shilo/GetContext",
+   "homepage": "https://shilo.github.io/GetContext/",
+   "stars": 1,
+   "archived": false,
+   "created": "2026-12-13T09:49:39Z",
+   "language": "Rust",
+   "topics": [
+    "ai-agents",
+    "ai-code-review",
+    "claude-code",
+    "code-review",
+    "codex",
+    "coding-agents",
+    "commit-message",
+    "desktop-app",
+    "developer-tools",
+    "diff-viewer",
+    "git",
+    "git-client",
+    "git-gui",
+    "git-worktree",
+    "multi-repo",
+    "rust",
+    "svelte",
+    "t3-code",
+    "tauri",
+    "windows"
+   ],
+   "release": null,
+   "heading": "<a href=\"https://shilo.github.io/GetContext/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"512\" alt=\"GetContext() // Git client for AI-assisted development.\"> </picture> </a>"
   },
   {
    "name": "goblox",
@@ -780,7 +814,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 51,
+   "stars": 52,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -811,7 +845,7 @@
     "published": "2026-12-12T07:50:07Z",
     "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71"
    },
-   "heading": "PixelDoll"
+   "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
   },
   {
    "name": "pixellab-backpack",
@@ -921,7 +955,7 @@
     "published": "2026-12-12T07:44:21Z",
     "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.13"
    },
-   "heading": "Pixiful"
+   "heading": "<a href=\"https://pixiful.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"Pixiful\"> </picture> </a>"
   },
   {
    "name": "pixilate",
@@ -955,7 +989,7 @@
     "web-app"
    ],
    "release": null,
-   "heading": "Pixilate"
+   "heading": "<a href=\"https://shilo.github.io/pixilate/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"Pixilate\"> </picture> </a>"
   },
   {
    "name": "PixiNet",
@@ -1165,13 +1199,13 @@
    "description": "Less to read, everything you need.",
    "url": "https://github.com/Shilo/SimplySay",
    "homepage": "",
-   "stars": 0,
+   "stars": 1,
    "archived": false,
    "created": "2026-10-29T19:53:05Z",
    "language": "JavaScript",
    "topics": [],
    "release": null,
-   "heading": "SimplySay"
+   "heading": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artwork/logo-dark.svg\"> <img src=\"docs/brand/artwork/logo.svg\" alt=\"SimplySay\" width=\"296\"> </picture>"
   },
   {
    "name": "SpriteSheetEditor",
@@ -1451,11 +1485,11 @@
     "web-components"
    ],
    "release": {
-    "tag": "v3.0.2",
-    "published": "2026-12-09T12:19:48Z",
-    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2"
+    "tag": "v3.0.4",
+    "published": "2026-12-13T03:51:04Z",
+    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4"
    },
-   "heading": "Whisper i18n 🤫"
+   "heading": null
   }
  ],
  "gists": [

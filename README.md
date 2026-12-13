@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [71 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [72 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -43,7 +43,7 @@ I work across the front end, back end and game engines, building tools, engine a
 ### Libraries
 
 - **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.
-- **[Whisper i18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
+- **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
 
 <details>
 <summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>
@@ -64,7 +64,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
-**Recently shipped:** [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1) · [Whisper i18n v3.0.2](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.2)
+**Recently shipped:** [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -80,6 +80,7 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Unity Dark Mode](https://github.com/Shilo/unity-dark-mode)**: Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.
 
 **Claude Code plugins**
+- **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Git client for AI-assisted development. Review changes across repos, convert review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
@@ -127,7 +128,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 28 repos · 8 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 29 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
