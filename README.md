@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [72 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [73 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -64,7 +64,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
 
-**Recently shipped:** [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -128,7 +128,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 29 repos · 8 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 30 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |

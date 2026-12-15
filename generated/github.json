@@ -814,7 +814,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 52,
+   "stars": 54,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -844,6 +844,23 @@
     "tag": "v2.5.71",
     "published": "2026-12-12T07:50:07Z",
     "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71"
+   },
+   "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
+  },
+  {
+   "name": "pixeldoll-release-rehearsal",
+   "description": "Temporary rehearsal of the PixelDoll Desktop release. Not a real release; will be deleted. The app lives at github.com/Shilo/PixelDoll.",
+   "url": "https://github.com/Shilo/pixeldoll-release-rehearsal",
+   "homepage": "",
+   "stars": 0,
+   "archived": true,
+   "created": "2026-12-14T14:05:27Z",
+   "language": "TypeScript",
+   "topics": [],
+   "release": {
+    "tag": "desktop-v1.0.0",
+    "published": "2026-12-14T21:49:25Z",
+    "url": "https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0"
    },
    "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
   },
@@ -1101,7 +1118,7 @@
    "description": "A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.",
    "url": "https://github.com/Shilo/SD2-Caffeine-Mod",
    "homepage": "http://caffeinemod.com",
-   "stars": 4,
+   "stars": 3,
    "archived": true,
    "created": "2020-08-26T11:40:07Z",
    "language": null,
@@ -1567,7 +1584,7 @@
    "id": "2e064b7010ec172af89404ba0af34854",
    "description": "Claude Code notification system for Windows. Configurable notification sounds and taskbar flashing for stop, input, task complete, and subagent events. Works universally in VS Code, Windows Terminal, cmd, PowerShell, and any embedded terminal.",
    "url": "https://gist.github.com/Shilo/2e064b7010ec172af89404ba0af34854",
-   "stars": 4,
+   "stars": 5,
    "fork": false,
    "created": "2026-02-19T02:07:44Z",
    "files": [
