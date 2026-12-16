@@ -13,7 +13,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://pixeldoll.app"><img src="assets/pixeldoll.jpg" alt="PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"></a>
       <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a>
-      <br>Dress up your 2D game characters with pixel-perfect paper dolling. A 2D character and equipment editor that generates swappable, frame-aligned gear layers with PixelLab AI and exports them to any game engine.
+      <br>Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine.
     </td>
     <td width="50%" valign="top">
       <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
@@ -25,7 +25,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://shilo.github.io/colorfetti"><img src="assets/colorfetti.jpg" alt="Colorfetti recoloring a pixel-art town"></a>
       <br><b><a href="https://shilo.github.io/colorfetti">Colorfetti</a></b> · <a href="https://github.com/Shilo/colorfetti">Source</a>
-      <br>Throw your pixels a palette party. A palette recoloring tool for images, sprites and animated GIFs: generate a palette from your artwork, choose a preset or import your own, then save the result, all in your browser.
+      <br>Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
@@ -37,8 +37,8 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Tools
 
-- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. A free web app that turns AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
-- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. An unofficial, view-only gallery for your PixelLab images: browse, search, play and organize them in your browser with your own API key.
+- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
+- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize your PixelLab images in the browser with your own API key.
 - **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
 - **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers: run several timers at once, track hours by client and project, and turn them into PDF invoices, all in your browser with no account.
 
@@ -71,7 +71,7 @@ I work across the front end, back end and game engines, building tools, engine a
 [All repositories](https://github.com/Shilo?tab=repositories)
 
 **Godot and Unity add-ons**
-- **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
+- **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 - **[Tyle Map Editor](https://github.com/Shilo/tyle-map-editor)**: Y not map faster? A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.
 - **[PentaTile](https://shilo.github.io/PentaTile)** · [Source](https://github.com/Shilo/PentaTile): Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
 - **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
