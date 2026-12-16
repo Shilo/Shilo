@@ -1,17 +1,19 @@
 # Terms & privacy
 
-This page covers the apps and tools by [Shilo](https://github.com/Shilo) that link to it. If a project has its own privacy notice, that one comes first.
+This page covers the apps and tools by [Shilo](https://github.com/Shilo) that link to it, and anything I host for them. If a project has its own privacy policy, that one comes first on privacy.
 
-**Free, as is.** I share these projects for free, as they are, without any warranty. As far as the law allows, I'm not liable for problems or losses that come from using them. Please keep backups and check important results.
+**As is.** These projects are provided "as is", without warranties of any kind, including merchantability, fitness for a particular purpose and non-infringement. **As far as the law allows, contributors and I aren't liable for any loss or damage from using them, including lost data, money or profits, even if caused by our negligence.** Features can change or stop.
 
-**Your data.** You don't need an account with me, and I add no ads, analytics or tracking. Apps save your work and settings on your own device, so clearing your browser or app data can delete them. Your work and API keys aren't sent to me unless you share them yourself, for example in a bug report. Avoid saving API keys on a shared device.
+**Your call.** AI and automated tools can make mistakes, change or delete files and spend paid credits. Keep backups and check important results, such as code and invoices. You're responsible for what you approve, make and share, and for having the rights to it.
 
-**Online features.** Features like AI generation, cloud storage and GitHub access send the service what it needs, including your key or sign-in. Some lookups and update checks happen automatically. Some sign-ins pass through a small relay I run. Each service's own terms, privacy policy, age limits and prices apply.
+**Your data.** You don't need an account with me, and I add no ads or analytics. Your work, settings and saved keys are stored on your device, possibly unencrypted, and go elsewhere only when you use a feature that sends them. Clearing app data can delete them. Don't save keys on a shared device. I don't receive your work or AI keys unless you share them with me, for example in a bug report.
 
-**Hosting.** Companies that deliver the apps, fonts or updates can see your IP address, as with any website.
+**Online features.** AI, cloud storage and GitHub features send what they need, including your key or sign-in, to the service you use. Some sign-ins pass through a small relay I run, which doesn't store or log them. Each service's terms, privacy policy, age limits and prices apply.
 
-**Names and licenses.** Unless a project says otherwise, it is unofficial and not affiliated with the services or games it works with. Each project's license and third-party notices apply.
+**Hosting.** Apps may check for updates or look things up automatically. Companies that deliver them, such as GitHub, can see and log your IP address.
+
+**Names and licenses.** Unless a project says otherwise, it's unofficial and not affiliated with or endorsed by the services or games it works with. Each project's license and third-party notices also apply.
 
 Questions? [Open an issue](https://github.com/Shilo/Shilo/issues). Issues are public, so leave out anything private.
 
-Last updated: December 15, 2026
+Last updated: December 16, 2026
