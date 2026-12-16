@@ -13,7 +13,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://pixeldoll.app"><img src="assets/pixeldoll.jpg" alt="PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"></a>
       <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a>
-      <br>Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine.
+      <br>Dress up your 2D game characters with pixel-perfect paper dolling. A 2D character and equipment editor that generates swappable, frame-aligned gear layers with PixelLab AI and exports them to any game engine.
     </td>
     <td width="50%" valign="top">
       <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
@@ -37,8 +37,8 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Tools
 
-- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
-- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize images.
+- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. A free web app that turns AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
+- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. An unofficial, view-only gallery for your PixelLab images: browse, search, play and organize them in your browser with your own API key.
 - **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
 - **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers: run several timers at once, track hours by client and project, and turn them into PDF invoices, all in your browser with no account.
 
@@ -66,12 +66,12 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Whisper I18n v3.1.0](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.0) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1) · [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
 **Godot and Unity add-ons**
-- **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
+- **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
 - **[Tyle Map Editor](https://github.com/Shilo/tyle-map-editor)**: Y not map faster? A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.
 - **[PentaTile](https://shilo.github.io/PentaTile)** · [Source](https://github.com/Shilo/PentaTile): Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
 - **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
@@ -83,7 +83,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 **Claude Code plugins**
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
-- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need. A free, open-source agent skill that makes AI assistants and coding agents like Claude Code, Codex and OpenCode reply in short, easy-to-read messages that keep the important information, without changing the code or files they write.
+- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need. Always-on instructions that make AI agents reply in short, plain messages, with the answer first and only the details that matter.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.

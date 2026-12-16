@@ -14,7 +14,7 @@
    "id": "R_kgDOVS0m7Q",
    "name": "PixelDoll",
    "nameWithOwner": "Shilo/PixelDoll",
-   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
+   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. A 2D character and equipment editor that generates swappable, frame-aligned gear layers with PixelLab AI and exports them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepageUrl": "https://pixeldoll.app/",
    "visibility": "PUBLIC",
@@ -66,15 +66,15 @@
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
-   "usesCustomOpenGraphImage": false,
-   "openGraphImageUrl": null
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1278023287/671af6ac-f738-4530-aef1-e55e009f43ed"
   },
   {
    "__typename": "Repository",
    "id": "R_kgDOVS4B_w",
    "name": "pixilate",
    "nameWithOwner": "Shilo/pixilate",
-   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
+   "description": "Every pixel is a true pixel. A free web app that turns AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepageUrl": "https://shilo.github.io/pixilate/",
    "visibility": "PUBLIC",
@@ -89,7 +89,7 @@
    "id": "R_kgDOVS4q-A",
    "name": "pixellab-backpack",
    "nameWithOwner": "Shilo/pixellab-backpack",
-   "description": "Keep your PixelLab art packed in one place. Browse, search, play and organize images.",
+   "description": "Keep your PixelLab art packed in one place. An unofficial, view-only gallery for your PixelLab images: browse, search, play and organize them in your browser with your own API key.",
    "url": "https://github.com/Shilo/pixellab-backpack",
    "homepageUrl": "https://shilo.github.io/pixellab-backpack/",
    "visibility": "PUBLIC",
@@ -660,7 +660,7 @@
   },
   {
    "name": "mimic",
-   "description": "Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.",
+   "description": "Clone-and-play multiplayer for Godot. A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.",
    "url": "https://github.com/Shilo/mimic",
    "homepage": "https://shilo.github.io/mimic/",
    "stars": 2,
@@ -690,7 +690,7 @@
     "websocket"
    ],
    "release": null,
-   "heading": "<img src=\"brand/icon/mimic.png\" alt=\"Mimic icon\" width=\"40\"> Mimic Multiplayer"
+   "heading": "<a href=\"https://shilo.github.io/mimic/\"> <picture> <source srcset=\"brand/logo/mimic_m_multiplayer.svg\" type=\"image/svg+xml\"> <img src=\"brand/logo/mimic_m_multiplayer.png\" width=\"400\" alt=\"Mimic Multiplayer\"> </picture> </a>"
   },
   {
    "name": "multi-server-test",
@@ -788,7 +788,7 @@
     "published": "2026-06-16T14:17:51Z",
     "url": "https://github.com/Shilo/pack-rat/releases/tag/v1.0.3"
    },
-   "heading": "PackRat"
+   "heading": "<a href=\"https://shilo.github.io/pack-rat/\"> <img src=\"icon.svg\" width=\"128\" alt=\"PackRat icon\"> </a> <br> PackRat"
   },
   {
    "name": "PentaTile",
@@ -828,7 +828,7 @@
   },
   {
    "name": "PixelDoll",
-   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
+   "description": "Dress up your 2D game characters with pixel-perfect paper dolling. A 2D character and equipment editor that generates swappable, frame-aligned gear layers with PixelLab AI and exports them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
    "stars": 54,
@@ -883,7 +883,7 @@
   },
   {
    "name": "pixellab-backpack",
-   "description": "Keep your PixelLab art packed in one place. Browse, search, play and organize images.",
+   "description": "Keep your PixelLab art packed in one place. An unofficial, view-only gallery for your PixelLab images: browse, search, play and organize them in your browser with your own API key.",
    "url": "https://github.com/Shilo/pixellab-backpack",
    "homepage": "https://shilo.github.io/pixellab-backpack/",
    "stars": 3,
@@ -951,7 +951,7 @@
     "published": "2026-12-10T22:15:16Z",
     "url": "https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1"
    },
-   "heading": "PixelLab Pip"
+   "heading": "<a href=\"docs/showcase/pip-mascot.md\"><img src=\"docs/showcase/pip/pip.gif\" alt=\"Pip mascot idle animation\" width=\"68\"></a> <br> PixelLab Pip"
   },
   {
    "name": "pixiful",
@@ -993,7 +993,7 @@
   },
   {
    "name": "pixilate",
-   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
+   "description": "Every pixel is a true pixel. A free web app that turns AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepage": "https://shilo.github.io/pixilate/",
    "stars": 5,
@@ -1244,7 +1244,7 @@
   },
   {
    "name": "SimplySay",
-   "description": "Less to read, everything you need. A free, open-source agent skill that makes AI assistants and coding agents like Claude Code, Codex and OpenCode reply in short, easy-to-read messages that keep the important information, without changing the code or files they write.",
+   "description": "Less to read, everything you need. Always-on instructions that make AI agents reply in short, plain messages, with the answer first and only the details that matter.",
    "url": "https://github.com/Shilo/SimplySay",
    "homepage": "",
    "stars": 1,
@@ -1274,7 +1274,7 @@
     "skills"
    ],
    "release": null,
-   "heading": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artwork/logo-dark.svg\"> <img src=\"docs/brand/artwork/logo.svg\" alt=\"SimplySay\" width=\"296\"> </picture>"
+   "heading": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artwork/logo-dark.svg\"> <img src=\"docs/brand/artwork/logo.svg\" width=\"296\" alt=\"SimplySay\"> </picture>"
   },
   {
    "name": "SpriteSheetEditor",
@@ -1589,11 +1589,11 @@
     "web-components"
    ],
    "release": {
-    "tag": "v3.1.0",
-    "published": "2026-12-16T11:16:05Z",
-    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.0"
+    "tag": "v3.1.1",
+    "published": "2026-12-16T12:00:33Z",
+    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1"
    },
-   "heading": null
+   "heading": "<a href=\"https://shilo.github.io/whisper-i18n/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"editor/public/brand/stacked.svg\"> <img src=\"editor/public/brand/stacked-light.svg\" width=\"288\" alt=\"Whisper i18n\"> </picture> </a>"
   }
  ],
  "gists": [
