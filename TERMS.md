@@ -2,7 +2,7 @@
 
 This page covers the apps and tools by [Shilo](https://github.com/Shilo) that link to it, and anything I host for them. If a project has its own privacy policy, that one comes first on privacy.
 
-**As is.** These projects are provided "as is", without warranties of any kind, including merchantability, fitness for a particular purpose and non-infringement. **As far as the law allows, contributors and I aren't liable for any loss or damage from using them, including lost or damaged files, images, AI generations, saved data, credits, money or profits, even if caused by our negligence.** Features can change or stop.
+**As is.** These projects are provided "as is", without warranties of any kind, including merchantability, fitness for a particular purpose and non-infringement. **As far as the law allows, contributors and I aren't liable for any claim, loss or damage of any kind connected to these projects, whatever the cause or legal basis, even our own negligence.** This includes, but isn't limited to, lost or damaged files, images, AI generations or data, lost credits, money or profits, downtime, security problems, and anything AI or other services do. Features can change or stop.
 
 **Your call.** AI and automated tools can make mistakes, change or delete files and spend paid credits. Check important results, such as code and invoices. You're responsible for what you approve, make and share, and for having the rights to it.
 
