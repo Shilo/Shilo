@@ -25,7 +25,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://shilo.github.io/colorfetti"><img src="assets/colorfetti.jpg" alt="Colorfetti recoloring a pixel-art town"></a>
       <br><b><a href="https://shilo.github.io/colorfetti">Colorfetti</a></b> · <a href="https://github.com/Shilo/colorfetti">Source</a>
-      <br>Throw your pixels a palette party. Recolor images and animations. Colorfetti is a browser-based palette recoloring tool for images, sprites and animated GIFs. Generate a palette from your artwork, choose a preset, or import and edit your own.
+      <br>Throw your pixels a palette party. A palette recoloring tool for images, sprites and animated GIFs: generate a palette from your artwork, choose a preset or import your own, then save the result, all in your browser.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
@@ -66,7 +66,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Bronze UI v0.4.1](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.1) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Whisper I18n v3.1.0](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.0) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 

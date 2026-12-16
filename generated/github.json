@@ -44,7 +44,7 @@
    "id": "R_kgDOU_E0Cw",
    "name": "colorfetti",
    "nameWithOwner": "Shilo/colorfetti",
-   "description": "Throw your pixels a palette party. Recolor images and animations.",
+   "description": "Throw your pixels a palette party. A palette recoloring tool for images, sprites and animated GIFs: generate a palette from your artwork, choose a preset or import your own, then save the result, all in your browser.",
    "url": "https://github.com/Shilo/colorfetti",
    "homepageUrl": "https://shilo.github.io/colorfetti/",
    "visibility": "PUBLIC",
@@ -203,9 +203,9 @@
     "ui-library"
    ],
    "release": {
-    "tag": "v0.4.1",
-    "published": "2026-12-16T10:07:36Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.1"
+    "tag": "v0.4.2",
+    "published": "2026-12-16T11:21:16Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2"
    },
    "heading": "Bronze UI"
   },
@@ -241,7 +241,7 @@
   },
   {
    "name": "colorfetti",
-   "description": "Throw your pixels a palette party. Recolor images and animations.",
+   "description": "Throw your pixels a palette party. A palette recoloring tool for images, sprites and animated GIFs: generate a palette from your artwork, choose a preset or import your own, then save the result, all in your browser.",
    "url": "https://github.com/Shilo/colorfetti",
    "homepage": "https://shilo.github.io/colorfetti/",
    "stars": 2,
@@ -1589,9 +1589,9 @@
     "web-components"
    ],
    "release": {
-    "tag": "v3.0.4",
-    "published": "2026-12-13T03:51:04Z",
-    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4"
+    "tag": "v3.1.0",
+    "published": "2026-12-16T11:16:05Z",
+    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.0"
    },
    "heading": null
   }
