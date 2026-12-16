@@ -61,10 +61,6 @@
     "_comment": "Edits applied to a live GitHub description, keyed by owner/repo in lower case.",
     "shilo/pixeldoll": {
       "remove_suffix": "Not an official PixelLab app."
-    },
-    "shilo/colorfetti": {
-      "append_to": "Throw your pixels a palette party. Recolor images and animations.",
-      "append": "Colorfetti is a browser-based palette recoloring tool for images, sprites and animated GIFs. Generate a palette from your artwork, choose a preset, or import and edit your own."
     }
   },
   "categories": {
