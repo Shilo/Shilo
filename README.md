@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [73 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [74 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -18,7 +18,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
       <br><b><a href="https://pixiful.app">Pixiful</a></b> · <a href="https://github.com/Shilo/pixiful">Source</a>
-      <br>Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser. Draw and animate with just the controls you need. Embed it in any web app as a web component.
+      <br>Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser: draw and animate with just the controls you need, or embed it in any web app as a web component.
     </td>
   </tr>
   <tr>
@@ -30,7 +30,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
       <br><b><a href="https://github.com/Shilo/pixellab-pip">PixelLab Pip</a></b>
-      <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. He follows human commands to create, edit, and animate pixel assets, then sniffs out a bigger prompt, scouts for a useful tool, and carries back what happened.
+      <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
     </td>
   </tr>
 </table>
@@ -39,11 +39,13 @@ I work across the front end, back end and game engines, building tools, engine a
 
 - **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
 - **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize images.
+- **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
+- **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers: run several timers at once, track hours by client and project, and turn them into PDF invoices, all in your browser with no account.
 
 ### Libraries
 
-- **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): A lightweight CSS-first theme for immersive interfaces, with native light and dark modes.
-- **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Tiny runtime i18n for single-page apps: lazy-loaded locales, plurals and Intl formatting in a 1.4 kB framework-free core (1.9 kB with every helper), with adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
+- **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
+- **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Give your app more languages, not more weight. A tiny JavaScript i18n library for single-page apps: a 1.4 kB gzipped core loads each language on demand and handles plurals, with optional Intl formatting and adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
 
 <details>
 <summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>
@@ -62,9 +64,9 @@ I work across the front end, back end and game engines, building tools, engine a
 </details>
 
 <details>
-<summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods · Other recent projects</summary>
+<summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [Bronze UI v0.3.18](https://github.com/Shilo/bronze-ui/releases/tag/v0.3.18) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [Bronze UI v0.4.1](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.1) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Whisper I18n v3.0.4](https://github.com/Shilo/whisper-i18n/releases/tag/v3.0.4) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -72,29 +74,26 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 - **[Tyle Map Editor](https://github.com/Shilo/tyle-map-editor)**: Y not map faster? A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.
 - **[PentaTile](https://shilo.github.io/PentaTile)** · [Source](https://github.com/Shilo/PentaTile): Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
-- **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. PackRat is a lightweight Godot addon that downloads, verifies, caches, and mounts DLC/content packs at runtime. Use it for worlds, mods, patches, skins, episodes, asset bundles, or standalone downloadable files.
+- **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
 - **[Unity Fullscreen Play](https://github.com/Shilo/unity-fullscreen-play)**: "Play Fullscreen" option to have Game tab fill entire screen while playing. Escape or F11 to exit fullscreen.
 - **[PolyPet](https://github.com/Shilo/PolyPet)**: Acute-ly polygon pet creator. Procedural 2D generator inspired by Tamagotchi, Peridot, and Geometry Wars. Supports Unity 6.4+ and Godot .NET 4.6+.
-- **[NeoCade Theme](https://github.com/Shilo/NeoCade-Theme)**: NeoCade is a Godot 4.6 UI Theme addon for polished, accessible, arcade-inspired Control styling. It is designed as a drop-in theme resource for game runtime UI, optional Godot Editor use, and all six Godot export targets: Windows, macOS, Linux, iOS, Android, and Web.
+- **[NeoCade Theme](https://github.com/Shilo/NeoCade-Theme)**: Give your Godot UI an arcade glow-up. A drop-in Godot 4.6 theme addon that gives your game’s controls a polished, accessible look in five built-in styles.
 - **[Unidote](https://shilo.github.io/unidote)** · [Source](https://github.com/Shilo/unidote): Cure for cross-engine headaches. A minimal C# scaffold with an engine-agnostic core plus Unity and Godot wrappers.
 - **[Unity Dark Mode](https://github.com/Shilo/unity-dark-mode)**: Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.
 
 **Claude Code plugins**
-- **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Git client for AI-assisted development. Review changes across repos, convert review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
+- **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
+- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need. A free, open-source agent skill that makes AI assistants and coding agents like Claude Code, Codex and OpenCode reply in short, easy-to-read messages that keep the important information, without changing the code or files they write.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
 
 **Apps and games**
 - **[Toadoku](https://shilo.github.io/toadoku)** · [Source](https://github.com/Shilo/toadoku): Hop into a calmer kind of Sudoku. A frog-themed puzzle game with 100,000 certified puzzles, saved progress and offline play.
-- **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan and share Backpack Tech builds for Run! Goddess.
 
 **Mods**
 - **[SD2 Caffeine Mod](https://github.com/Shilo/SD2-Caffeine-Mod)**: A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.
 - **[Bongo Cat Catnip Mod](https://github.com/Shilo/bongo-cat-catnip-mod)**: Catnip-infused mod that brings out Bongo Cat's zoomies and purrs. Includes quality of life features and fixes. Free, safe, and no cheats.
-
-**Other recent projects**
-- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need.
 
 </details>
 
@@ -128,7 +127,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 30 repos · 8 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | TypeScript, GDScript, JavaScript, C# | 31 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
