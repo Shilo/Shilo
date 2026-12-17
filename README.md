@@ -40,7 +40,7 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
 - **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize your PixelLab images in the browser with your own API key.
 - **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
-- **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers: run several timers at once, track hours by client and project, and turn them into PDF invoices, all in your browser with no account.
+- **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.
 
 ### Libraries
 
@@ -66,7 +66,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1) · [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [PixelDoll v2.5.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [PixelDoll v2.6.47](https://github.com/Shilo/PixelDoll/releases/tag/v2.6.47) · [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1) · [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 

@@ -831,7 +831,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 54,
+   "stars": 55,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -858,9 +858,9 @@
     "unity"
    ],
    "release": {
-    "tag": "v2.5.71",
-    "published": "2026-12-12T07:50:07Z",
-    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.5.71"
+    "tag": "v2.6.47",
+    "published": "2026-12-16T20:38:16Z",
+    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.6.47"
    },
    "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
   },
@@ -1364,7 +1364,7 @@
   },
   {
    "name": "tocktivity",
-   "description": "Make every tick and tock count. A time tracker for freelancers: run several timers at once, track hours by client and project, and turn them into PDF invoices, all in your browser with no account.",
+   "description": "Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.",
    "url": "https://github.com/Shilo/tocktivity",
    "homepage": "https://shilo.github.io/tocktivity/",
    "stars": 1,
@@ -1394,7 +1394,7 @@
     "web-app"
    ],
    "release": null,
-   "heading": "Tocktivity"
+   "heading": "<a href=\"https://shilo.github.io/tocktivity/\"> <img src=\"public/brand/inline.svg\" width=\"278\" alt=\"Tocktivity\"> </a>"
   },
   {
    "name": "tyle-map-editor",
