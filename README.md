@@ -66,15 +66,15 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [PixelDoll v2.6.47](https://github.com/Shilo/PixelDoll/releases/tag/v2.6.47) · [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1) · [Bronze UI v0.4.2](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
+**Recently shipped:** [Bronze UI v0.4.3](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.3) · [PixelDoll v2.6.47](https://github.com/Shilo/PixelDoll/releases/tag/v2.6.47) · [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1) · [Pixeldoll Release Rehearsal desktop-v1.0.0](https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0) · [Pixiful v0.5.13](https://github.com/Shilo/pixiful/releases/tag/v0.5.13) · [PixelLab Pip v3.4.1](https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
 **Godot and Unity add-ons**
+- **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
 - **[Mimic](https://shilo.github.io/mimic)** · [Source](https://github.com/Shilo/mimic): Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 - **[Tyle Map Editor](https://github.com/Shilo/tyle-map-editor)**: Y not map faster? A Godot 4.6 editor plugin that makes terrain painting on TileMapLayer nodes intuitive and fast - pick a terrain, choose a tool, and paint directly in the 2D viewport.
 - **[PentaTile](https://shilo.github.io/PentaTile)** · [Source](https://github.com/Shilo/PentaTile): Just paint your tiles. Intuitive Godot autotiling addon that takes the pain out of tilesets, with no manual terrain setup needed. Supports 5-archetype Penta and popular layouts. Paint with Godot's normal tools and PentaTile fills in the corners, edges, and transitions for you.
-- **[PackRat](https://shilo.github.io/pack-rat)** · [Source](https://github.com/Shilo/pack-rat): Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.
 - **[Unity Fullscreen Play](https://github.com/Shilo/unity-fullscreen-play)**: "Play Fullscreen" option to have Game tab fill entire screen while playing. Escape or F11 to exit fullscreen.
 - **[PolyPet](https://github.com/Shilo/PolyPet)**: Acute-ly polygon pet creator. Procedural 2D generator inspired by Tamagotchi, Peridot, and Geometry Wars. Supports Unity 6.4+ and Godot .NET 4.6+.
 - **[NeoCade Theme](https://github.com/Shilo/NeoCade-Theme)**: Give your Godot UI an arcade glow-up. A drop-in Godot 4.6 theme addon that gives your game’s controls a polished, accessible look in five built-in styles.

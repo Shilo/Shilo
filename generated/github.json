@@ -203,9 +203,9 @@
     "ui-library"
    ],
    "release": {
-    "tag": "v0.4.2",
-    "published": "2026-12-16T11:21:16Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.2"
+    "tag": "v0.4.3",
+    "published": "2026-12-18T07:46:38Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.3"
    },
    "heading": "Bronze UI"
   },
@@ -757,7 +757,7 @@
    "description": "Your helpful little companion to fetch, stash, and mount your cheesy content. A lightweight Godot addon that downloads, verifies, caches, and mounts DLC, mods, skins, and other content packs at runtime.",
    "url": "https://github.com/Shilo/pack-rat",
    "homepage": "https://shilo.github.io/pack-rat/",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "created": "2026-06-11T14:15:54Z",
    "language": "GDScript",
@@ -831,7 +831,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 55,
+   "stars": 56,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -920,7 +920,7 @@
    "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.",
    "url": "https://github.com/Shilo/pixellab-pip",
    "homepage": "",
-   "stars": 50,
+   "stars": 51,
    "archived": false,
    "created": "2026-06-23T11:48:40Z",
    "language": "Python",
@@ -996,7 +996,7 @@
    "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepage": "https://shilo.github.io/pixilate/",
-   "stars": 5,
+   "stars": 6,
    "archived": false,
    "created": "2026-10-22T00:42:56Z",
    "language": "TypeScript",
