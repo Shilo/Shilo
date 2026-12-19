@@ -858,26 +858,9 @@
     "unity"
    ],
    "release": {
-    "tag": "v2.6.47",
-    "published": "2026-12-16T20:38:16Z",
-    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.6.47"
-   },
-   "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
-  },
-  {
-   "name": "pixeldoll-release-rehearsal",
-   "description": "Temporary rehearsal of the PixelDoll Desktop release. Not a real release; will be deleted. The app lives at github.com/Shilo/PixelDoll.",
-   "url": "https://github.com/Shilo/pixeldoll-release-rehearsal",
-   "homepage": "",
-   "stars": 0,
-   "archived": true,
-   "created": "2026-12-14T14:05:27Z",
-   "language": "TypeScript",
-   "topics": [],
-   "release": {
-    "tag": "desktop-v1.0.0",
-    "published": "2026-12-14T21:49:25Z",
-    "url": "https://github.com/Shilo/pixeldoll-release-rehearsal/releases/tag/desktop-v1.0.0"
+    "tag": "v2.8.71",
+    "published": "2026-12-18T19:53:04Z",
+    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.8.71"
    },
    "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
   },
@@ -985,9 +968,9 @@
     "zero-dependency"
    ],
    "release": {
-    "tag": "v0.5.13",
-    "published": "2026-12-12T07:44:21Z",
-    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.13"
+    "tag": "v0.5.98",
+    "published": "2026-12-18T19:46:33Z",
+    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.98"
    },
    "heading": "<a href=\"https://pixiful.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"Pixiful\"> </picture> </a>"
   },
@@ -996,7 +979,7 @@
    "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepage": "https://shilo.github.io/pixilate/",
-   "stars": 6,
+   "stars": 7,
    "archived": false,
    "created": "2026-10-22T00:42:56Z",
    "language": "TypeScript",
