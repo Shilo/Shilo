@@ -831,7 +831,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 56,
+   "stars": 57,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -1227,7 +1227,7 @@
   },
   {
    "name": "SimplySay",
-   "description": "Less to read, everything you need. Always-on instructions that make AI agents reply in short, plain messages, with the answer first and only the details that matter.",
+   "description": "Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.",
    "url": "https://github.com/Shilo/SimplySay",
    "homepage": "",
    "stars": 1,

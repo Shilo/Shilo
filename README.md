@@ -83,7 +83,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 **Claude Code plugins**
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
-- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need. Always-on instructions that make AI agents reply in short, plain messages, with the answer first and only the details that matter.
+- **[SimplySay](https://github.com/Shilo/SimplySay)**: Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
