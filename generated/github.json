@@ -203,9 +203,9 @@
     "ui-library"
    ],
    "release": {
-    "tag": "v0.4.3",
-    "published": "2026-12-18T07:46:38Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.3"
+    "tag": "v0.4.4",
+    "published": "2026-12-21T06:58:25Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.4"
    },
    "heading": "Bronze UI"
   },
@@ -831,7 +831,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 57,
+   "stars": 58,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -930,9 +930,9 @@
     "tilesets"
    ],
    "release": {
-    "tag": "v3.4.1",
-    "published": "2026-12-10T22:15:16Z",
-    "url": "https://github.com/Shilo/pixellab-pip/releases/tag/v3.4.1"
+    "tag": "v3.5.0",
+    "published": "2026-12-21T10:11:17Z",
+    "url": "https://github.com/Shilo/pixellab-pip/releases/tag/v3.5.0"
    },
    "heading": "<a href=\"docs/showcase/pip-mascot.md\"><img src=\"docs/showcase/pip/pip.gif\" alt=\"Pip mascot idle animation\" width=\"68\"></a> <br> PixelLab Pip"
   },
@@ -941,7 +941,7 @@
    "description": "Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser: draw and animate with just the controls you need, or embed it in any web app as a web component. https://pixiful.app https://shilo.github.io/pixiful",
    "url": "https://github.com/Shilo/pixiful",
    "homepage": "https://pixiful.app/",
-   "stars": 2,
+   "stars": 3,
    "archived": false,
    "created": "2026-12-03T14:31:27Z",
    "language": "TypeScript",
@@ -979,7 +979,7 @@
    "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
    "url": "https://github.com/Shilo/pixilate",
    "homepage": "https://shilo.github.io/pixilate/",
-   "stars": 7,
+   "stars": 8,
    "archived": false,
    "created": "2026-10-22T00:42:56Z",
    "language": "TypeScript",
@@ -1229,7 +1229,7 @@
    "name": "SimplySay",
    "description": "Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.",
    "url": "https://github.com/Shilo/SimplySay",
-   "homepage": "",
+   "homepage": "https://shilo.github.io/SimplySay/",
    "stars": 1,
    "archived": false,
    "created": "2026-10-29T19:53:05Z",
