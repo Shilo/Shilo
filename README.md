@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [73 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [74 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -85,6 +85,7 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
+- **[ByteBroom](https://github.com/Shilo/ByteBroom)**: Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
 
@@ -127,7 +128,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 30 repos · 8 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 31 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
