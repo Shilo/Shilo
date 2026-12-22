@@ -1,6 +1,6 @@
 # Naming
 
-Two rules for every project, with no exceptions:
+Two rules for every project:
 
 | | Always |
 | --- | --- |
@@ -13,14 +13,14 @@ Example: GetContext is published by `Shilo`, and its ID is `dev.shilogic.getcont
 
 ## Publisher, author or company name
 
-- Write `Shilo` wherever a project asks who made it: publisher, author, company, manufacturer or copyright.
-- Always fill it in. Tauri, for example, takes it from the app ID when it's missing and would show "shilogic".
+- No exceptions. Write `Shilo` wherever a project asks who made it: publisher, author, company, manufacturer or copyright.
+- Always fill it in. When it's missing, Tauri shows "shilogic" and Godot shows "Godot Engine".
 
 ## App ID
 
 - Always three parts, with nothing after the app name.
 - Lowercase letters and digits only. No hyphens: they don't work on Android.
-- Only a build I don't release gets a fourth part: `dev.shilogic.getcontext.test`.
+- The only exception: a build I never release gets a fourth part, such as `dev.shilogic.getcontext.test`.
 - Choose it before the first release. A changed ID is a new app to app stores, and saved data doesn't move by itself.
 - It is the address `shilogic.dev` written backwards.
 
@@ -31,9 +31,9 @@ Example: GetContext is published by `Shilo`, and its ID is `dev.shilogic.getcont
 | Capacitor | `appId` | `author` in `package.json` |
 | Android | `applicationId` in `build.gradle` | The store account |
 | iOS and macOS | Bundle identifier | The store account and copyright |
-| Godot app | Bundle identifier and unique name in the export presets | Company name in the export presets |
+| Godot app | Bundle identifier and unique name in the export presets | Company name and copyright in the export presets |
 | Godot add-on | None | `author` in `plugin.cfg` |
-| Unity app | Application identifier | Company Name in the player settings |
+| Unity app | Bundle identifier in the player settings, with "Override Default Bundle Identifier" on | Company Name in the player settings |
 | Unity package | `name` in `package.json` | `author` in `package.json` |
 
 Websites, npm packages and code namespaces don't use the app ID.
