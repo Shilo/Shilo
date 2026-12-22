@@ -13,7 +13,7 @@ Example: GetContext is published by `Shilo`, and its ID is `dev.shilogic.getcont
 
 ## Publisher, author or company name
 
-- Write `Shilo`, my real name, wherever a project asks who made it: publisher, author, company, manufacturer or copyright.
+- Write `Shilo` wherever a project asks who made it: publisher, author, company, manufacturer or copyright.
 - Always fill it in. Tauri, for example, takes it from the app ID when it's missing and would show "shilogic".
 
 ## App ID
