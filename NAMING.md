@@ -4,9 +4,9 @@ How I name my apps, so every project does it the same way.
 
 **App ID:** `dev.shilogic.<app>`, for example `dev.shilogic.getcontext`.
 
-- Always three parts, all lowercase, with nothing after the app name.
+- Always three parts, with nothing after the app name. Lowercase letters and digits only, no hyphens: they don't work on Android.
 - It is the address `shilogic.dev` written backwards. ShiLogic is the name I publish apps under: Shilo + logic.
-- A test build is its own app: `dev.shilogic.getcontext-test`. Android doesn't allow hyphens, so leave them out there.
+- Only a build you don't release gets a fourth part: `dev.shilogic.getcontext.test`.
 - Choose the ID before the first release. A changed ID is a new app to app stores, and saved data doesn't move by itself.
 
 **Where it goes**
