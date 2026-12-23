@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [74 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [75 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -23,9 +23,9 @@ I work across the front end, back end and game engines, building tools, engine a
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://shilo.github.io/colorfetti"><img src="assets/colorfetti.jpg" alt="Colorfetti recoloring a pixel-art town"></a>
-      <br><b><a href="https://shilo.github.io/colorfetti">Colorfetti</a></b> · <a href="https://github.com/Shilo/colorfetti">Source</a>
-      <br>Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
+      <a href="https://github.com/Shilo/ByteBroom"><img src="assets/featured/3d6eef11a34b9ee7-b9fd1e4ba344b6c9.png" alt="ByteBroom preview"></a>
+      <br><b><a href="https://github.com/Shilo/ByteBroom">ByteBroom</a></b>
+      <br>Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
@@ -39,6 +39,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 - **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
 - **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize your PixelLab images in the browser with your own API key.
+- **[Colorfetti](https://shilo.github.io/colorfetti)** · [Source](https://github.com/Shilo/colorfetti): Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
 - **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
 - **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.
 
@@ -66,7 +67,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [PixelLab Pip v3.5.0](https://github.com/Shilo/pixellab-pip/releases/tag/v3.5.0) · [Bronze UI v0.4.4](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.4) · [PixelDoll v2.8.71](https://github.com/Shilo/PixelDoll/releases/tag/v2.8.71) · [Pixiful v0.5.98](https://github.com/Shilo/pixiful/releases/tag/v0.5.98) · [Whisper I18n v3.1.1](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1)
+**Recently shipped:** [Bronze UI v0.4.5](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.5) · [WordTaxi v0.3.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.3.0) · [GetContext v0.1.1](https://github.com/Shilo/GetContext/releases/tag/v0.1.1) · [ByteBroom v0.3.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.3.0) · [Unidote v0.1.3](https://github.com/Shilo/unidote/releases/tag/v0.1.3) · [PolyPet v0.1.5](https://github.com/Shilo/PolyPet/releases/tag/v0.1.5)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -82,10 +83,10 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Unity Dark Mode](https://github.com/Shilo/unity-dark-mode)**: Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.
 
 **Claude Code plugins**
+- **[WordTaxi](https://github.com/Shilo/WordTaxi)**: Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
-- **[ByteBroom](https://github.com/Shilo/ByteBroom)**: Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
 
@@ -128,7 +129,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, C# | 31 repos · 8 gists |
+| 2026 | The featured projects above, plus Pixilate, PixelLab Backpack, Toadoku | GDScript, TypeScript, JavaScript, Rust | 32 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
