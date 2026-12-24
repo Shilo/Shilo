@@ -41,18 +41,18 @@
   },
   {
    "__typename": "Repository",
-   "id": "R_kgDOWc_U9g",
-   "name": "ByteBroom",
-   "nameWithOwner": "Shilo/ByteBroom",
-   "description": "Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.",
-   "url": "https://github.com/Shilo/ByteBroom",
-   "homepageUrl": "https://github.com/Shilo/ByteBroom/releases/latest",
+   "id": "R_kgDOVS4B_w",
+   "name": "pixilate",
+   "nameWithOwner": "Shilo/pixilate",
+   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
+   "url": "https://github.com/Shilo/pixilate",
+   "homepageUrl": "https://shilo.github.io/pixilate/",
    "visibility": "PUBLIC",
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
    "usesCustomOpenGraphImage": true,
-   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1506792694/411084ce-4e2b-438e-a31a-97bb613d1dc3"
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1429078527/638a6897-a108-4bf3-b28c-128ffcda5a9b"
   },
   {
    "__typename": "Repository",
@@ -71,6 +71,21 @@
   },
   {
    "__typename": "Repository",
+   "id": "R_kgDOWc_U9g",
+   "name": "ByteBroom",
+   "nameWithOwner": "Shilo/ByteBroom",
+   "description": "Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.",
+   "url": "https://github.com/Shilo/ByteBroom",
+   "homepageUrl": "https://github.com/Shilo/ByteBroom/releases/latest",
+   "visibility": "PUBLIC",
+   "isDisabled": false,
+   "isArchived": false,
+   "isFork": false,
+   "usesCustomOpenGraphImage": true,
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1506792694/411084ce-4e2b-438e-a31a-97bb613d1dc3"
+  },
+  {
+   "__typename": "Repository",
    "id": "R_kgDOU_E0Cw",
    "name": "colorfetti",
    "nameWithOwner": "Shilo/colorfetti",
@@ -83,21 +98,6 @@
    "isFork": false,
    "usesCustomOpenGraphImage": true,
    "openGraphImageUrl": "https://repository-images.githubusercontent.com/1408316427/b37b377f-0cbc-4984-883c-16422d2212dc"
-  },
-  {
-   "__typename": "Repository",
-   "id": "R_kgDOVS4B_w",
-   "name": "pixilate",
-   "nameWithOwner": "Shilo/pixilate",
-   "description": "Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.",
-   "url": "https://github.com/Shilo/pixilate",
-   "homepageUrl": "https://shilo.github.io/pixilate/",
-   "visibility": "PUBLIC",
-   "isDisabled": false,
-   "isArchived": false,
-   "isFork": false,
-   "usesCustomOpenGraphImage": true,
-   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1429078527/638a6897-a108-4bf3-b28c-128ffcda5a9b"
   }
  ],
  "repos": [
@@ -203,9 +203,9 @@
     "ui-library"
    ],
    "release": {
-    "tag": "v0.4.5",
-    "published": "2026-12-23T04:49:27Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.5"
+    "tag": "v0.4.7",
+    "published": "2026-12-23T17:23:35Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.7"
    },
    "heading": "Bronze UI"
   },
