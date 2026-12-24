@@ -254,6 +254,42 @@ class SecondReviewTests(unittest.TestCase):
         self.assertEqual(calls, ["Bearer dead", "Bearer dead", "Bearer dead2", None])
 
 
+class ExtraRepoTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(redirect_stdout(StringIO()))
+        self.extra = repo("pinertia", stars=1, url="https://github.com/XIDA/pinertia", listed_as="XIDA/pinertia",
+                          release={"tag": "v1", "published": "2026-12-01T00:00:00Z", "url": "https://github.com/x/v1"})
+
+    def test_first_list_orders_a_category(self):
+        snap = dict(snapshot(repos=[repo("bronze-ui", stars=9), repo("whisper-i18n", stars=2, topics=["i18n"]),
+                                    repo("other", stars=50, topics=["library"])]), extra_repos=[self.extra])
+        self.assertEqual([r["name"] for r in render.categorize(snap, TODAY)["Libraries"]],
+                         ["pinertia", "whisper-i18n", "bronze-ui", "other"])
+
+    def test_extra_repo_is_shown_but_not_counted(self):
+        own = snapshot(repos=[repo("a", stars=3)])
+        snap = dict(own, extra_repos=[self.extra])
+        self.assertEqual(render.counts(snap, TODAY), render.counts(own, TODAY))
+        self.assertEqual(render.history(snap, {}, TODAY), render.history(own, {}, TODAY))
+        self.assertIn("[Pinertia v1]", render.shipped(snap, {}, TODAY))
+        self.assertIn("- **[Pinertia](https://github.com/XIDA/pinertia)**:", render.readme(snap, "", TODAY))
+
+    def test_pinned_extra_repo_is_only_featured(self):
+        import update_featured
+        pinned = dict(pin("pinertia"), nameWithOwner="XIDA/pinertia", url="https://github.com/XIDA/pinertia")
+        snap = dict(snapshot(pins=[pinned]), extra_repos=[self.extra])
+        self.assertEqual(render.categorize(snap, TODAY)["Libraries"], [])
+        self.assertIn(">Pinertia</a></b>", update_featured.build([pinned], render.repos_by_name(snap))[0])
+
+    def test_fetch_failures(self):
+        def fetch(**result):
+            with patch.object(github, "_graphql", **result):
+                return github.fetch_extra_repos(["XIDA/pinertia"], [self.extra])
+        self.assertEqual(fetch(side_effect=OSError("down")), [self.extra])
+        self.assertEqual(fetch(side_effect=RuntimeError("GraphQL error: [{'type': 'NOT_FOUND'}]")), [])
+        self.assertEqual(fetch(return_value={"repository": {"visibility": "PRIVATE"}}), [])
+
+
 class FetchFallbackTests(unittest.TestCase):
     def setUp(self):
         self.enterContext(redirect_stdout(StringIO()))

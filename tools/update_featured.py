@@ -110,7 +110,8 @@ def title_image(pin, name, downloads, site):
 
 def card(pin, downloads, used_images, repos_by_name, site):
     owner = pin["nameWithOwner"].partition("/")[0]
-    name = display_name(pin["name"], repos_by_name) if owner.casefold() == USER.casefold() else pin["nameWithOwner"]
+    known = owner.casefold() == USER.casefold() or repos_by_name.get(pin["name"], {}).get("url") == pin["url"]
+    name = display_name(pin["name"], repos_by_name) if known else pin["nameWithOwner"]
     source = https_url(pin["url"], "github.com")
     if source is None:
         raise ValueError("invalid repository URL in GitHub pin list")

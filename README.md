@@ -44,8 +44,9 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Libraries
 
-- **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
+- **[Pinertia](https://github.com/XIDA/pinertia)**: A ball in motion stays in play. 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
 - **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Give your app more languages, not more weight. A tiny JavaScript i18n library for single-page apps: a 1.4 kB gzipped core loads each language on demand and handles plurals, with optional Intl formatting and adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
+- **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
 
 <details>
 <summary><b>Skills</b>: 37 languages · 9 game engines · 46 frameworks and tools</summary>

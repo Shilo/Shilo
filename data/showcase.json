@@ -1,5 +1,5 @@
 {
-  "_comment": "Rules for picking projects and gists. Names, descriptions, links, stars and releases come from GitHub; only exceptions live here.",
+  "_comment": "Rules for picking projects and gists. Names, descriptions, links, stars and releases come from GitHub; only exceptions live here. extra_repos adds public repos of other owners, as owner/name.",
   "names": {
     "_comment": "Display-name exceptions. Otherwise the name is the repo README's first heading, then the slug in Title Case.",
     "SD2-Caffeine-Mod": "SD2 Caffeine Mod",
@@ -35,6 +35,9 @@
   "exclude_repos": [
     "Shilo"
   ],
+  "extra_repos": [
+    "XIDA/pinertia"
+  ],
   "featured": {
     "_comment": "Featured shows the first four pinned repositories. Pin order on your GitHub profile is the order here.",
     "count": 4,
@@ -64,7 +67,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it.",
+    "_comment": "A repo joins the first category whose topics or repos match it. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it.",
     "groups": [
       {
         "title": "Tools",
@@ -85,6 +88,12 @@
           "library"
         ],
         "repos": [
+          "pinertia",
+          "bronze-ui"
+        ],
+        "first": [
+          "pinertia",
+          "whisper-i18n",
           "bronze-ui"
         ]
       },

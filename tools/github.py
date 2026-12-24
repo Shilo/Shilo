@@ -19,6 +19,14 @@ ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT = ROOT / "generated" / "github.json"
 API = "https://api.github.com"
 
+REPO_FIELDS = """
+        name description url homepageUrl stargazerCount isArchived createdAt
+        primaryLanguage { name }
+        repositoryTopics(first: 30) { nodes { topic { name } } }
+        latestRelease { tagName publishedAt url }
+        readme: object(expression: "HEAD:README.md") { ... on Blob { text } }
+"""
+
 PROFILE_QUERY = """
 query($login: String!, $after: String) {
   user(login: $login) {
@@ -38,15 +46,15 @@ query($login: String!, $after: String) {
     repositories(first: 50, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false,
                  orderBy: {field: CREATED_AT, direction: ASC}) {
       pageInfo { hasNextPage endCursor }
-      nodes {
-        name description url homepageUrl stargazerCount isArchived createdAt
-        primaryLanguage { name }
-        repositoryTopics(first: 30) { nodes { topic { name } } }
-        latestRelease { tagName publishedAt url }
-        readme: object(expression: "HEAD:README.md") { ... on Blob { text } }
-      }
+      nodes {""" + REPO_FIELDS + """      }
     }
   }
+}
+"""
+
+EXTRA_REPO_QUERY = """
+query($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) { visibility """ + REPO_FIELDS + """ }
 }
 """
 
@@ -236,6 +244,27 @@ def fetch_profile(login):
     return profile, pins, sorted(repos, key=lambda r: r["name"].casefold())
 
 
+def fetch_extra_repos(full_names, previous):
+    """Public repos of other owners, listed in data/showcase.json as owner/name. One that is gone or
+    private is dropped; on any other error its last snapshot is kept."""
+    known = {r["listed_as"].casefold(): r for r in previous or []}
+    repos = []
+    for full_name in full_names:
+        owner, _, name = full_name.partition("/")
+        try:
+            node = _graphql(EXTRA_REPO_QUERY, {"owner": owner, "name": name})["repository"]
+            if node["visibility"] != "PUBLIC":  # a local full-access token can read private repos
+                raise RuntimeError("NOT_FOUND: not public")
+            repos.append({"listed_as": full_name, **_repo(node)})
+        except Exception as e:
+            old = None if "NOT_FOUND" in str(e) else known.get(full_name.casefold())
+            print(f"::warning::Could not read {full_name} ({e})."
+                  f" {'Using the last snapshot' if old else 'Leaving it out'}.")
+            if old:
+                repos.append(old)
+    return repos
+
+
 def fetch_gists_graphql(login):
     gists, after = [], None
     while True:
@@ -277,12 +306,14 @@ def load_snapshot():
     return None
 
 
-def fetch_snapshot(login):
+def fetch_snapshot(login, extra_repos=()):
     """Fetch everything. Profile and repos are required; pins and gists fall back to the last snapshot."""
     previous = load_snapshot() or {}
     profile, pins, repos = fetch_profile(login)
     if pins is None:
         pins = previous.get("pins", [])
+    own = {r["url"] for r in repos}  # a listed repo that moved to this account is already there
+    extra = [r for r in fetch_extra_repos(extra_repos, previous.get("extra_repos")) if r["url"] not in own]
     try:
         gists = fetch_gists_graphql(login)
     except Exception as e:
@@ -295,7 +326,7 @@ def fetch_snapshot(login):
             print(f"::warning::Could not read gists at all ({e2!r}). Using the last snapshot.")
             gists = previous.get("gists", [])
     gists.sort(key=lambda g: (g["created"], g["id"]), reverse=True)
-    return {"profile": profile, "pins": pins, "repos": repos, "gists": gists}
+    return {"profile": profile, "pins": pins, "repos": repos, "extra_repos": extra, "gists": gists}
 
 
 def save_snapshot(snapshot):

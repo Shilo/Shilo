@@ -34,8 +34,8 @@ def write_if_changed(path, content):
 def check_config(snapshot, today):
     """Warn about data/showcase.json entries for repos or gists that no longer exist,
     and mention recent repos that no category shows."""
-    repos = {r["name"] for r in snapshot["repos"]}
-    owned = {f"{USER}/{r}".casefold() for r in repos}
+    repos = {r["name"] for r in render.all_repos(snapshot)}
+    owned = {r["url"].removeprefix("https://github.com/").casefold() for r in render.all_repos(snapshot)}
     gists = {g["id"] for g in snapshot["gists"]}
 
     def warn(where, key, kind):
@@ -48,7 +48,7 @@ def check_config(snapshot, today):
         if key not in repos:
             warn("exclude_repos", key, "repo")
     for group in SHOWCASE["categories"]["groups"]:
-        for key in group.get("repos", []):
+        for key in dict.fromkeys(group.get("repos", []) + group.get("first", [])):
             if key not in repos:
                 warn(f"category {group['title']!r}", key, "repo")
     for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"])):
@@ -62,7 +62,7 @@ def check_config(snapshot, today):
     shown = {r["name"] for rs in render.categorize(snapshot, today).values() for r in rs}
     shown |= render.featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
     cutoff = (today - timedelta(days=180)).isoformat()
-    for r in snapshot["repos"]:
+    for r in render.all_repos(snapshot):
         if r["created"] >= cutoff and r["description"] and not r["archived"] and r["name"] not in shown:
             print(f"::notice::{r['name']} is new but not on the profile: give it a topic that a"
                   " category in data/showcase.json matches.")
@@ -73,7 +73,7 @@ def main(argv=()):
     snapshot = None
     if not offline:
         try:
-            snapshot = github.fetch_snapshot(USER)
+            snapshot = github.fetch_snapshot(USER, SHOWCASE["extra_repos"])
         except Exception as e:
             print(f"::warning::GitHub fetch failed ({e}). Rebuilding from the last snapshot instead.")
             offline = True
@@ -84,7 +84,7 @@ def main(argv=()):
             return
     today = render.today_utc()
     check_config(snapshot, today)
-    by_name = {r["name"]: r for r in snapshot["repos"]}
+    by_name = render.repos_by_name(snapshot)
     featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"])
     text = render.readme(snapshot, featured[0], today)
     svgs = build_header.render(render.counts(snapshot, today))

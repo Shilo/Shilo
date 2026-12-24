@@ -11,7 +11,7 @@
 | Intro prose, section order, footer | [templates/README.md](../templates/README.md) |
 | Header card rows, work line, tagline | [data/identity.json](../data/identity.json) |
 | Skills lists | [data/skills.json](../data/skills.json) |
-| Project categories, name exceptions, gist picks, thumbnails | [data/showcase.json](../data/showcase.json) |
+| Project categories and order, projects from other owners, name exceptions, gist picks, thumbnails | [data/showcase.json](../data/showcase.json) |
 | Timeline rows | [data/history.json](../data/history.json) |
 
 Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile within a minute.
@@ -31,7 +31,8 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Tools, Libraries and More projects:** the categories in `showcase.json`.
   - A repo joins the first category whose topics or explicit `repos` list match it.
   - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
-  - Sorted by stars, then newest.
+  - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order.
+  - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
@@ -55,7 +56,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 
 A release workflow in another repo can call `gh api repos/Shilo/Shilo/dispatches -f event_type=refresh-profile`. That needs a token with access to this repo.
 
-1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus all public gists. It saves the result to `generated/github.json`, which is only committed along with a visible change, so a new star alone makes no commit.
+1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus the `extra_repos` and all public gists. It saves the result to `generated/github.json`, which is only committed along with a visible change, so a new star alone makes no commit.
 2. `render.py` builds the README from the template, the data files and that snapshot. `build_header.py` draws the card, and `update_featured.py` builds the cards.
 3. The bot commits only when something changed. After 50 quiet days it makes an empty commit, so GitHub doesn't pause the schedule.
 

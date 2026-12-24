@@ -60,9 +60,25 @@ def counts(snapshot, today):
     }
 
 
+def all_repos(snapshot):
+    """Your repos plus the extra_repos of other owners. Counts and the Timeline use only your own."""
+    return snapshot["repos"] + snapshot.get("extra_repos", [])
+
+
+def repos_by_name(snapshot):
+    return {r["name"]: r for r in reversed(all_repos(snapshot))}  # your own repo wins a shared name
+
+
 def featured_names(snapshot):
+    listed = {r["url"] for r in snapshot.get("extra_repos", [])}
     return {p["name"] for p in update_featured.pin_cards(snapshot["pins"])
-            if p["nameWithOwner"].split("/")[0].casefold() == USER.casefold()}
+            if p["nameWithOwner"].split("/")[0].casefold() == USER.casefold() or p["url"] in listed}
+
+
+def ranked(repos, first=()):
+    """The names in first, in that order, then the rest by stars."""
+    place = {name: i for i, name in enumerate(first)}
+    return sorted(by_stars(repos), key=lambda r: place.get(r["name"], len(place)))
 
 
 def categorize(snapshot, today=None):
@@ -72,7 +88,7 @@ def categorize(snapshot, today=None):
     skip = featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
     groups = SHOWCASE["categories"]["groups"]
     out = {g["title"]: [] for g in groups}
-    for repo in snapshot["repos"]:
+    for repo in all_repos(snapshot):
         if repo["name"] in skip or not repo["description"]:
             continue
         for g in groups:
@@ -84,7 +100,7 @@ def categorize(snapshot, today=None):
                 out[g["title"]].append(repo)
                 break
     limit = SHOWCASE["categories"]["limit"]
-    return {g["title"]: by_stars(out[g["title"]])[:g.get("limit", limit)] for g in groups}
+    return {g["title"]: ranked(out[g["title"]], g.get("first", []))[:g.get("limit", limit)] for g in groups}
 
 
 def top_gists(snapshot, today):
@@ -112,7 +128,7 @@ def top_gists(snapshot, today):
 
 def repo_line(repo, by_name):
     name = md_text(display_name(repo["name"], by_name))
-    desc = md_inline(clean_description(repo["description"], f"{USER}/{repo['name']}"))
+    desc = md_inline(clean_description(repo["description"], repo["url"].removeprefix("https://github.com/")))
     link = project_link(repo["url"], repo["homepage"])
     source = f" · [Source]({repo['url']})" if link != repo["url"] else ""
     return f"- **[{name}]({link})**{source}: {desc}"
@@ -126,7 +142,7 @@ def gist_line(gist):
 def shipped(snapshot, by_name, today):
     cfg = SHOWCASE["releases"]
     cutoff = (today - timedelta(days=cfg["max_age_days"])).isoformat()
-    rows = [r for r in snapshot["repos"]
+    rows = [r for r in all_repos(snapshot)
             if r["release"] and r["name"] not in SHOWCASE["exclude_repos"] and r["release"]["published"] >= cutoff]
     rows.sort(key=lambda r: r["release"]["published"], reverse=True)
     items = [f"[{md_text(display_name(r['name'], by_name) + ' ' + r['release']['tag'])}]({r['release']['url']})"
@@ -258,7 +274,7 @@ def fill(template, values):
 
 
 def readme(snapshot, featured_block, today):
-    by_name = {r["name"]: r for r in snapshot["repos"]}
+    by_name = repos_by_name(snapshot)
     c = counts(snapshot, today)
     groups = categorize(snapshot, today)
     picks, rest = top_gists(snapshot, today)
