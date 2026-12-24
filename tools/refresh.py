@@ -51,7 +51,8 @@ def check_config(snapshot, today):
         for key in dict.fromkeys(group.get("repos", []) + group.get("first", [])):
             if key not in repos:
                 warn(f"category {group['title']!r}", key, "repo")
-    for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"])):
+    for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"]),
+                        ("homepages", SHOWCASE["homepages"])):
         for key in keys:
             if not key.startswith("_") and key not in owned:
                 warn(where, key, "repo")

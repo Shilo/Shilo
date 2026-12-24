@@ -38,6 +38,10 @@
   "extra_repos": [
     "XIDA/pinertia"
   ],
+  "homepages": {
+    "_comment": "Websites for repos whose website field on GitHub is empty, keyed by owner/repo in lower case. The GitHub field wins once it is set.",
+    "xida/pinertia": "https://shilo.github.io/pinertia/"
+  },
   "featured": {
     "_comment": "Featured shows the first four pinned repositories. Pin order on your GitHub profile is the order here.",
     "count": 4,

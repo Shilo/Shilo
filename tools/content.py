@@ -65,8 +65,9 @@ def tidy_link(url):
 
 
 def project_link(repo_url, homepage):
-    """The project's own site when it has one, otherwise the repository."""
-    home = https_url(homepage)
+    """The project's own site (from GitHub, else data/showcase.json homepages), otherwise the repository."""
+    key = repo_url.removeprefix("https://github.com/").casefold()
+    home = https_url(homepage or SHOWCASE["homepages"].get(key))
     if home and urlsplit(home).hostname not in SHOWCASE["third_party_hosts"]:
         return tidy_link(home)
     return repo_url

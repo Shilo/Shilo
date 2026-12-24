@@ -272,7 +272,14 @@ class ExtraRepoTests(unittest.TestCase):
         self.assertEqual(render.counts(snap, TODAY), render.counts(own, TODAY))
         self.assertEqual(render.history(snap, {}, TODAY), render.history(own, {}, TODAY))
         self.assertIn("[Pinertia v1]", render.shipped(snap, {}, TODAY))
-        self.assertIn("- **[Pinertia](https://github.com/XIDA/pinertia)**:", render.readme(snap, "", TODAY))
+        self.assertIn("[Source](https://github.com/XIDA/pinertia):", render.readme(snap, "", TODAY))
+
+    def test_homepage_fallback(self):
+        url = "https://github.com/XIDA/pinertia"
+        with patch.dict(render.SHOWCASE["homepages"], {"xida/pinertia": "https://fallback.example/"}):
+            self.assertEqual(project_link(url, ""), "https://fallback.example")
+            self.assertEqual(project_link(url, "https://live.example/"), "https://live.example")
+        self.assertEqual(project_link("https://github.com/Shilo/a", ""), "https://github.com/Shilo/a")
 
     def test_pinned_extra_repo_is_only_featured(self):
         import update_featured

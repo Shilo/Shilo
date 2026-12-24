@@ -33,6 +33,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
   - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
+  - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
