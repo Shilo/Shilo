@@ -44,8 +44,8 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Libraries
 
-- **[Pinertia](https://shilo.github.io/pinertia)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
-- **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): Give your app more languages, not more weight. A tiny JavaScript i18n library for single-page apps: a 1.4 kB gzipped core loads each language on demand and handles plurals, with optional Intl formatting and adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit.
+- **[Pinertia](https://xida.github.io/pinertia/)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. Open-source 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
+- **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): More languages, not more weight. An i18n library with a 1.4 kB gzipped core, for single-page apps in React, Vue, Angular, Svelte, Preact, Solid, Lit or plain JavaScript. Each language is one small file, downloaded when someone first reads it.
 - **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
 
 <details>
@@ -67,7 +67,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Bronze UI v0.4.7](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.7) · [WordTaxi v0.3.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.3.0) · [GetContext v0.1.1](https://github.com/Shilo/GetContext/releases/tag/v0.1.1) · [ByteBroom v0.3.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.3.0) · [Unidote v0.1.3](https://github.com/Shilo/unidote/releases/tag/v0.1.3) · [PolyPet v0.1.5](https://github.com/Shilo/PolyPet/releases/tag/v0.1.5)
+**Recently shipped:** [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3) · [ByteBroom v0.4.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.4.0) · [GetContext v0.2.0](https://github.com/Shilo/GetContext/releases/tag/v0.2.0) · [Bronze UI v0.4.8](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.8) · [WordTaxi v0.3.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.3.0) · [Unidote v0.1.3](https://github.com/Shilo/unidote/releases/tag/v0.1.3)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 

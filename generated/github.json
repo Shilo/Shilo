@@ -203,9 +203,9 @@
     "ui-library"
    ],
    "release": {
-    "tag": "v0.4.7",
-    "published": "2026-12-23T17:23:35Z",
-    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.7"
+    "tag": "v0.4.8",
+    "published": "2026-12-25T09:48:52Z",
+    "url": "https://github.com/Shilo/bronze-ui/releases/tag/v0.4.8"
    },
    "heading": "Bronze UI"
   },
@@ -241,9 +241,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.3.0",
-    "published": "2026-12-22T23:52:14Z",
-    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.3.0"
+    "tag": "v0.4.0",
+    "published": "2026-12-25T12:26:38Z",
+    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.4.0"
    },
    "heading": "<a href=\"https://github.com/Shilo/ByteBroom/releases/latest\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"224\" alt=\"ByteBroom\"> </picture> </a>"
   },
@@ -491,9 +491,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.1.1",
-    "published": "2026-12-23T00:18:53Z",
-    "url": "https://github.com/Shilo/GetContext/releases/tag/v0.1.1"
+    "tag": "v0.2.0",
+    "published": "2026-12-25T10:15:34Z",
+    "url": "https://github.com/Shilo/GetContext/releases/tag/v0.2.0"
    },
    "heading": "<a href=\"https://shilo.github.io/GetContext/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"512\" alt=\"GetContext() // Git client for AI-assisted development.\"> </picture> </a>"
   },
@@ -1584,7 +1584,7 @@
   },
   {
    "name": "whisper-i18n",
-   "description": "Give your app more languages, not more weight. A tiny JavaScript i18n library for single-page apps: a 1.4 kB gzipped core loads each language on demand and handles plurals, with optional Intl formatting and adapters for React, Vue, Angular, Svelte, Preact, Solid and Lit. https://shilo.github.io/whisper-i18n/demo",
+   "description": "More languages, not more weight. An i18n library with a 1.4 kB gzipped core, for single-page apps in React, Vue, Angular, Svelte, Preact, Solid, Lit or plain JavaScript. Each language is one small file, downloaded when someone first reads it.",
    "url": "https://github.com/Shilo/whisper-i18n",
    "homepage": "https://shilo.github.io/whisper-i18n/",
    "stars": 2,
@@ -1614,9 +1614,9 @@
     "web-components"
    ],
    "release": {
-    "tag": "v3.1.1",
-    "published": "2026-12-16T12:00:33Z",
-    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.1"
+    "tag": "v3.1.3",
+    "published": "2026-12-25T13:16:47Z",
+    "url": "https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3"
    },
    "heading": "<a href=\"https://shilo.github.io/whisper-i18n/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"editor/public/brand/stacked.svg\"> <img src=\"editor/public/brand/stacked-light.svg\" width=\"288\" alt=\"Whisper i18n\"> </picture> </a>"
   },
@@ -1663,9 +1663,9 @@
   {
    "listed_as": "XIDA/pinertia",
    "name": "pinertia",
-   "description": "A ball in motion stays in play. 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
+   "description": "A ball in motion stays in play. Open-source 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
    "url": "https://github.com/XIDA/pinertia",
-   "homepage": "",
+   "homepage": "https://xida.github.io/pinertia/",
    "stars": 1,
    "archived": false,
    "created": "2026-12-24T12:07:15Z",
@@ -1680,9 +1680,9 @@
     "game-development",
     "game-physics",
     "gamedev",
-    "html5",
     "html5-game",
     "javascript",
+    "open-source",
     "physics",
     "physics-3d",
     "physics-engine",
