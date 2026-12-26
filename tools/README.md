@@ -31,7 +31,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Games, Tools, Agent skills, Libraries and More projects:** the categories in `showcase.json`.
   - A repo joins the category whose `repos` list names it. Otherwise it joins the first category with a matching topic.
   - Featured repos are listed here too, so you can change your pins without losing a project from the page. Undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
-  - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order.
+  - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order, and its `last` list puts them at the bottom.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
   - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. They come before the category's repos, have no Source link and don't count in your totals.

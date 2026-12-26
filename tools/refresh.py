@@ -48,7 +48,7 @@ def check_config(snapshot, today):
         if key not in repos:
             warn("exclude_repos", key, "repo")
     for group in SHOWCASE["categories"]["groups"]:
-        for key in dict.fromkeys(group.get("repos", []) + group.get("first", [])):
+        for key in dict.fromkeys(group.get("repos", []) + group.get("first", []) + group.get("last", [])):
             if key not in repos:
                 warn(f"category {group['title']!r}", key, "repo")
     for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"]),

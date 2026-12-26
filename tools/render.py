@@ -75,10 +75,11 @@ def featured_names(snapshot):
             if p["nameWithOwner"].split("/")[0].casefold() == USER.casefold() or p["url"] in listed}
 
 
-def ranked(repos, first=()):
-    """The names in first, in that order, then the rest by stars."""
+def ranked(repos, first=(), last=()):
+    """The names in first, in that order, then the rest by stars, then the names in last."""
     place = {name: i for i, name in enumerate(first)}
-    return sorted(by_stars(repos), key=lambda r: place.get(r["name"], len(place)))
+    place |= {name: len(first) + 1 + i for i, name in enumerate(last)}
+    return sorted(by_stars(repos), key=lambda r: place.get(r["name"], len(first)))
 
 
 def categorize(snapshot, today=None):
@@ -101,7 +102,7 @@ def categorize(snapshot, today=None):
                 out[g["title"]].append(repo)
                 break
     limit = SHOWCASE["categories"]["limit"]
-    return {g["title"]: ranked(out[g["title"]], g.get("first", []))[:g.get("limit", limit)] for g in groups}
+    return {g["title"]: ranked(out[g["title"]], g.get("first", []), g.get("last", []))[:g.get("limit", limit)] for g in groups}
 
 
 def top_gists(snapshot, today):

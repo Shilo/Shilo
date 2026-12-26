@@ -283,6 +283,10 @@ class ExtraRepoTests(unittest.TestCase):
         self.assertEqual([r["name"] for r in render.categorize(snap, TODAY)["Libraries"]],
                          ["pinertia", "whisper-i18n", "bronze-ui", "other"])
 
+    def test_last_list_goes_to_the_bottom(self):
+        repos = [repo("a", stars=9), repo("b", stars=5), repo("c", stars=1), repo("d")]
+        self.assertEqual([r["name"] for r in render.ranked(repos, ["c"], ["b", "a"])], ["c", "d", "b", "a"])
+
     def test_extra_repo_is_shown_but_not_counted(self):
         own = snapshot(repos=[repo("a", stars=3)])
         snap = dict(own, extra_repos=[self.extra])
