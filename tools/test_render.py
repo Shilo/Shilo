@@ -93,6 +93,16 @@ class SectionTests(unittest.TestCase):
         self.assertEqual([r["name"] for r in groups["Libraries"]], ["bronze-ui"])
         self.assertEqual(groups["Godot and Unity add-ons"], [])
 
+    def test_hand_written_links_come_first(self):
+        entry = {"name": "Arcade", "url": "https://arcade.example/", "description": "Play_now."}
+        line = "- **[Arcade](https://arcade.example)**: Play\\_now."
+        for is_open, build, heading in ((True, render.highlights, "### Fun\n\n"),
+                                        (False, render.projects_more, "**Fun**\n")):
+            group = {"title": "Fun", "open": is_open, "links": [entry]}
+            with self.subTest(open=is_open), patch.dict(render.SHOWCASE["categories"], {"groups": [group]}):
+                self.assertIn(heading + line, build({"Fun": []}, {}))
+                self.assertIn(line + "\n- **[A](", build({"Fun": [repo("a")]}, {}))
+
     def test_top_gists_stars_plus_newest(self):
         snap = snapshot(gists=[
             gist("a", 9), gist("b", 5), gist("c", 4),

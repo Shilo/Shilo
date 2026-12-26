@@ -11,7 +11,7 @@ from html import escape
 import build_header
 import update_featured
 from content import (HISTORY, IDENTITY, ROOT, SHOWCASE, SKILLS, USER, clean_description,
-                     display_name, gist_title, md_inline, md_text, project_link)
+                     display_name, gist_title, md_inline, md_text, project_link, tidy_link)
 
 TEMPLATE = ROOT / "templates" / "README.md"
 SEP = " · "
@@ -134,6 +134,16 @@ def repo_line(repo, by_name):
     return f"- **[{name}]({link})**{source}: {desc}"
 
 
+def link_line(entry):
+    """A hand-written entry for a project without a public repo."""
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**: {md_inline(entry['description'])}"
+
+
+def group_lines(group, groups, by_name):
+    """A category's hand-written links, then its repos."""
+    return [link_line(e) for e in group.get("links", [])] + [repo_line(r, by_name) for r in groups[group["title"]]]
+
+
 def gist_line(gist):
     desc = md_inline(clean_description(gist["description"]))
     return f"- **[{md_text(gist_title(gist))}]({gist['url']})**: {desc}"
@@ -153,17 +163,19 @@ def shipped(snapshot, by_name, today):
 def highlights(groups, by_name):
     blocks = []
     for g in SHOWCASE["categories"]["groups"]:
-        if g.get("open") and groups[g["title"]]:
-            blocks.append(f"### {g['title']}\n\n" + "\n".join(repo_line(r, by_name) for r in groups[g["title"]]))
+        lines = group_lines(g, groups, by_name)
+        if g.get("open") and lines:
+            blocks.append(f"### {g['title']}\n\n" + "\n".join(lines))
     return "\n\n".join(blocks)
 
 
 def projects_more(groups, by_name, shipped_line=""):
-    blocks = []
+    blocks, closed = [], []
     for g in SHOWCASE["categories"]["groups"]:
-        if not g.get("open") and groups[g["title"]]:
-            blocks.append(f"**{g['title']}**\n" + "\n".join(repo_line(r, by_name) for r in groups[g["title"]]))
-    closed = [g["title"] for g in SHOWCASE["categories"]["groups"] if not g.get("open") and groups[g["title"]]]
+        lines = group_lines(g, groups, by_name)
+        if not g.get("open") and lines:
+            blocks.append(f"**{g['title']}**\n" + "\n".join(lines))
+            closed.append(g["title"])
     if not closed:
         return ""
     links = f"[All repositories](https://github.com/{USER}?tab=repositories)"
