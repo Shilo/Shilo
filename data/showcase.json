@@ -71,7 +71,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos and repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description) for projects without a public repo; they come first.",
+    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description) for projects without a public repo; they come first.",
     "groups": [
       {
         "title": "Games",
@@ -95,10 +95,37 @@
           "asset-browser"
         ],
         "repos": [
-          "WordTaxi",
           "ByteBroom",
           "GetContext",
-          "SimplySay"
+          "colorfetti",
+          "WordTaxi",
+          "tocktivity",
+          "PixelDoll",
+          "pixiful",
+          "pixilate"
+        ],
+        "first": [
+          "ByteBroom",
+          "GetContext",
+          "colorfetti",
+          "WordTaxi",
+          "tocktivity",
+          "PixelDoll",
+          "pixiful",
+          "pixilate"
+        ]
+      },
+      {
+        "title": "Agent skills",
+        "open": true,
+        "topics": [],
+        "repos": [
+          "SimplySay",
+          "pixellab-pip"
+        ],
+        "first": [
+          "SimplySay",
+          "pixellab-pip"
         ]
       },
       {

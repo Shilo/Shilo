@@ -75,7 +75,7 @@ class SectionTests(unittest.TestCase):
     def setUp(self):
         self.enterContext(redirect_stdout(StringIO()))
 
-    def test_categories_skip_featured_and_take_first_match(self):
+    def test_categories_keep_featured_and_take_first_match(self):
         snap = snapshot(
             repos=[
                 repo("feat", topics=["web-app"]),
@@ -89,7 +89,7 @@ class SectionTests(unittest.TestCase):
             pins=[pin("feat")],
         )
         groups = render.categorize(snap)
-        self.assertEqual([r["name"] for r in groups["Tools"]], ["tool-b", "tool-a"])
+        self.assertEqual([r["name"] for r in groups["Tools"]], ["tool-b", "tool-a", "feat"])
         self.assertEqual([r["name"] for r in groups["Libraries"]], ["bronze-ui"])
         self.assertEqual(groups["Godot and Unity add-ons"], [])
 
@@ -152,7 +152,7 @@ class SectionTests(unittest.TestCase):
         self.assertTrue(text.startswith("<!-- Generated"))
         self.assertNotIn("{{", text)
         self.assertIn("since 2020", text)
-        self.assertNotIn("### Tools", text)  # its only repo is featured
+        self.assertIn("### Tools", text)  # a featured repo is listed too
 
 
 class ReviewFixTests(unittest.TestCase):
@@ -298,11 +298,11 @@ class ExtraRepoTests(unittest.TestCase):
             self.assertEqual(project_link(url, "https://live.example/"), "https://live.example")
         self.assertEqual(project_link("https://github.com/Shilo/a", ""), "https://github.com/Shilo/a")
 
-    def test_pinned_extra_repo_is_only_featured(self):
+    def test_pinned_extra_repo_is_featured_and_listed(self):
         import update_featured
         pinned = dict(pin("pinertia"), nameWithOwner="XIDA/pinertia", url="https://github.com/XIDA/pinertia")
         snap = dict(snapshot(pins=[pinned]), extra_repos=[self.extra])
-        self.assertEqual(render.categorize(snap, TODAY)["Libraries"], [])
+        self.assertEqual([r["name"] for r in render.categorize(snap, TODAY)["Libraries"]], ["pinertia"])
         self.assertIn(">Pinertia</a></b>", update_featured.build([pinned], render.repos_by_name(snap))[0])
 
     def test_fetch_failures(self):

@@ -61,7 +61,7 @@ def check_config(snapshot, today):
             if key not in gists:
                 warn(f"gists.{list_name}", key, "gist")
     shown = {r["name"] for rs in render.categorize(snapshot, today).values() for r in rs}
-    shown |= render.featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
+    shown |= set(SHOWCASE["exclude_repos"])
     cutoff = (today - timedelta(days=180)).isoformat()
     for r in render.all_repos(snapshot):
         if r["created"] >= cutoff and r["description"] and not r["archived"] and r["name"] not in shown:

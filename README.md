@@ -41,12 +41,19 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Tools
 
-- **[Colorfetti](https://shilo.github.io/colorfetti)** · [Source](https://github.com/Shilo/colorfetti): Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
-- **[WordTaxi](https://github.com/Shilo/WordTaxi)**: Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
 - **[ByteBroom](https://shilo.github.io/ByteBroom)** · [Source](https://github.com/Shilo/ByteBroom): Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
-- **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
+- **[Colorfetti](https://shilo.github.io/colorfetti)** · [Source](https://github.com/Shilo/colorfetti): Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
+- **[WordTaxi](https://shilo.github.io/WordTaxi)** · [Source](https://github.com/Shilo/WordTaxi): Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
+- **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.
+- **[PixelDoll](https://pixeldoll.app)** · [Source](https://github.com/Shilo/PixelDoll): Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine.
+- **[Pixiful](https://pixiful.app)** · [Source](https://github.com/Shilo/pixiful): Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser: draw and animate with just the controls you need, or embed it in any web app as a web component.
+- **[Pixilate](https://shilo.github.io/pixilate)** · [Source](https://github.com/Shilo/pixilate): Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
+
+### Agent skills
+
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
+- **[PixelLab Pip](https://github.com/Shilo/pixellab-pip)**: Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
 
 ### Libraries
 

@@ -1624,7 +1624,7 @@
    "name": "WordTaxi",
    "description": "Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.",
    "url": "https://github.com/Shilo/WordTaxi",
-   "homepage": "https://github.com/Shilo/WordTaxi/releases/latest",
+   "homepage": "https://shilo.github.io/WordTaxi/",
    "stars": 1,
    "archived": false,
    "created": "2026-12-22T17:45:50Z",

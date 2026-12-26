@@ -85,7 +85,7 @@ def categorize(snapshot, today=None):
     """{group title: [repo, ...]} using data/showcase.json categories. A group with recent_days
     catches any other repo created within that many days, so new work shows up untagged."""
     today = today or today_utc()
-    skip = featured_names(snapshot) | set(SHOWCASE["exclude_repos"])
+    skip = set(SHOWCASE["exclude_repos"])
     groups = SHOWCASE["categories"]["groups"]
     out = {g["title"]: [] for g in groups}
     for repo in all_repos(snapshot):
