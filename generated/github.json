@@ -241,9 +241,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.8.0",
-    "published": "2026-12-26T11:26:14Z",
-    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.8.0"
+    "tag": "v0.9.0",
+    "published": "2026-12-26T13:37:45Z",
+    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0"
    },
    "heading": "<a href=\"https://github.com/Shilo/ByteBroom/releases/latest\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"224\" alt=\"ByteBroom\"> </picture> </a>"
   },
@@ -873,7 +873,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 59,
+   "stars": 60,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -1442,7 +1442,7 @@
   },
   {
    "name": "typed-text",
-   "description": "",
+   "description": "Type it out, one character at a time. A TypeScript library that animates typing and deleting text, with no UI framework and no dependencies.",
    "url": "https://github.com/Shilo/typed-text",
    "homepage": "https://shilo.github.io/typed-text/",
    "stars": 1,

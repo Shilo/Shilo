@@ -35,12 +35,18 @@ I work across the front end, back end and game engines, building tools, engine a
   </tr>
 </table>
 
+### Games
+
+- **[XIDA Games](https://games.xida.net)**: An arcade of games to play right in your browser. Free on phone and computer, no account needed.
+
 ### Tools
 
-- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize your PixelLab images in the browser with your own API key.
 - **[Colorfetti](https://shilo.github.io/colorfetti)** · [Source](https://github.com/Shilo/colorfetti): Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.
-- **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
+- **[WordTaxi](https://github.com/Shilo/WordTaxi)**: Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
+- **[ByteBroom](https://shilo.github.io/ByteBroom)** · [Source](https://github.com/Shilo/ByteBroom): Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
 - **[Tocktivity](https://shilo.github.io/tocktivity)** · [Source](https://github.com/Shilo/tocktivity): Make every tick and tock count. A time tracker for freelancers to run multiple timers at once, track hours by client and project, and create invoices.
+- **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
+- **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 
 ### Libraries
 
@@ -65,9 +71,9 @@ I work across the front end, back end and game engines, building tools, engine a
 </details>
 
 <details>
-<summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
+<summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Other libraries · Mods</summary>
 
-**Recently shipped:** [ByteBroom v0.8.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.8.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0) · [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3)
+**Recently shipped:** [ByteBroom v0.9.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0) · [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -83,16 +89,17 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[Unity Dark Mode](https://github.com/Shilo/unity-dark-mode)**: Zero-setup dark mode for the Unity 4.6 Editor on Windows 11. Patches the title bar, menu bar, context menus, and native dialogs to use dark colours matching Unity's Pro skin. Just drop version.dll next to Unity.exe — no configuration needed. Fully transparent to all version.dll calls via x86 assembly trampolines.
 
 **Claude Code plugins**
-- **[WordTaxi](https://github.com/Shilo/WordTaxi)**: Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
-- **[ByteBroom](https://shilo.github.io/ByteBroom)** · [Source](https://github.com/Shilo/ByteBroom): Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
-- **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
-- **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
 - **[Godot Deep Review](https://github.com/Shilo/godot-deep-review)**: Claude skill: review-only deep audit of a Godot 4 project (performance, simplification, stale code, production readiness)
 - **[Claude Code Plugins](https://github.com/Shilo/claude-plugins)**: Plugin marketplace for Claude Code.
 
 **Apps and games**
+- **[PixelLab Backpack](https://shilo.github.io/pixellab-backpack)** · [Source](https://github.com/Shilo/pixellab-backpack): Keep your PixelLab art packed in one place. Browse, search, play and organize your PixelLab images in the browser with your own API key.
 - **[Toadoku](https://shilo.github.io/toadoku)** · [Source](https://github.com/Shilo/toadoku): Hop into a calmer kind of Sudoku. A frog-themed puzzle game with 100,000 certified puzzles, saved progress and offline play.
+- **[Backpack Planner](https://github.com/Shilo/rg-backpack-planner)**: Plan your backpack before you spend a Tech Crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
+
+**Other libraries**
+- **[TypedText](https://shilo.github.io/typed-text)** · [Source](https://github.com/Shilo/typed-text): Type it out, one character at a time. A TypeScript library that animates typing and deleting text, with no UI framework and no dependencies.
 
 **Mods**
 - **[SD2 Caffeine Mod](https://github.com/Shilo/SD2-Caffeine-Mod)**: A Caffeine-addicting mod that boosts Soda Dungeon 2's energy and smartness. Includes quality of life features and fixes. Guaranteed free, safe, and no cheats.
@@ -131,7 +138,7 @@ I work across the front end, back end and game engines, building tools, engine a
 | Years | What | With | Shared |
 |---|---|---|---|
 | 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, Rust | 32 repos · 8 gists |
-| 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 12 repos · 41 gists |
+| 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 13 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
 | 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX | 12 repos · 28 gists |
