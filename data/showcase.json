@@ -95,24 +95,24 @@
           "asset-browser"
         ],
         "repos": [
+          "PixelDoll",
+          "pixiful",
+          "pixilate",
           "ByteBroom",
           "GetContext",
           "colorfetti",
           "WordTaxi",
-          "tocktivity",
-          "PixelDoll",
-          "pixiful",
-          "pixilate"
+          "tocktivity"
         ],
         "first": [
+          "PixelDoll",
+          "pixiful",
+          "pixilate",
           "ByteBroom",
           "GetContext",
           "colorfetti",
           "WordTaxi",
-          "tocktivity",
-          "PixelDoll",
-          "pixiful",
-          "pixilate"
+          "tocktivity"
         ]
       },
       {
@@ -120,12 +120,12 @@
         "open": true,
         "topics": [],
         "repos": [
-          "SimplySay",
-          "pixellab-pip"
+          "pixellab-pip",
+          "SimplySay"
         ],
         "first": [
-          "SimplySay",
-          "pixellab-pip"
+          "pixellab-pip",
+          "SimplySay"
         ]
       },
       {
