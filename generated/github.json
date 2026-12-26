@@ -76,7 +76,7 @@
    "nameWithOwner": "Shilo/ByteBroom",
    "description": "Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.",
    "url": "https://github.com/Shilo/ByteBroom",
-   "homepageUrl": "https://github.com/Shilo/ByteBroom/releases/latest",
+   "homepageUrl": "https://shilo.github.io/ByteBroom/",
    "visibility": "PUBLIC",
    "isDisabled": false,
    "isArchived": false,
@@ -86,18 +86,18 @@
   },
   {
    "__typename": "Repository",
-   "id": "R_kgDOU_E0Cw",
-   "name": "colorfetti",
-   "nameWithOwner": "Shilo/colorfetti",
-   "description": "Throw your pixels a palette party. Recolor images, sprites and animated GIFs with a palette from your artwork, a preset or your own, all in your browser.",
-   "url": "https://github.com/Shilo/colorfetti",
-   "homepageUrl": "https://shilo.github.io/colorfetti/",
+   "id": "R_kgDOWgHOSQ",
+   "name": "pinertia",
+   "nameWithOwner": "XIDA/pinertia",
+   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
+   "url": "https://github.com/XIDA/pinertia",
+   "homepageUrl": "https://xida.github.io/pinertia/",
    "visibility": "PUBLIC",
    "isDisabled": false,
    "isArchived": false,
    "isFork": false,
    "usesCustomOpenGraphImage": true,
-   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1408316427/b37b377f-0cbc-4984-883c-16422d2212dc"
+   "openGraphImageUrl": "https://repository-images.githubusercontent.com/1510067785/6a76a571-b6a5-41b0-84c7-44a5fe2b837c"
   }
  ],
  "repos": [
@@ -213,7 +213,7 @@
    "name": "ByteBroom",
    "description": "Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.",
    "url": "https://github.com/Shilo/ByteBroom",
-   "homepage": "https://github.com/Shilo/ByteBroom/releases/latest",
+   "homepage": "https://shilo.github.io/ByteBroom/",
    "stars": 1,
    "archived": false,
    "created": "2026-12-22T08:10:48Z",
@@ -241,9 +241,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.4.0",
-    "published": "2026-12-25T12:26:38Z",
-    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.4.0"
+    "tag": "v0.8.0",
+    "published": "2026-12-26T11:26:14Z",
+    "url": "https://github.com/Shilo/ByteBroom/releases/tag/v0.8.0"
    },
    "heading": "<a href=\"https://github.com/Shilo/ByteBroom/releases/latest\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"224\" alt=\"ByteBroom\"> </picture> </a>"
   },
@@ -491,9 +491,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.2.0",
-    "published": "2026-12-25T10:15:34Z",
-    "url": "https://github.com/Shilo/GetContext/releases/tag/v0.2.0"
+    "tag": "v0.3.0",
+    "published": "2026-12-25T15:18:38Z",
+    "url": "https://github.com/Shilo/GetContext/releases/tag/v0.3.0"
    },
    "heading": "<a href=\"https://shilo.github.io/GetContext/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"512\" alt=\"GetContext() // Git client for AI-assisted development.\"> </picture> </a>"
   },
@@ -873,7 +873,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 58,
+   "stars": 59,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -900,9 +900,9 @@
     "unity"
    ],
    "release": {
-    "tag": "v2.8.71",
-    "published": "2026-12-18T19:53:04Z",
-    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v2.8.71"
+    "tag": "v3.1.71",
+    "published": "2026-12-25T20:39:40Z",
+    "url": "https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71"
    },
    "heading": "<a href=\"https://pixeldoll.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"PixelDoll\"> </picture> </a>"
   },
@@ -1010,9 +1010,9 @@
     "zero-dependency"
    ],
    "release": {
-    "tag": "v0.5.98",
-    "published": "2026-12-18T19:46:33Z",
-    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.98"
+    "tag": "v0.5.99",
+    "published": "2026-12-25T20:35:18Z",
+    "url": "https://github.com/Shilo/pixiful/releases/tag/v0.5.99"
    },
    "heading": "<a href=\"https://pixiful.app/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/public/brand/stacked.svg\"> <img src=\"app/public/brand/stacked-light.svg\" width=\"224\" alt=\"Pixiful\"> </picture> </a>"
   },
@@ -1652,9 +1652,9 @@
     "windows"
    ],
    "release": {
-    "tag": "v0.3.0",
-    "published": "2026-12-23T00:24:30Z",
-    "url": "https://github.com/Shilo/WordTaxi/releases/tag/v0.3.0"
+    "tag": "v0.6.0",
+    "published": "2026-12-26T10:19:15Z",
+    "url": "https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0"
    },
    "heading": "<a href=\"https://github.com/Shilo/WordTaxi/releases/latest\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"public/brand/stacked.svg\"> <img src=\"public/brand/stacked-light.svg\" width=\"224\" alt=\"WordTaxi\"> </picture> </a>"
   }
@@ -1663,7 +1663,7 @@
   {
    "listed_as": "XIDA/pinertia",
    "name": "pinertia",
-   "description": "A ball in motion stays in play. Open-source 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
+   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
    "url": "https://github.com/XIDA/pinertia",
    "homepage": "https://xida.github.io/pinertia/",
    "stars": 1,
@@ -1671,6 +1671,7 @@
    "created": "2026-12-24T12:07:15Z",
    "language": "TypeScript",
    "topics": [
+    "2d",
     "3d",
     "billiards",
     "browser-game",
@@ -1688,7 +1689,6 @@
     "physics-engine",
     "physics-simulation",
     "pinball",
-    "simulation",
     "threejs",
     "typescript"
    ],

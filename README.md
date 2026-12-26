@@ -44,7 +44,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Libraries
 
-- **[Pinertia](https://xida.github.io/pinertia/)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. Open-source 3D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
+- **[Pinertia](https://xida.github.io/pinertia/)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
 - **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): More languages, not more weight. An i18n library with a 1.4 kB gzipped core, for single-page apps in React, Vue, Angular, Svelte, Preact, Solid, Lit or plain JavaScript. Each language is one small file, downloaded when someone first reads it.
 - **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
 
@@ -67,7 +67,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Mods</summary>
 
-**Recently shipped:** [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3) · [ByteBroom v0.4.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.4.0) · [GetContext v0.2.0](https://github.com/Shilo/GetContext/releases/tag/v0.2.0) · [Bronze UI v0.4.8](https://github.com/Shilo/bronze-ui/releases/tag/v0.4.8) · [WordTaxi v0.3.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.3.0) · [Unidote v0.1.3](https://github.com/Shilo/unidote/releases/tag/v0.1.3)
+**Recently shipped:** [ByteBroom v0.8.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.8.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0) · [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -84,7 +84,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 **Claude Code plugins**
 - **[WordTaxi](https://github.com/Shilo/WordTaxi)**: Takes your words to any language. Read messages in your language and reply in theirs, right in the chat.
-- **[ByteBroom](https://github.com/Shilo/ByteBroom)**: Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
+- **[ByteBroom](https://shilo.github.io/ByteBroom)** · [Source](https://github.com/Shilo/ByteBroom): Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
 - **[GetContext](https://shilo.github.io/GetContext)** · [Source](https://github.com/Shilo/GetContext): Know what your AI agents changed. A desktop Git client for AI-assisted development: review changes across repos, turn review notes into AI prompts, commit with AI in one click, and clean up stale branches and worktrees.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 - **[Claude Loves Shelly](https://github.com/Shilo/claude-loves-shelly)**: Claude plugin to open commands in an external terminal window. Run interactive programs, long-running processes, and saved command bookmarks in a real, platform-native terminal.
