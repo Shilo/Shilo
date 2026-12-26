@@ -93,6 +93,13 @@ class SectionTests(unittest.TestCase):
         self.assertEqual([r["name"] for r in groups["Libraries"]], ["bronze-ui"])
         self.assertEqual(groups["Godot and Unity add-ons"], [])
 
+    def test_named_repo_ignores_earlier_topic_match(self):
+        groups = [{"title": "One", "topics": ["web-app"]}, {"title": "Two", "repos": ["b"]}]
+        snap = snapshot(repos=[repo("a", topics=["web-app"]), repo("b", topics=["web-app"])])
+        with patch.dict(render.SHOWCASE["categories"], {"groups": groups}):
+            out = render.categorize(snap, TODAY)
+        self.assertEqual({k: [r["name"] for r in v] for k, v in out.items()}, {"One": ["a"], "Two": ["b"]})
+
     def test_hand_written_links_come_first(self):
         entry = {"name": "Arcade", "url": "https://arcade.example/", "description": "Play_now."}
         line = "- **[Arcade](https://arcade.example)**: Play\\_now."

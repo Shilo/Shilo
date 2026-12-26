@@ -91,7 +91,8 @@ def categorize(snapshot, today=None):
     for repo in all_repos(snapshot):
         if repo["name"] in skip or not repo["description"]:
             continue
-        for g in groups:
+        named = [g for g in groups if repo["name"] in g.get("repos", [])]  # a named repo ignores topics
+        for g in named or groups:
             if repo["archived"] and repo["name"] not in g.get("repos", []):  # archived only when named
                 continue
             recent = "recent_days" in g and not repo["archived"] and (

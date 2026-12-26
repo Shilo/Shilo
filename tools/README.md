@@ -29,7 +29,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Page layout:** Featured, Games, Tools and Libraries are open. Skills, Projects, Gists and Timeline are collapsed sections, in that order.
 - **Recently shipped:** each repo's latest release from the last 90 days, newest first, at the top of the Projects section.
 - **Games, Tools, Libraries and More projects:** the categories in `showcase.json`.
-  - A repo joins the first category whose topics or explicit `repos` list match it.
+  - A repo joins the category whose `repos` list names it. Otherwise it joins the first category with a matching topic.
   - Featured and undescribed repos are skipped. Archived repos only show when a category's `repos` list names them.
   - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
