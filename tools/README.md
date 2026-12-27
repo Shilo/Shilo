@@ -34,7 +34,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order, and its `last` list puts them at the bottom.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
-  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link, a description and an optional tag such as "Old", written by hand. They come before the category's repos, have no Source link and don't count in your totals.
+  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.

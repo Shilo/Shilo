@@ -138,13 +138,19 @@ def repo_line(repo, by_name):
 
 def link_line(entry):
     """A hand-written entry for a project without a public repo."""
-    tag = f"{SEP}{md_text(entry['tag'])}" if entry.get("tag") else ""
-    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{tag}: {md_inline(entry['description'])}"
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**: {md_inline(entry['description'])}"
 
 
 def group_lines(group, groups, by_name):
-    """A category's hand-written links, then its repos."""
-    return [link_line(e) for e in group.get("links", [])] + [repo_line(r, by_name) for r in groups[group["title"]]]
+    """A category's hand-written links, then its repos, then its old links in a collapsed list."""
+    links = group.get("links", [])
+    lines = [link_line(e) for e in links if not e.get("old")] + [repo_line(r, by_name) for r in groups[group["title"]]]
+    old = [e for e in links if e.get("old")]
+    if old:
+        lines.append(f"\n<details>\n<summary><b>Old {escape(group['title'].lower())}</b>: "
+                     f"{SEP.join(escape(e['name']) for e in old)}</summary>\n\n"
+                     + "\n".join(link_line(e) for e in old) + "\n\n</details>")
+    return lines
 
 
 def gist_line(gist):

@@ -110,9 +110,13 @@ class SectionTests(unittest.TestCase):
                 self.assertIn(heading + line, build({"Fun": []}, {}))
                 self.assertIn(line + "\n- **[A](", build({"Fun": [repo("a")]}, {}))
 
-    def test_link_tag_follows_the_name(self):
-        entry = {"name": "Relic", "tag": "Old", "url": "https://a.example/?relic", "description": "Dig."}
-        self.assertEqual(render.link_line(entry), "- **[Relic](https://a.example/?relic)** · Old: Dig.")
+    def test_old_links_are_collapsed_after_the_rest(self):
+        new = {"name": "Arcade", "url": "https://a.example/", "description": "Play."}
+        old = {"name": "Relic", "old": True, "url": "https://a.example/?relic", "description": "Dig."}
+        lines = render.group_lines({"title": "Games", "links": [old, new]}, {"Games": []}, {})
+        self.assertEqual("\n".join(lines),
+                         "- **[Arcade](https://a.example)**: Play.\n\n<details>\n<summary><b>Old games</b>: Relic</summary>\n\n"
+                         "- **[Relic](https://a.example/?relic)**: Dig.\n\n</details>")
 
     def test_top_gists_stars_plus_newest(self):
         snap = snapshot(gists=[
