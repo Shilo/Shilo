@@ -83,7 +83,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Other libraries · Mods</summary>
 
-**Recently shipped:** [ByteBroom v0.9.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0) · [Whisper I18n v3.1.3](https://github.com/Shilo/whisper-i18n/releases/tag/v3.1.3)
+**Recently shipped:** [Pinertia v0.17.3](https://github.com/XIDA/pinertia/releases/tag/v0.17.3) · [ByteBroom v0.9.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
