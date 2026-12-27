@@ -1,4 +1,4 @@
-"""Featured: cards for the first public repository pins, with cached thumbnails.
+"""Featured: hand-picked extra cards, then your public repository pins, with cached thumbnails.
 
 build() is pure apart from reading cached images; commit_images() writes and prunes them.
 """
@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.error import URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from content import SHOWCASE, USER, clean_description, display_name, https_url, project_link
+from content import SHOWCASE, USER, clean_description, display_name, https_url, project_link, tidy_link
 from featured_thumbnail import render as render_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,6 +36,20 @@ def pin_cards(pins):
         and pin["visibility"] == "PUBLIC"
         and not pin["isDisabled"]
     ][:SHOWCASE["featured"]["count"]]
+
+
+def extra_cards():
+    """The extra cards from data/showcase.json. A card without its own url or description takes it
+    from the category link with the same name; one that still has no valid url is skipped."""
+    links = {link["name"]: link for group in SHOWCASE["categories"]["groups"] for link in group.get("links", [])}
+    cards = []
+    for extra in SHOWCASE["featured"].get("extra", []):
+        entry = {"description": "", **links.get(extra["name"], {}), **extra}
+        if https_url(entry.get("url")):
+            cards.append(entry)
+        else:
+            print(f"::warning::data/showcase.json featured.extra: {extra['name']!r} is not a category link and has no https url")
+    return cards
 
 
 def description_for(pin):
@@ -98,14 +112,40 @@ def site_label(profile):
     return site.split("://", 1)[1].rstrip("/") if site else f"github.com/{USER}"
 
 
-def title_image(pin, name, downloads, site):
-    """Generate a 16:9 title card for pins without an available image."""
-    path = IMAGE_DIR / f"{cache_key(pin['id'])}-title.svg"
-    image = render_thumbnail(name, pin["name"], site)
+def title_image(key, name, slug, downloads, site):
+    """Generate a 16:9 title card for cards without an available image."""
+    path = IMAGE_DIR / f"{cache_key(key)}-title.svg"
+    image = render_thumbnail(name, slug, site)
     target = ROOT / path
     if not target.is_file() or target.read_bytes() != image:
         downloads[path] = image
     return path.as_posix(), name + " title card"
+
+
+def cell(name, link, image, description, source=None, wide=False):
+    path, alt = image
+    anchor = f'<a href="{escape(link)}">'
+    title = f"<b>{anchor}{escape(name)}</a></b>"
+    if source and source != link:
+        title += f' · <a href="{escape(source)}">Source</a>'
+    size = 'colspan="2"' if wide else 'width="50%"'
+    lines = [f'    <td {size} valign="top">',
+             f'      {anchor}<img src="{escape(path)}" alt="{escape(alt)}"></a>',
+             "      <br>" + title]
+    if description:
+        lines.append("      <br>" + escape(description, quote=False))
+    return "\n".join(lines + ["    </td>"])
+
+
+def extra_cell(entry, downloads, used_images):
+    name, link = entry["name"], tidy_link(entry["url"])
+    picture = entry.get("image")
+    if picture and (https_url(picture) or (ROOT / picture).is_file()):
+        image = picture, entry.get("alt") or name + " preview"
+    else:
+        image = title_image("extra:" + name, name, name, downloads, link.split("://", 1)[1])
+    used_images.add(image[0])
+    return cell(name, link, image, entry["description"], wide=entry.get("wide", False))
 
 
 def card(pin, downloads, used_images, repos_by_name, site):
@@ -116,30 +156,32 @@ def card(pin, downloads, used_images, repos_by_name, site):
     if source is None:
         raise ValueError("invalid repository URL in GitHub pin list")
     destination = project_link(source, pin["homepageUrl"])
-    link = f'<a href="{escape(destination)}">'
-    lines = ['    <td width="50%" valign="top">']
-    path, alt = image_for(pin, name, downloads) or title_image(pin, name, downloads, site)
-    used_images.add(path)
-    lines.append(f'      {link}<img src="{escape(path)}" alt="{escape(alt)}"></a>')
-    title = f'<b>{link}{escape(name)}</a></b>'
-    if destination != source:
-        title += f' · <a href="{escape(source)}">Source</a>'
-    lines.append("      <br>" + title)
-    if description := description_for(pin):
-        lines.append("      <br>" + escape(description, quote=False))
-    lines.append("    </td>")
-    return "\n".join(lines)
+    image = image_for(pin, name, downloads) or title_image(pin["id"], name, pin["name"], downloads, site)
+    used_images.add(image[0])
+    return cell(name, destination, image, description_for(pin), source)
 
 
-def build(pins, repos_by_name=None, profile=None):
+def table_rows(cells):
+    """Two cells to a row; a wide cell gets a row of its own. cells is a list of (html, wide)."""
+    rows, open_row = [], False
+    for html, wide in cells:
+        if open_row and not wide:
+            rows[-1].append(html)
+        else:
+            rows.append([html])
+        open_row = not wide and not open_row
+    return ["  <tr>\n" + "\n".join(row) + "\n  </tr>" for row in rows]
+
+
+def build(pins, repos_by_name=None, profile=None, extras=()):
     """Returns (markdown block, images to write, image paths in use). Raises ValueError on bad pins."""
     downloads, used_images = {}, set()
     site = site_label(profile)
-    cards = [card(pin, downloads, used_images, repos_by_name or {}, site) for pin in pin_cards(pins)]
-    if not cards:
+    cells = [(extra_cell(e, downloads, used_images), e.get("wide", False)) for e in extras]
+    cells += [(card(pin, downloads, used_images, repos_by_name or {}, site), False) for pin in pin_cards(pins)]
+    if not cells:
         return "", downloads, used_images
-    rows = ["  <tr>\n" + "\n".join(cards[i:i + 2]) + "\n  </tr>" for i in range(0, len(cards), 2)]
-    return "### Featured\n\n<table>\n" + "\n".join(rows) + "\n</table>", downloads, used_images
+    return "### Featured\n\n<table>\n" + "\n".join(table_rows(cells)) + "\n</table>", downloads, used_images
 
 
 def commit_images(downloads, used_images):

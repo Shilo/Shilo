@@ -56,7 +56,35 @@ class FeaturedTests(unittest.TestCase):
     def test_cap_and_pin_order(self):
         pins = [repository(name) for name in "abcdef"]
         for order in itertools.permutations(pins):
-            self.assertEqual(featured.pin_cards(order), list(order[:4]))
+            self.assertEqual(featured.pin_cards(order), list(order))
+        self.assertEqual(len(featured.pin_cards(pins + [repository("g")])), 6)
+
+    def test_extra_cards_come_first_and_wide_fills_the_row(self):
+        config = {"categories": {"groups": [{"links": [
+                      {"name": "Arcade", "url": "https://a.example/", "description": "Play & win."}]}]},
+                  "featured": {**featured.SHOWCASE["featured"], "extra": [
+                      {"name": "Arcade", "wide": True}, {"name": "Unknown"},
+                      {"name": "Solo", "url": "https://b.example/?solo", "description": "Alone."}]}}
+        with patch.object(featured, "SHOWCASE", config):
+            extras = featured.extra_cards()
+        self.assertEqual([e["name"] for e in extras], ["Arcade", "Solo"])
+        block, writes, used = featured.build([repository("one"), repository("two")], extras=extras)
+        rows = block.split("<tr>")[1:]
+        self.assertEqual([re.findall(r'<b><a href="[^"]*">([^<]+)', row) for row in rows], [["Arcade"], ["Solo", "One"], ["Two"]])
+        self.assertEqual(['colspan="2"' in row for row in rows], [True, False, False])
+        self.assertIn('<a href="https://a.example">Arcade</a></b>\n      <br>Play &amp; win.', block)
+        self.assertEqual({path.as_posix() for path in writes}, used)  # no image: title cards
+
+    def test_extra_card_can_show_a_live_image(self):
+        entry = {"name": "Arcade", "url": "https://a.example/", "description": "", "image": "https://a.example/share.png"}
+        block, writes, _ = featured.build([], extras=[entry])
+        self.assertIn('<img src="https://a.example/share.png" alt="Arcade preview">', block)
+        self.assertEqual(writes, {})
+        self.assertIn("-title.svg", featured.build([], extras=[dict(entry, image="http://a.example/share.png")])[0])
+
+    def test_wide_card_after_a_single_card_starts_a_new_row(self):
+        rows = featured.table_rows([("a", False), ("W", True), ("b", False), ("c", False), ("d", False)])
+        self.assertEqual([row.split("\n")[1:-1] for row in rows], [["a"], ["W"], ["b", "c"], ["d"]])
 
     def test_mixed_pins_skip_gists_private_and_disabled(self):
         pins = [

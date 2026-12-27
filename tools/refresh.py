@@ -86,7 +86,7 @@ def main(argv=()):
     today = render.today_utc()
     check_config(snapshot, today)
     by_name = render.repos_by_name(snapshot)
-    featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"])
+    featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"], update_featured.extra_cards())
     text = render.readme(snapshot, featured[0], today)
     svgs = build_header.render(render.counts(snapshot, today))
 

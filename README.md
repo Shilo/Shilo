@@ -10,6 +10,13 @@ I work across the front end, back end and game engines, building tools, engine a
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://games.xida.net"><img src="https://games.xida.net/arcade/images/share.png" alt="XIDA Games logo and a play button beside a wall of colorful game tiles"></a>
+      <br><b><a href="https://games.xida.net">XIDA Games</a></b>
+      <br>An arcade of games to play right in your browser. Free on phone and computer, no account needed.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://pixeldoll.app"><img src="assets/pixeldoll.jpg" alt="PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"></a>
       <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a>
@@ -33,19 +40,36 @@ I work across the front end, back end and game engines, building tools, engine a
       <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shilo.github.io/ByteBroom"><img src="assets/featured/3d6eef11a34b9ee7-b9fd1e4ba344b6c9.png" alt="ByteBroom preview"></a>
+      <br><b><a href="https://shilo.github.io/ByteBroom">ByteBroom</a></b> · <a href="https://github.com/Shilo/ByteBroom">Source</a>
+      <br>Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://xida.github.io/pinertia/"><img src="assets/featured/bb59bb4a3d824b70-5fe0e11eea236266.png" alt="Pinertia preview"></a>
+      <br><b><a href="https://xida.github.io/pinertia/">Pinertia</a></b> · <a href="https://github.com/XIDA/pinertia">Source</a>
+      <br>A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
+    </td>
+  </tr>
 </table>
 
 ### Games
 
-- **[XIDA Games](https://games.xida.net)**: An arcade of games to play right in your browser. Free on phone and computer, no account needed.
-- **[PinHall](https://games.xida.net/?pinhall)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
+- **[XIDA Games](https://games.xida.net)**: An arcade of games to play right in your browser. Free on phone and computer, no account needed.<br>
+  `Arcade` · `Casual`
+- **[PinHall](https://games.xida.net/?pinhall)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.<br>
+  `Pinball` · `Fantasy`
 
 <details>
 <summary><b>Old games</b>: Jingle Balls · Rock N Tap · Jump n Run - Sunset Express</summary>
 
-- **[Jingle Balls](https://games.xida.net/?jingle-balls)**: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
-- **[Rock N Tap](https://games.xida.net/?rockntap)**: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
-- **[Jump n Run - Sunset Express](https://games.xida.net/sunset/)**: Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed.
+- **[Jingle Balls](https://games.xida.net/?jingle-balls)**: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.<br>
+  `Pinball` · `Score Attack`
+- **[Rock N Tap](https://games.xida.net/?rockntap)**: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.<br>
+  `Shooter` · `Twin-Stick`
+- **[Jump n Run - Sunset Express](https://games.xida.net/sunset/)**: Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed.<br>
+  `Runner` · `Lane-Based`
 
 </details>
 

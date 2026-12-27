@@ -6,7 +6,8 @@
 
 | You want to change | Edit |
 |---|---|
-| Featured cards and their order | Your **GitHub pins**. The first four pinned repos are Featured, in pin order |
+| Featured cards and their order | Your **GitHub pins**. All six pinned repos are Featured, in pin order |
+| Extra Featured cards, such as games | `featured.extra` in [data/showcase.json](../data/showcase.json) |
 | A project's name, description, link or topics | The **repo itself** on GitHub: description, website, topics, README heading |
 | Intro prose, section order, footer | [templates/README.md](../templates/README.md) |
 | Header card rows, work line, tagline | [data/identity.json](../data/identity.json) |
@@ -23,7 +24,9 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - `{languages}` is the size of the Skills language list.
   - `{repos}`, `{gists}` and `{stars}` are exact counts from GitHub (stars cover repos and gists).
 - **Intro:** the template's prose, filled with the same counts. The first year comes from your oldest repo or gist.
-- **Featured:** your first four repository pins.
+- **Featured:** the `extra` cards from `showcase.json`, then your repository pins (GitHub allows six).
+  - Extra cards show in the order of the list. To feature a game from the Games list, add `{"name": "PinHall"}`: its link and description come from that list. For anything else, also give a `url` and a `description`.
+  - `"wide": true` makes an extra card fill the whole row. `image` and `alt` set its picture: a file in `assets/`, or an `https` address to always show the live picture; without one, a title card is drawn. To remove a card, delete its entry.
   - Name: an exception in `showcase.json` names, else the repo README's first heading, else the slug in Title Case.
   - Image: a curated image in `showcase.json` media, else the repo's custom social preview (cached under `assets/featured/`), else a generated title card.
 - **Page layout:** Featured, Games, Tools, Agent skills and Libraries are open. Skills, Projects, Gists and Timeline are collapsed sections, in that order.
@@ -34,7 +37,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order, and its `last` list puts them at the bottom.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
-  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
+  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. A game's `genres` show as labels below its description, main genre first. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
