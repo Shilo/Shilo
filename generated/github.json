@@ -1539,7 +1539,7 @@
    "description": "\"Play Fullscreen\" option to have Game tab fill entire screen while playing. Escape or F11 to exit fullscreen.",
    "url": "https://github.com/Shilo/unity-fullscreen-play",
    "homepage": "",
-   "stars": 1,
+   "stars": 2,
    "archived": false,
    "created": "2026-04-08T14:32:25Z",
    "language": "C#",

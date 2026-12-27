@@ -156,7 +156,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, Rust | 32 repos · 8 gists |
+| 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 32 repos · 8 gists |
 | 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 13 repos · 41 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
