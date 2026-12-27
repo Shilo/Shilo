@@ -2,6 +2,7 @@
 import json
 import re
 import unicodedata
+from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -38,6 +39,12 @@ def md_inline(s):
 def md_text(s):
     """Escape characters that would break Markdown link text."""
     return re.sub(r"([\[\]\\*_`<>])", r"\\\1", s)
+
+
+def label_chips(labels):
+    """Labels to show beside a name, such as " · [Pinball] [Fantasy]". One never breaks across lines."""
+    chips = " ".join(f"<code>{escape(label).replace(' ', '&nbsp;')}</code>" for label in labels)
+    return f" · {chips}" if chips else ""
 
 
 def https_url(value, host=None):

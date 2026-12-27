@@ -25,10 +25,14 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - `{repos}`, `{gists}` and `{stars}` are exact counts from GitHub (stars cover repos and gists).
 - **Intro:** the template's prose, filled with the same counts. The first year comes from your oldest repo or gist.
 - **Featured:** the `extra` cards from `showcase.json`, then your repository pins (GitHub allows six).
-  - Extra cards show in the order of the list. To feature a game from the Games list, add `{"name": "PinHall"}`: its link and description come from that list. For anything else, also give a `url` and a `description`.
-  - `"wide": true` makes an extra card fill the whole row. `image` and `alt` set its picture: a file in `assets/`, or an `https` address to always show the live picture; without one, a title card is drawn. To remove a card, delete its entry.
+  - Extra cards show in the order of the list. To feature a game from the Games list, add `{"name": "PinHall"}`: its link, description and genres come from that list. For anything else, also give a `url`, a `description` and `genres`.
+  - `"source"` adds a Source link to its GitHub repository.
+  - `"status": "Coming soon"` shows as the first label and hides the second genre. Remove it when the project is out.
+  - `"wide": true` makes an extra card fill the whole row. Its picture is the share image (`og:image`) of its web page, read on every refresh, stored under `assets/featured/` and cropped to 2:1 so the cards line up (a wide card keeps its own shape). It is downloaded again when its address changes, so the address must carry a version, such as `share.png?v=2928025e`. `alt` describes it. Without a share image, a title card is drawn. To remove a card, delete its entry.
+  - Shape: every picture is 2:1, like GitHub social previews (1280x640), so the rows line up.
+  - Labels: two beside the name. For a repository they come from its **GitHub topics**. `featured.labels` in `showcase.json` maps topics to labels: the first match in `kind`, then the first in `field`. The main language fills a gap.
   - Name: an exception in `showcase.json` names, else the repo README's first heading, else the slug in Title Case.
-  - Image: a curated image in `showcase.json` media, else the repo's custom social preview (cached under `assets/featured/`), else a generated title card.
+  - Image: the repo's social preview from its GitHub settings (cached under `assets/featured/`), else a generated title card. No picture is picked by hand.
 - **Page layout:** Featured, Games, Tools, Agent skills and Libraries are open. Skills, Projects, Gists and Timeline are collapsed sections, in that order.
 - **Recently shipped:** each repo's latest release from the last 90 days, newest first, at the top of the Projects section.
 - **Games, Tools, Agent skills, Libraries and More projects:** the categories in `showcase.json`.
@@ -37,7 +41,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - Sorted by stars, then newest. A category's `first` list puts the named repos on top, in that order, and its `last` list puts them at the bottom.
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
-  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. A game's `genres` show as labels below its description, main genre first. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
+  - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. A game's `genres` show as labels beside its name, main genre first. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
@@ -76,7 +80,6 @@ python tools/refresh.py            # fetch and rebuild (GITHUB_TOKEN, GH_TOKEN, 
 python tools/refresh.py --offline  # rebuild from generated/github.json, no network
 python tools/preview.py            # render with GitHub's Markdown API into _preview.html
 python -m unittest discover -s tools
-python tools/build_thumbnails.py   # re-crop screenshots from ../assets-src (needs Pillow)
 ```
 
 `generated/github.json` is a cache, not a live record: it is committed together with visible changes, so data that isn't shown (such as stars on unlisted repos) can lag behind GitHub.

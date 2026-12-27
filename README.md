@@ -10,45 +10,50 @@ I work across the front end, back end and game engines, building tools, engine a
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://games.xida.net"><img src="https://games.xida.net/arcade/images/share.png" alt="XIDA Games logo and a play button beside a wall of colorful game tiles"></a>
-      <br><b><a href="https://games.xida.net">XIDA Games</a></b>
+    <td width="50%" valign="top">
+      <a href="https://shilo.github.io"><img src="assets/featured/617dc52b9ae163ca-title.svg" alt="Shilo Portfolio title card"></a>
+      <br><b><a href="https://shilo.github.io">Shilo Portfolio</a></b> · <a href="https://github.com/Shilo/Shilo.github.io">Source</a> · <code>Coming&nbsp;soon</code> <code>Website</code>
+      <br>My portfolio, built like a game world. Scroll to explore who I am and what I've made.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://games.xida.net"><img src="assets/featured/4c4823a7224fc685-f1136b968241cc6f.png" alt="XIDA Games logo and a play button beside a wall of colorful game tiles"></a>
+      <br><b><a href="https://games.xida.net">XIDA Games</a></b> · <code>Arcade</code> <code>Casual</code>
       <br>An arcade of games to play right in your browser. Free on phone and computer, no account needed.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://pixeldoll.app"><img src="assets/pixeldoll.jpg" alt="PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"></a>
-      <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a>
+      <a href="https://pixeldoll.app"><img src="assets/featured/67372102b762802f-017ee45343458b66.png" alt="PixelDoll preview"></a>
+      <br><b><a href="https://pixeldoll.app">PixelDoll</a></b> · <a href="https://github.com/Shilo/PixelDoll">Source</a> · <code>Character&nbsp;Creator</code> <code>Pixel&nbsp;Art</code>
       <br>Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine.
     </td>
     <td width="50%" valign="top">
-      <a href="https://pixiful.app"><img src="assets/pixiful.png" alt="Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"></a>
-      <br><b><a href="https://pixiful.app">Pixiful</a></b> · <a href="https://github.com/Shilo/pixiful">Source</a>
+      <a href="https://pixiful.app"><img src="assets/featured/d9afe6a628163f0c-a129a9552ddf71b8.png" alt="Pixiful preview"></a>
+      <br><b><a href="https://pixiful.app">Pixiful</a></b> · <a href="https://github.com/Shilo/pixiful">Source</a> · <code>Image&nbsp;Editor</code> <code>Pixel&nbsp;Art</code>
       <br>Full of pixels, not tools. A high-performance, minimalistic pixel art editor for the browser: draw and animate with just the controls you need, or embed it in any web app as a web component.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://shilo.github.io/pixilate"><img src="assets/featured/c27379122b81ca52-cef4427a2a2ff7ee.png" alt="Pixilate preview"></a>
-      <br><b><a href="https://shilo.github.io/pixilate">Pixilate</a></b> · <a href="https://github.com/Shilo/pixilate">Source</a>
+      <br><b><a href="https://shilo.github.io/pixilate">Pixilate</a></b> · <a href="https://github.com/Shilo/pixilate">Source</a> · <code>Image&nbsp;Converter</code> <code>Pixel&nbsp;Art</code>
       <br>Every pixel is a true pixel. Turn AI-generated or handmade images into real pixel art at the exact size you choose, with a clean palette and no generative AI needed.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Shilo/pixellab-pip"><img src="assets/pip.gif" alt="Pip, a pixel-art corgi, idling"></a>
-      <br><b><a href="https://github.com/Shilo/pixellab-pip">PixelLab Pip</a></b>
+      <a href="https://shilo.github.io/pixellab-pip"><img src="assets/featured/92fb598c8332afca-063596226d443f65.png" alt="PixelLab Pip preview"></a>
+      <br><b><a href="https://shilo.github.io/pixellab-pip">PixelLab Pip</a></b> · <a href="https://github.com/Shilo/pixellab-pip">Source</a> · <code>Agent&nbsp;Skill</code> <code>Pixel&nbsp;Art</code>
       <br>Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://shilo.github.io/ByteBroom"><img src="assets/featured/3d6eef11a34b9ee7-b9fd1e4ba344b6c9.png" alt="ByteBroom preview"></a>
-      <br><b><a href="https://shilo.github.io/ByteBroom">ByteBroom</a></b> · <a href="https://github.com/Shilo/ByteBroom">Source</a>
+      <br><b><a href="https://shilo.github.io/ByteBroom">ByteBroom</a></b> · <a href="https://github.com/Shilo/ByteBroom">Source</a> · <code>Disk&nbsp;Cleanup</code> <code>Developer&nbsp;Tools</code>
       <br>Sweep away dev trash and turn wasted bytes into free space. Find, review, and remove stale AI conversations, Git branches, worktrees, processes, caches, and leftover files across your development environment.
     </td>
     <td width="50%" valign="top">
       <a href="https://xida.github.io/pinertia/"><img src="assets/featured/bb59bb4a3d824b70-5fe0e11eea236266.png" alt="Pinertia preview"></a>
-      <br><b><a href="https://xida.github.io/pinertia/">Pinertia</a></b> · <a href="https://github.com/XIDA/pinertia">Source</a>
+      <br><b><a href="https://xida.github.io/pinertia/">Pinertia</a></b> · <a href="https://github.com/XIDA/pinertia">Source</a> · <code>Physics&nbsp;Engine</code> <code>Pinball</code>
       <br>A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
     </td>
   </tr>
@@ -56,20 +61,15 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Games
 
-- **[XIDA Games](https://games.xida.net)**: An arcade of games to play right in your browser. Free on phone and computer, no account needed.<br>
-  `Arcade` · `Casual`
-- **[PinHall](https://games.xida.net/?pinhall)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.<br>
-  `Pinball` · `Fantasy`
+- **[XIDA Games](https://games.xida.net)** · <code>Arcade</code> <code>Casual</code>: An arcade of games to play right in your browser. Free on phone and computer, no account needed.
+- **[PinHall](https://games.xida.net/?pinhall)** · <code>Pinball</code> <code>Fantasy</code>: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
 
 <details>
 <summary><b>Old games</b>: Jingle Balls · Rock N Tap · Jump n Run - Sunset Express</summary>
 
-- **[Jingle Balls](https://games.xida.net/?jingle-balls)**: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.<br>
-  `Pinball` · `Score Attack`
-- **[Rock N Tap](https://games.xida.net/?rockntap)**: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.<br>
-  `Shooter` · `Twin-Stick`
-- **[Jump n Run - Sunset Express](https://games.xida.net/sunset/)**: Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed.<br>
-  `Runner` · `Lane-Based`
+- **[Jingle Balls](https://games.xida.net/?jingle-balls)** · <code>Pinball</code> <code>Score&nbsp;Attack</code>: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
+- **[Rock N Tap](https://games.xida.net/?rockntap)** · <code>Shooter</code> <code>Twin-Stick</code>: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
+- **[Jump n Run - Sunset Express](https://games.xida.net/sunset/)** · <code>Runner</code> <code>Lane-Based</code>: Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed.
 
 </details>
 
@@ -86,7 +86,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Agent skills
 
-- **[PixelLab Pip](https://github.com/Shilo/pixellab-pip)**: Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
+- **[PixelLab Pip](https://shilo.github.io/pixellab-pip)** · [Source](https://github.com/Shilo/pixellab-pip): Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 
 ### Libraries

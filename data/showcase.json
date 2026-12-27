@@ -43,32 +43,58 @@
     "xida/pinertia": "https://shilo.github.io/pinertia/"
   },
   "featured": {
-    "_comment": "Featured shows your pinned repositories, in pin order. 'extra' puts more cards above them, in this order, such as games. Each needs a name; the link and description come from the category link with that name, unless the card has its own url and description. Optional: image (a file in assets/, or an https address to always show the live picture) with alt, else a title card is drawn, and wide: true to fill the whole row.",
+    "_comment": "Featured shows your pinned repositories, in pin order. Pictures are never picked by hand: a repository shows its GitHub social preview, an extra card the share image (og:image) of its web page, and without one a title card is drawn. 'extra' puts more cards above them, in this order, such as games. Each needs a name; the link, description and genres come from the category link with that name, unless the card has its own url, description and genres. Optional: source (its GitHub repository), alt (describes the picture), status (such as Coming soon; it takes the place of the second label until you remove it), and wide: true to fill the whole row.",
     "count": 6,
     "extra": [
       {
+        "name": "Shilo Portfolio",
+        "status": "Coming soon",
+        "url": "https://shilo.github.io/",
+        "source": "https://github.com/Shilo/Shilo.github.io",
+        "description": "My portfolio, built like a game world. Scroll to explore who I am and what I've made.",
+        "genres": ["Website", "Interactive"]
+      },
+      {
         "name": "XIDA Games",
-        "wide": true,
-        "image": "https://games.xida.net/arcade/images/share.png",
         "alt": "XIDA Games logo and a play button beside a wall of colorful game tiles"
       }
     ],
-    "media": {
-      "shilo/pixeldoll": {
-        "path": "assets/pixeldoll.jpg",
-        "alt": "PixelDoll editor with a pixel-art adventurer wearing a steel helmet and red cape"
+    "labels": {
+      "_comment": "The two labels of a pinned repository come from its GitHub topics: the first topic in 'kind' that it has, then the first in 'field'. The order decides between several matches. A missing one is filled with the main language. To change a label, change the repo's topics or these lists.",
+      "kind": {
+        "agent-skills": "Agent Skill",
+        "character-creator": "Character Creator",
+        "image-editor": "Image Editor",
+        "palette-editor": "Palette Editor",
+        "pixel-art-converter": "Image Converter",
+        "disk-cleanup": "Disk Cleanup",
+        "git-client": "Git Client",
+        "translator": "Translator",
+        "time-tracker": "Time Tracker",
+        "physics-engine": "Physics Engine",
+        "ui-kit": "UI Kit",
+        "build-planner": "Build Planner",
+        "asset-browser": "Asset Browser",
+        "localization": "Localization",
+        "godot-addon": "Godot Add-on",
+        "unity-editor": "Unity Add-on",
+        "puzzle-game": "Puzzle Game",
+        "mod": "Mod"
       },
-      "shilo/pixiful": {
-        "path": "assets/pixiful.png",
-        "alt": "Pixiful editor in dark mode with a pixel-art lantern, the layers panel and the animation frames bar"
-      },
-      "shilo/colorfetti": {
-        "path": "assets/colorfetti.jpg",
-        "alt": "Colorfetti recoloring a pixel-art town"
-      },
-      "shilo/pixellab-pip": {
-        "path": "assets/pip.gif",
-        "alt": "Pip, a pixel-art corgi, idling"
+      "field": {
+        "pinball": "Pinball",
+        "pixel-art": "Pixel Art",
+        "prompt-engineering": "Prompt Engineering",
+        "tilemap": "Tilemaps",
+        "multiplayer": "Multiplayer",
+        "modding": "Modding",
+        "game-ui": "Game UI",
+        "developer-tools": "Developer Tools",
+        "productivity": "Productivity",
+        "web-components": "Web",
+        "game-development": "Game Development",
+        "gamedev": "Game Development",
+        "web-app": "Web App"
       }
     }
   },
@@ -79,7 +105,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown below it, main genre first, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first.",
+    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown beside the name, main genre first, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first.",
     "groups": [
       {
         "title": "Games",

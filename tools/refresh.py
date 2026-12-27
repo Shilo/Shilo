@@ -51,8 +51,7 @@ def check_config(snapshot, today):
         for key in dict.fromkeys(group.get("repos", []) + group.get("first", []) + group.get("last", [])):
             if key not in repos:
                 warn(f"category {group['title']!r}", key, "repo")
-    for where, keys in (("featured.media", SHOWCASE["featured"]["media"]), ("descriptions", SHOWCASE["descriptions"]),
-                        ("homepages", SHOWCASE["homepages"])):
+    for where, keys in (("descriptions", SHOWCASE["descriptions"]), ("homepages", SHOWCASE["homepages"])):
         for key in keys:
             if not key.startswith("_") and key not in owned:
                 warn(where, key, "repo")
@@ -72,9 +71,10 @@ def check_config(snapshot, today):
 def main(argv=()):
     offline = "--offline" in argv
     snapshot = None
+    extras = update_featured.extra_cards()
     if not offline:
         try:
-            snapshot = github.fetch_snapshot(USER, SHOWCASE["extra_repos"])
+            snapshot = github.fetch_snapshot(USER, SHOWCASE["extra_repos"], [e["url"] for e in extras])
         except Exception as e:
             print(f"::warning::GitHub fetch failed ({e}). Rebuilding from the last snapshot instead.")
             offline = True
@@ -86,7 +86,7 @@ def main(argv=()):
     today = render.today_utc()
     check_config(snapshot, today)
     by_name = render.repos_by_name(snapshot)
-    featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"], update_featured.extra_cards())
+    featured = update_featured.build(snapshot["pins"], by_name, snapshot["profile"], extras, snapshot.get("share_images"))
     text = render.readme(snapshot, featured[0], today)
     svgs = build_header.render(render.counts(snapshot, today))
 

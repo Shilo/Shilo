@@ -13,7 +13,9 @@ import subprocess
 import time
 import urllib.error
 import urllib.request
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT = ROOT / "generated" / "github.json"
@@ -300,13 +302,42 @@ def fetch_gists_rest(login, previous):
         page += 1
 
 
+class ShareImage(HTMLParser):
+    """Finds a page's og:image."""
+    url = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "meta" and attrs.get("property") == "og:image" and not self.url:
+            self.url = attrs.get("content")
+
+
+def fetch_share_images(page_urls, previous):
+    """{page: its og:image address}. The picture is downloaded again when that address changes, so it
+    should carry a version. A page that can't be read keeps its address from the last snapshot."""
+    images = {}
+    for page in page_urls:
+        try:
+            request = urllib.request.Request(page, headers={"User-Agent": "profile-refresh"})
+            with urllib.request.urlopen(request, timeout=15) as res:
+                parser = ShareImage()
+                parser.feed(res.read(1_000_000).decode("utf-8", "replace"))
+            if parser.url:
+                images[page] = urljoin(page, parser.url)
+        except Exception as e:
+            print(f"::warning::Could not read the share image of {page} ({e}). Using the last one, if any.")
+            if page in (previous or {}):
+                images[page] = previous[page]
+    return images
+
+
 def load_snapshot():
     if SNAPSHOT.is_file():
         return json.loads(SNAPSHOT.read_text(encoding="utf-8"))
     return None
 
 
-def fetch_snapshot(login, extra_repos=()):
+def fetch_snapshot(login, extra_repos=(), share_pages=()):
     """Fetch everything. Profile and repos are required; pins and gists fall back to the last snapshot."""
     previous = load_snapshot() or {}
     profile, pins, repos = fetch_profile(login)
@@ -326,7 +357,8 @@ def fetch_snapshot(login, extra_repos=()):
             print(f"::warning::Could not read gists at all ({e2!r}). Using the last snapshot.")
             gists = previous.get("gists", [])
     gists.sort(key=lambda g: (g["created"], g["id"]), reverse=True)
-    return {"profile": profile, "pins": pins, "repos": repos, "extra_repos": extra, "gists": gists}
+    return {"profile": profile, "pins": pins, "repos": repos, "extra_repos": extra, "gists": gists,
+            "share_images": fetch_share_images(share_pages, previous.get("share_images"))}
 
 
 def save_snapshot(snapshot):

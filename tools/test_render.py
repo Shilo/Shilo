@@ -110,9 +110,9 @@ class SectionTests(unittest.TestCase):
                 self.assertIn(heading + line, build({"Fun": []}, {}))
                 self.assertIn(line + "\n- **[A](", build({"Fun": [repo("a")]}, {}))
 
-    def test_link_genres_go_below_the_description(self):
-        entry = {"name": "Arcade", "genres": ["Shooter", "Twin-Stick"], "url": "https://a.example/", "description": "Play."}
-        self.assertEqual(render.link_line(entry), "- **[Arcade](https://a.example)**: Play.<br>\n  `Shooter` · `Twin-Stick`")
+    def test_link_genres_go_beside_the_name(self):
+        entry = {"name": "Arcade", "genres": ["Shooter", "Score Attack"], "url": "https://a.example/", "description": "Play."}
+        self.assertEqual(render.link_line(entry), "- **[Arcade](https://a.example)** · <code>Shooter</code> <code>Score&nbsp;Attack</code>: Play.")
 
     def test_old_links_are_collapsed_after_the_rest(self):
         new = {"name": "Arcade", "url": "https://a.example/", "description": "Play."}

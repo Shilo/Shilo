@@ -15,7 +15,7 @@ SINGLE_LINE_SIZE = 62
 MIN_TITLE_SIZE = 52
 EMBLEM_X = 64
 EMBLEM_HEIGHT = 119  # The visible height of Pixilate's URL and single-line title.
-CARD_CENTER_Y = 225
+CARD_CENTER_Y = 200
 URL_SIZE = 33
 URL_ASCENT = 23  # Visible ascenders in the profile URL at URL_SIZE.
 FONT = "Segoe UI, Arial, sans-serif"
@@ -169,9 +169,9 @@ def render(name, slug, site):
     )
     cursor_x = TEXT_X + widths[-1] + 12
     cursor_y = first_y + (len(lines) - 1) * step - round(size * 0.72)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
   <title>{escape(name)}</title>
-  <rect width="800" height="450" fill="{colors['bg']}"/>
+  <rect width="800" height="400" fill="{colors['bg']}"/>
   {emblem(slug, colors)}
   <text x="{TEXT_X}" y="{url_y}" fill="{colors['dim']}" font-size="{URL_SIZE}"
         font-family="Consolas, Liberation Mono, monospace">{escape(site)}</text>
@@ -179,8 +179,8 @@ def render(name, slug, site):
 {title}
   </g>
   <rect x="{cursor_x}" y="{cursor_y}" width="11" height="{round(size * 0.74)}" fill="{colors['key']}"/>
-  <path fill="{colors['border']}" d="M0 442h800v8H0z"/>
-  <path fill="{colors['key']}" d="M0 442h288v8H0z"/>
-  <path fill="{colors['prompt']}" d="M288 442h72v8h-72z"/>
+  <path fill="{colors['border']}" d="M0 392h800v8H0z"/>
+  <path fill="{colors['key']}" d="M0 392h288v8H0z"/>
+  <path fill="{colors['prompt']}" d="M288 392h72v8h-72z"/>
 </svg>
 '''.encode("utf-8")

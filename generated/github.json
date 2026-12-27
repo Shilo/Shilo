@@ -61,7 +61,7 @@
    "nameWithOwner": "Shilo/pixellab-pip",
    "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.",
    "url": "https://github.com/Shilo/pixellab-pip",
-   "homepageUrl": "",
+   "homepageUrl": "https://shilo.github.io/pixellab-pip/",
    "visibility": "PUBLIC",
    "isDisabled": false,
    "isArchived": false,
@@ -944,7 +944,7 @@
    "name": "pixellab-pip",
    "description": "Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.",
    "url": "https://github.com/Shilo/pixellab-pip",
-   "homepage": "",
+   "homepage": "https://shilo.github.io/pixellab-pip/",
    "stars": 51,
    "archived": false,
    "created": "2026-06-23T11:48:40Z",
@@ -5693,5 +5693,8 @@
     }
    ]
   }
- ]
+ ],
+ "share_images": {
+  "https://games.xida.net/": "https://games.xida.net/arcade/images/share.png?v=2928025e"
+ }
 }

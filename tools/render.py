@@ -11,7 +11,7 @@ from html import escape
 import build_header
 import update_featured
 from content import (HISTORY, IDENTITY, ROOT, SHOWCASE, SKILLS, USER, clean_description,
-                     display_name, gist_title, md_inline, md_text, project_link, tidy_link)
+                     display_name, gist_title, label_chips, md_inline, md_text, project_link, tidy_link)
 
 TEMPLATE = ROOT / "templates" / "README.md"
 SEP = " · "
@@ -138,9 +138,7 @@ def repo_line(repo, by_name):
 
 def link_line(entry):
     """A hand-written entry for a project without a public repo."""
-    labels = SEP.join(f"`{genre}`" for genre in entry.get("genres", []))
-    genres = f"<br>\n  {labels}" if labels else ""
-    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**: {md_inline(entry['description'])}{genres}"
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{label_chips(entry.get('genres', []))}: {md_inline(entry['description'])}"
 
 
 def group_lines(group, groups, by_name):

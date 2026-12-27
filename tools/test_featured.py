@@ -6,10 +6,12 @@ import unittest
 from xml.etree import ElementTree
 from contextlib import redirect_stdout
 from email.message import Message
+from importlib.util import find_spec
 from io import BytesIO, StringIO
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import URLError
+from urllib.request import Request
 
 import github
 import update_featured as featured
@@ -75,12 +77,80 @@ class FeaturedTests(unittest.TestCase):
         self.assertIn('<a href="https://a.example">Arcade</a></b>\n      <br>Play &amp; win.', block)
         self.assertEqual({path.as_posix() for path in writes}, used)  # no image: title cards
 
-    def test_extra_card_can_show_a_live_image(self):
-        entry = {"name": "Arcade", "url": "https://a.example/", "description": "", "image": "https://a.example/share.png"}
-        block, writes, _ = featured.build([], extras=[entry])
-        self.assertIn('<img src="https://a.example/share.png" alt="Arcade preview">', block)
-        self.assertEqual(writes, {})
-        self.assertIn("-title.svg", featured.build([], extras=[dict(entry, image="http://a.example/share.png")])[0])
+    def test_extra_card_uses_the_share_image_of_its_page_else_a_title_card(self):
+        entry = {"name": "Arcade", "url": "https://a.example/", "description": ""}
+        images = {"https://a.example/": "https://a.example/share.png?v=1"}
+        with patch.object(featured, "download_image", side_effect=URLError("test timeout")) as fetch:
+            self.assertIn("-title.svg", featured.build([], extras=[entry], share_images=images)[0])
+            fetch.assert_called_once_with("https://a.example/share.png?v=1")
+            self.assertIn("-title.svg", featured.build([], extras=[entry])[0])
+            unsafe = {"https://a.example/": "http://a.example/share.png"}
+            self.assertIn("-title.svg", featured.build([], extras=[entry], share_images=unsafe)[0])
+            fetch.assert_called_once()
+
+    @unittest.skipUnless(find_spec("PIL"), "needs Pillow")
+    def test_share_image_is_fitted_once_per_address(self):
+        from PIL import Image
+
+        def png(size):
+            out = BytesIO()
+            Image.new("RGB", size, "red").save(out, "PNG")
+            return out.getvalue()
+
+        entry = {"name": "Arcade", "url": "https://a.example/", "description": ""}
+        images = {"https://a.example/": "https://a.example/share.png?v=1"}
+        with patch.object(featured, "download_image", return_value=("png", png((1200, 630)))) as fetch:
+            self.apply(featured.build([], extras=[entry], share_images=images))
+            self.apply(featured.build([], extras=[entry], share_images=images))
+            self.assertEqual(fetch.call_count, 1)
+            old = next(self.images.iterdir())
+            with Image.open(old) as im:
+                self.assertEqual(im.size, (800, 400))
+            self.apply(featured.build([], extras=[entry], share_images={entry["url"]: "https://a.example/share.png?v=2"}))
+        self.assertEqual(fetch.call_count, 2)
+        self.assertFalse(old.exists())
+        with Image.open(BytesIO(featured.fit_card(png((600, 600)))[1])) as im:
+            self.assertEqual(im.size, (800, 400))
+
+    def test_share_image_is_read_from_the_page_and_survives_an_outage(self):
+        page = "https://a.example/"
+        html = b'<head><meta content="/share.png?v=2&amp;w=1" property="og:image"></head>'
+        with patch("urllib.request.urlopen", return_value=BytesIO(html)):
+            self.assertEqual(github.fetch_share_images([page], None), {page: "https://a.example/share.png?v=2&w=1"})
+        with patch("urllib.request.urlopen", return_value=BytesIO(b"<head></head>")):
+            self.assertEqual(github.fetch_share_images([page], {page: "old"}), {})
+        with patch("urllib.request.urlopen", side_effect=URLError("down")):
+            self.assertEqual(github.fetch_share_images([page, "https://new.example/"], {page: "old"}), {page: "old"})
+
+    def test_extra_card_source_status_and_labels_follow_the_name(self):
+        entry = {"name": "Site", "url": "https://a.example/", "description": "Soon.", "status": "Coming soon",
+                 "source": "https://github.com/Shilo/site", "genres": ["Website", "Interactive"]}
+        block, _, _ = featured.build([], extras=[entry])
+        self.assertIn('Site</a></b> · <a href="https://github.com/Shilo/site">Source</a> · '
+                      '<code>Coming&nbsp;soon</code> <code>Website</code>\n      <br>Soon.', block)
+        del entry["status"]
+        self.assertIn("· <code>Website</code> <code>Interactive</code>\n", featured.build([], extras=[entry])[0])
+        self.assertIn("-title.svg", block)
+
+    def test_image_redirects_stay_on_the_same_host(self):
+        def follow(target):
+            request = Request("https://a.example/old.png")
+            return featured.SameHostRedirect().redirect_request(request, None, 302, "Found", {}, target)
+        self.assertEqual(follow("https://a.example/new.png").full_url, "https://a.example/new.png")
+        for target in ("https://b.example/new.png", "http://a.example/new.png", "https://a.example:8443/new.png"):
+            self.assertIsNone(follow(target))
+
+    def test_labels_come_from_topics_in_config_order(self):
+        config = {"featured": {**featured.SHOWCASE["featured"], "labels": {
+            "kind": {"skill": "Skill", "editor": "Editor"}, "field": {"art": "Pixel & Art"}}}}
+        pins = [repository(name) for name in ("full", "partial", "bare")]
+        repos = {"full": {"url": pins[0]["url"], "topics": ["art", "editor", "skill"], "language": "Rust"},
+                 "partial": {"url": pins[1]["url"], "topics": ["editor"], "language": "Rust"},
+                 "bare": {"url": "https://github.com/other/bare", "topics": ["art"], "language": "Rust"}}
+        with patch.object(featured, "SHOWCASE", {**featured.SHOWCASE, **config}):
+            block = featured.build(pins, repos)[0]
+        rows = re.findall(r"</a></b> · (<code>.*)", block)
+        self.assertEqual(rows, ["<code>Skill</code> <code>Pixel&nbsp;&amp;&nbsp;Art</code>", "<code>Editor</code> <code>Rust</code>"])
 
     def test_wide_card_after_a_single_card_starts_a_new_row(self):
         rows = featured.table_rows([("a", False), ("W", True), ("b", False), ("c", False), ("d", False)])
@@ -163,28 +233,29 @@ class FeaturedTests(unittest.TestCase):
                 self.assertIn("-title.svg", text)
         fetch.assert_not_called()
 
-    def test_mixed_row_fallback_is_a_stable_16_by_9_image(self):
-        curated = self.readme.parent / "assets/pixiful.png"
-        curated.parent.mkdir()
-        curated.write_bytes(b"curated")
+    def test_mixed_row_fallback_is_a_stable_2_by_1_image(self):
+        other = repository("pixiful", usesCustomOpenGraphImage=True,
+                           openGraphImageUrl="https://repository-images.githubusercontent.com/2/preview")
+        with patch.object(featured, "download_image", return_value=("png", b"test")):
+            self.apply(featured.build([other]))
         pin = repository("PixelLab-Backpack-&-a-very-long-name")
-        prepared = featured.build([pin, repository("pixiful")])
+        prepared = featured.build([pin, other])
         block, writes, _ = prepared
         self.assertEqual(block.count("<img "), 2)
-        self.assertIn('src="assets/pixiful.png"', block)
+        self.assertRegex(block, r'src="assets/featured/[0-9a-f]{16}-[0-9a-f]{16}\.png"')
         path, image = next(iter(writes.items()))
         svg = ElementTree.fromstring(image)
-        self.assertEqual((svg.attrib["width"], svg.attrib["height"]), ("800", "450"))
+        self.assertEqual((svg.attrib["width"], svg.attrib["height"]), ("800", "400"))
         self.assertIn(b"&amp;", image)
         self.assertEqual(len(svg.findall(".//{http://www.w3.org/2000/svg}g/{http://www.w3.org/2000/svg}text")), 2)
         self.apply(prepared)
         self.assertTrue((self.readme.parent / path).is_file())
-        self.assertEqual(featured.build([repository("pixiful"), pin])[1], {})
+        self.assertEqual(featured.build([other, pin])[1], {})
         renamed = dict(pin, name="Renamed", usesCustomOpenGraphImage=True,
                        openGraphImageUrl="https://repository-images.githubusercontent.com/1/preview")
         with patch.object(featured, "download_image", side_effect=URLError("test timeout")):
             self.assertIn(b"Renamed", featured.build([renamed])[1][path])
-        self.apply(featured.build([repository("pixiful")]))
+        self.apply(featured.build([other]))
         self.assertFalse((self.readme.parent / path).exists())
 
     def test_thumbnail_title_emblem_and_cursor_geometry(self):
@@ -202,7 +273,7 @@ class FeaturedTests(unittest.TestCase):
                 self.assertLess(int(url.attrib["y"]), int(title[0].attrib["y"]))
                 top = int(emblem.attrib["y"])
                 bottom = top + int(emblem.attrib["height"])
-                self.assertEqual((top, bottom), (166, 285))
+                self.assertEqual((top, bottom), (141, 260))
                 self.assertLessEqual(int(emblem.attrib["x"]) + int(emblem.attrib["width"]) + 16,
                                      int(url.attrib["x"]))
                 if name == "Pixilate":

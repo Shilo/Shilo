@@ -6,26 +6,32 @@ import hashlib
 import re
 from html import escape
 from http.client import HTTPException
+from io import BytesIO
 from pathlib import Path
 from urllib.error import URLError
+from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from content import SHOWCASE, USER, clean_description, display_name, https_url, project_link, tidy_link
+from content import SHOWCASE, USER, clean_description, display_name, https_url, label_chips, project_link, tidy_link
 from featured_thumbnail import render as render_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
 IMAGE_DIR = Path("assets/featured")
 IMAGE_LIMIT = 1_000_000
-CACHE_NAME = re.compile(r"[0-9a-f]{16}-(?:[0-9a-f]{16}\.(?:png|jpg|gif)|title\.svg)")
+CARD_SIZE = (800, 400)
+CACHE_NAME = re.compile(r"[0-9a-f]{16}-(?:[0-9a-f]{16}\.(?:png|jpg|gif|webp)|title\.svg)")
 IMAGE_TYPES = {
     "image/png": ("png", (b"\x89PNG\r\n\x1a\n",), b"\x00\x00\x00\x00IEND\xaeB\x60\x82"),
     "image/jpeg": ("jpg", (b"\xff\xd8\xff",), b"\xff\xd9"),
     "image/gif": ("gif", (b"GIF87a", b"GIF89a"), b";"),
+    "image/webp": ("webp", (b"RIFF",), b""),
 }
 
 
-class NoRedirect(HTTPRedirectHandler):
+class SameHostRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if https_url(newurl, urlsplit(req.full_url).hostname):
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
         return None
 
 
@@ -57,8 +63,8 @@ def description_for(pin):
 
 
 def download_image(url):
-    """Fetch only the GitHub image host, with no credentials or redirects."""
-    with build_opener(NoRedirect()).open(
+    """Fetch one image, with no credentials and no redirect to another host."""
+    with build_opener(SameHostRedirect()).open(
         Request(url, headers={"User-Agent": "profile-pin-refresh"}), timeout=10
     ) as response:
         image_type = IMAGE_TYPES.get(response.headers.get_content_type())
@@ -75,35 +81,54 @@ def cache_key(value):
     return hashlib.sha256(value.encode()).hexdigest()[:16]
 
 
-def image_for(pin, name, downloads):
-    media = SHOWCASE["featured"]["media"].get(pin["nameWithOwner"].casefold())
-    if media and (ROOT / media["path"]).is_file():
-        return media["path"], media["alt"]
-    if not pin["usesCustomOpenGraphImage"]:
-        return None
+def fit_card(data):
+    """Crop to the 2:1 shape of GitHub social previews, so the pictures of a row line up. A share
+    image (1200x630) loses only 15 pixels at the top and bottom."""
+    from PIL import Image, ImageOps  # not in the standard library; callers cope without it
 
-    url = https_url(pin["openGraphImageUrl"], "repository-images.githubusercontent.com")
-    if url is None:
-        return None
-    prefix = cache_key(pin["id"]) + "-"
-    stem = prefix + cache_key(url)
+    im = ImageOps.fit(Image.open(BytesIO(data)).convert("RGB"), CARD_SIZE, Image.Resampling.LANCZOS)
+    out = BytesIO()
+    im.save(out, "PNG", optimize=True)
+    if out.tell() <= 250_000:
+        return "png", out.getvalue()
+    out = BytesIO()
+    im.save(out, "JPEG", quality=88, optimize=True)
+    return "jpg", out.getvalue()
+
+
+def cached_image(key, url, label, downloads, fit=False):
+    """The path of a downloaded image: the cached file, else a new download, else the previous one."""
+    prefix = cache_key(key) + "-"
+    stem = prefix + cache_key(f"{url} {CARD_SIZE}" if fit else url)
     directory = ROOT / IMAGE_DIR
     previous = sorted(
         path for path in directory.glob(prefix + "*")
         if path.suffix != ".svg" and CACHE_NAME.fullmatch(path.name) and path.is_file()
     )
     if cached := next((path for path in previous if path.stem == stem), None):
-        return cached.relative_to(ROOT).as_posix(), name + " preview"
+        return cached.relative_to(ROOT).as_posix()
     try:
         extension, data = download_image(url)
-    except (URLError, OSError, HTTPException, ValueError) as error:
-        print(f"featured: could not fetch image for {pin['nameWithOwner']} ({error})")
-        if previous:
-            return previous[0].relative_to(ROOT).as_posix(), name + " preview"
-        return None
+        if fit:
+            extension, data = fit_card(data)
+    except (URLError, OSError, HTTPException, ValueError, ImportError) as error:
+        print(f"featured: could not fetch image for {label} ({error})")
+        return previous[0].relative_to(ROOT).as_posix() if previous else None
     path = IMAGE_DIR / f"{stem}.{extension}"
     downloads[path] = data
-    return path.as_posix(), name + " preview"
+    return path.as_posix()
+
+
+def image_for(pin, name, downloads):
+    """The repository's GitHub social preview, or None without one."""
+    if not pin["usesCustomOpenGraphImage"]:
+        return None
+
+    url = https_url(pin["openGraphImageUrl"], "repository-images.githubusercontent.com")
+    if url is None:
+        return None
+    path = cached_image(pin["id"], url, pin["nameWithOwner"], downloads)
+    return path and (path, name + " preview")
 
 
 def site_label(profile):
@@ -113,7 +138,7 @@ def site_label(profile):
 
 
 def title_image(key, name, slug, downloads, site):
-    """Generate a 16:9 title card for cards without an available image."""
+    """Generate a 2:1 title card for cards without an available image."""
     path = IMAGE_DIR / f"{cache_key(key)}-title.svg"
     image = render_thumbnail(name, slug, site)
     target = ROOT / path
@@ -122,12 +147,22 @@ def title_image(key, name, slug, downloads, site):
     return path.as_posix(), name + " title card"
 
 
-def cell(name, link, image, description, source=None, wide=False):
+def repo_labels(repo):
+    """Two labels for a repository, read from its GitHub topics: what it is, then its field. The
+    order in data/showcase.json decides between several matches; the main language fills a gap."""
+    config = SHOWCASE["featured"]["labels"]
+    topics = set(repo.get("topics", []))
+    found = [next((label for topic, label in config[part].items() if topic in topics), None) for part in ("kind", "field")]
+    return [label for label in (*found, repo.get("language")) if label][:2]
+
+
+def cell(name, link, image, description, labels=(), source=None, wide=False, status=None):
     path, alt = image
     anchor = f'<a href="{escape(link)}">'
     title = f"<b>{anchor}{escape(name)}</a></b>"
     if source and source != link:
         title += f' · <a href="{escape(source)}">Source</a>'
+    title += label_chips([*([status] if status else []), *labels][:2])  # two fit on the title line
     size = 'colspan="2"' if wide else 'width="50%"'
     lines = [f'    <td {size} valign="top">',
              f'      {anchor}<img src="{escape(path)}" alt="{escape(alt)}"></a>',
@@ -137,20 +172,24 @@ def cell(name, link, image, description, source=None, wide=False):
     return "\n".join(lines + ["    </td>"])
 
 
-def extra_cell(entry, downloads, used_images):
+def extra_cell(entry, downloads, used_images, share_images):
     name, link = entry["name"], tidy_link(entry["url"])
-    picture = entry.get("image")
-    if picture and (https_url(picture) or (ROOT / picture).is_file()):
-        image = picture, entry.get("alt") or name + " preview"
+    wide = entry.get("wide", False)
+    share_image = https_url(share_images.get(entry["url"]))
+    if path := share_image and cached_image("extra:" + name, share_image, name, downloads, fit=not wide):
+        image = path, entry.get("alt") or name + " preview"
     else:
         image = title_image("extra:" + name, name, name, downloads, link.split("://", 1)[1])
     used_images.add(image[0])
-    return cell(name, link, image, entry["description"], wide=entry.get("wide", False))
+    return cell(name, link, image, entry["description"], entry.get("genres", []), https_url(entry.get("source"), "github.com"), wide=wide, status=entry.get("status"))
 
 
 def card(pin, downloads, used_images, repos_by_name, site):
     owner = pin["nameWithOwner"].partition("/")[0]
-    known = owner.casefold() == USER.casefold() or repos_by_name.get(pin["name"], {}).get("url") == pin["url"]
+    repo = repos_by_name.get(pin["name"], {})
+    if repo.get("url") != pin["url"]:
+        repo = {}
+    known = owner.casefold() == USER.casefold() or repo
     name = display_name(pin["name"], repos_by_name) if known else pin["nameWithOwner"]
     source = https_url(pin["url"], "github.com")
     if source is None:
@@ -158,7 +197,7 @@ def card(pin, downloads, used_images, repos_by_name, site):
     destination = project_link(source, pin["homepageUrl"])
     image = image_for(pin, name, downloads) or title_image(pin["id"], name, pin["name"], downloads, site)
     used_images.add(image[0])
-    return cell(name, destination, image, description_for(pin), source)
+    return cell(name, destination, image, description_for(pin), repo_labels(repo), source)
 
 
 def table_rows(cells):
@@ -173,11 +212,11 @@ def table_rows(cells):
     return ["  <tr>\n" + "\n".join(row) + "\n  </tr>" for row in rows]
 
 
-def build(pins, repos_by_name=None, profile=None, extras=()):
+def build(pins, repos_by_name=None, profile=None, extras=(), share_images=None):
     """Returns (markdown block, images to write, image paths in use). Raises ValueError on bad pins."""
     downloads, used_images = {}, set()
     site = site_label(profile)
-    cells = [(extra_cell(e, downloads, used_images), e.get("wide", False)) for e in extras]
+    cells = [(extra_cell(e, downloads, used_images, share_images or {}), e.get("wide", False)) for e in extras]
     cells += [(card(pin, downloads, used_images, repos_by_name or {}, site), False) for pin in pin_cards(pins)]
     if not cells:
         return "", downloads, used_images
