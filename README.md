@@ -41,6 +41,7 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[PinHall](https://games.xida.net/?pinhall)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
 - **[Jingle Balls](https://games.xida.net/?jingle-balls)** · Old: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
 - **[Rock N Tap](https://games.xida.net/?rockntap)** · Old: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
+- **[Jump n Run - Sunset Express](https://games.xida.net/sunset/)** · Old: Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed.
 
 ### Tools
 
