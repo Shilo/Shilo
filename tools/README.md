@@ -27,7 +27,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 - **Featured:** the `extra` cards from `showcase.json`, then your repository pins (GitHub allows six).
   - Extra cards show in the order of the list. To feature a game from the Games list, add `{"name": "PinHall"}`: its link, description and genres come from that list. For anything else, also give a `url`, a `description` and `genres`.
   - `"source"` adds a Source link to its GitHub repository.
-  - `"status": "Coming soon"` shows as the first label and hides the second genre. Remove it when the project is out.
+  - `"status": "Soon"` adds an extra label after the genres. Remove it when the project is out.
   - `"wide": true` makes an extra card fill the whole row. Its picture is the share image (`og:image`) of its web page, read on every refresh, stored under `assets/featured/` and cropped to 2:1 so the cards line up (a wide card keeps its own shape). It is downloaded again when its address changes, so the address must carry a version, such as `share.png?v=2928025e`. `alt` describes it. Without a share image, a title card is drawn. To remove a card, delete its entry.
   - Shape: every picture is 2:1, like GitHub social previews (1280x640), so the rows line up.
   - Labels: two beside the name. For a repository they come from its **GitHub topics**. `featured.labels` in `showcase.json` maps topics to labels: the first match in `kind`, then the first in `field`. The main language fills a gap.

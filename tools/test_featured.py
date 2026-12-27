@@ -127,7 +127,7 @@ class FeaturedTests(unittest.TestCase):
                  "source": "https://github.com/Shilo/site", "genres": ["Website", "Interactive"]}
         block, _, _ = featured.build([], extras=[entry])
         self.assertIn('Site</a></b> · <a href="https://github.com/Shilo/site">Source</a> · '
-                      '<code>Coming&nbsp;soon</code> <code>Website</code>\n      <br>Soon.', block)
+                      '<code>Website</code> <code>Interactive</code> <code>Coming&nbsp;soon</code>\n      <br>Soon.', block)
         del entry["status"]
         self.assertIn("· <code>Website</code> <code>Interactive</code>\n", featured.build([], extras=[entry])[0])
         self.assertIn("-title.svg", block)

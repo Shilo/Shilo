@@ -43,12 +43,12 @@
     "xida/pinertia": "https://shilo.github.io/pinertia/"
   },
   "featured": {
-    "_comment": "Featured shows your pinned repositories, in pin order. Pictures are never picked by hand: a repository shows its GitHub social preview, an extra card the share image (og:image) of its web page, and without one a title card is drawn. 'extra' puts more cards above them, in this order, such as games. Each needs a name; the link, description and genres come from the category link with that name, unless the card has its own url, description and genres. Optional: source (its GitHub repository), alt (describes the picture), status (such as Coming soon; it takes the place of the second label until you remove it), and wide: true to fill the whole row.",
+    "_comment": "Featured shows your pinned repositories, in pin order. Pictures are never picked by hand: a repository shows its GitHub social preview, an extra card the share image (og:image) of its web page, and without one a title card is drawn. 'extra' puts more cards above them, in this order, such as games. Each needs a name; the link, description and genres come from the category link with that name, unless the card has its own url, description and genres. Optional: source (its GitHub repository), alt (describes the picture), status (an extra label after the genres, such as Soon; a short one keeps the line from wrapping), and wide: true to fill the whole row.",
     "count": 6,
     "extra": [
       {
         "name": "Shilo Portfolio",
-        "status": "Coming soon",
+        "status": "Soon",
         "url": "https://shilo.github.io/",
         "source": "https://github.com/Shilo/Shilo.github.io",
         "description": "My portfolio, built like a game world. Scroll to explore who I am and what I've made.",

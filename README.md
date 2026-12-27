@@ -12,7 +12,7 @@ I work across the front end, back end and game engines, building tools, engine a
   <tr>
     <td width="50%" valign="top">
       <a href="https://shilo.github.io"><img src="assets/featured/617dc52b9ae163ca-title.svg" alt="Shilo Portfolio title card"></a>
-      <br><b><a href="https://shilo.github.io">Shilo Portfolio</a></b> · <a href="https://github.com/Shilo/Shilo.github.io">Source</a> · <code>Coming&nbsp;soon</code> <code>Website</code>
+      <br><b><a href="https://shilo.github.io">Shilo Portfolio</a></b> · <a href="https://github.com/Shilo/Shilo.github.io">Source</a> · <code>Website</code> <code>Interactive</code> <code>Soon</code>
       <br>My portfolio, built like a game world. Scroll to explore who I am and what I've made.
     </td>
     <td width="50%" valign="top">

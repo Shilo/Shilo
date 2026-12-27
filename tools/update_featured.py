@@ -162,7 +162,7 @@ def cell(name, link, image, description, labels=(), source=None, wide=False, sta
     title = f"<b>{anchor}{escape(name)}</a></b>"
     if source and source != link:
         title += f' · <a href="{escape(source)}">Source</a>'
-    title += label_chips([*([status] if status else []), *labels][:2])  # two fit on the title line
+    title += label_chips([*labels[:2], *([status] if status else [])])
     size = 'colspan="2"' if wide else 'width="50%"'
     lines = [f'    <td {size} valign="top">',
              f'      {anchor}<img src="{escape(path)}" alt="{escape(alt)}"></a>',
