@@ -138,7 +138,8 @@ def repo_line(repo, by_name):
 
 def link_line(entry):
     """A hand-written entry for a project without a public repo."""
-    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**: {md_inline(entry['description'])}"
+    tag = f"{SEP}{md_text(entry['tag'])}" if entry.get("tag") else ""
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{tag}: {md_inline(entry['description'])}"
 
 
 def group_lines(group, groups, by_name):

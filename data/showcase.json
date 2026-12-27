@@ -71,7 +71,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description) for projects without a public repo; they come first.",
+    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, and an optional tag such as Old) for projects without a public repo; they come first.",
     "groups": [
       {
         "title": "Games",
@@ -86,8 +86,20 @@
           },
           {
             "name": "PinHall",
-            "url": "https://games.xida.net/pinhall/",
+            "url": "https://games.xida.net/?pinhall",
             "description": "One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser."
+          },
+          {
+            "name": "Jingle Balls",
+            "tag": "Old",
+            "url": "https://games.xida.net/?jingle-balls",
+            "description": "Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights."
+          },
+          {
+            "name": "Rock N Tap",
+            "tag": "Old",
+            "url": "https://games.xida.net/?rockntap",
+            "description": "Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop."
           }
         ]
       },

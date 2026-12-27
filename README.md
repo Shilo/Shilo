@@ -38,7 +38,9 @@ I work across the front end, back end and game engines, building tools, engine a
 ### Games
 
 - **[XIDA Games](https://games.xida.net)**: An arcade of games to play right in your browser. Free on phone and computer, no account needed.
-- **[PinHall](https://games.xida.net/pinhall/)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
+- **[PinHall](https://games.xida.net/?pinhall)**: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
+- **[Jingle Balls](https://games.xida.net/?jingle-balls)** · Old: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
+- **[Rock N Tap](https://games.xida.net/?rockntap)** · Old: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
 
 ### Tools
 

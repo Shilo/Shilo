@@ -110,6 +110,10 @@ class SectionTests(unittest.TestCase):
                 self.assertIn(heading + line, build({"Fun": []}, {}))
                 self.assertIn(line + "\n- **[A](", build({"Fun": [repo("a")]}, {}))
 
+    def test_link_tag_follows_the_name(self):
+        entry = {"name": "Relic", "tag": "Old", "url": "https://a.example/?relic", "description": "Dig."}
+        self.assertEqual(render.link_line(entry), "- **[Relic](https://a.example/?relic)** · Old: Dig.")
+
     def test_top_gists_stars_plus_newest(self):
         snap = snapshot(gists=[
             gist("a", 9), gist("b", 5), gist("c", 4),
