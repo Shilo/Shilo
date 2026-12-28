@@ -67,7 +67,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Old games</b>: Tales of Landor · Jingle Balls · Rock N Tap</summary>
 
-- **[Tales of Landor](https://tales-of-landor.com)** · <code>MMORPG</code> <code>Action&nbsp;RPG</code>: Fight, craft and level up in a 2D online world, on phone or computer. Contributor.
+- **[Tales of Landor](https://tales-of-landor.com)** · <code>MMORPG</code> <code>Action&nbsp;RPG</code> <code>Contributor</code>: Fight, craft and level up in a 2D online world, on phone or computer.
 - **[Jingle Balls](https://games.xida.net/?jingle-balls)** · <code>Pinball</code> <code>Score&nbsp;Attack</code>: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
 - **[Rock N Tap](https://games.xida.net/?rock-n-tap)** · <code>Shooter</code> <code>Survival</code>: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
 
@@ -186,7 +186,7 @@ I work across the front end, back end and game engines, building tools, engine a
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
 | 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX | 12 repos · 28 gists |
-| 2011–2014 | iOS tools and about 70 Objective-C gists, mostly extensions for the Sparrow game framework | Objective-C, Node.js | 2 repos · 94 gists |
+| 2011–2014 | Joined XIDA GmbH (Apr, 2011). iOS tools and about 70 Objective-C gists, mostly extensions for the Sparrow game framework | Objective-C, Node.js | 2 repos · 94 gists |
 
 </details>
 

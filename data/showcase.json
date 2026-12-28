@@ -105,7 +105,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown beside the name, main genre first, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first. A group's feed adds games from a website's catalog after them: url is the catalog, and show lists the ids of the games to include, in order (the id is the last part of a game's address, such as pinhall). Everything else about them comes from that website.",
+    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown beside the name, main genre first, status for an extra label after them, such as Contributor, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first. A group's feed adds games from a website's catalog after them: url is the catalog, and show lists the ids of the games to include, in order (the id is the last part of a game's address, such as pinhall). Everything else about them comes from that website.",
     "groups": [
       {
         "title": "Games",
@@ -122,9 +122,10 @@
           {
             "name": "Tales of Landor",
             "genres": ["MMORPG", "Action RPG"],
+            "status": "Contributor",
             "old": true,
             "url": "https://tales-of-landor.com/",
-            "description": "Fight, craft and level up in a 2D online world, on phone or computer. Contributor."
+            "description": "Fight, craft and level up in a 2D online world, on phone or computer."
           }
         ],
         "feed": {
