@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from io import StringIO
 from unittest.mock import patch
 
+import feed
 import github
 import render
 from content import clean_heading, display_name, gist_title, humanize, plus, project_link
@@ -113,6 +114,11 @@ class SectionTests(unittest.TestCase):
     def test_link_genres_go_beside_the_name(self):
         entry = {"name": "Arcade", "genres": ["Shooter", "Score Attack"], "url": "https://a.example/", "description": "Play."}
         self.assertEqual(render.link_line(entry), "- **[Arcade](https://a.example)** · <code>Shooter</code> <code>Score&nbsp;Attack</code>: Play.")
+
+    def test_link_text_is_markdown_safe(self):
+        entry = {"name": "R&copy;D", "genres": ["Hack_*n*_`x`"], "url": "https://a.example/", "description": ""}
+        self.assertEqual(render.link_line(entry), "- **[R&amp;copy;D](https://a.example)** · "
+                         "<code>Hack&#95;&#42;n&#42;&#95;&#96;x&#96;</code>")
 
     def test_old_links_are_collapsed_after_the_rest(self):
         new = {"name": "Arcade", "url": "https://a.example/", "description": "Play."}
@@ -254,6 +260,7 @@ class SecondReviewTests(unittest.TestCase):
     def test_unreachable_github_rebuilds_from_snapshot(self):
         import refresh
         snap = snapshot(repos=[repo("a")])
+        self.enterContext(patch.object(feed, "fetch_all", return_value={}))
         with (patch.object(github, "fetch_snapshot", side_effect=OSError("offline")),
               patch.object(github, "load_snapshot", return_value=snap),
               patch.object(github, "save_snapshot") as save,

@@ -7,6 +7,7 @@
 | You want to change | Edit |
 |---|---|
 | Featured cards and their order | Your **GitHub pins**. All six pinned repos are Featured, in pin order |
+| Which XIDA games the Games list shows | `feed.show` of the Games category in [data/showcase.json](../data/showcase.json). Their text and genres come from the website |
 | Extra Featured cards, such as games | `featured.extra` in [data/showcase.json](../data/showcase.json) |
 | A project's name, description, link or topics | The **repo itself** on GitHub: description, website, topics, README heading |
 | Intro prose, section order, footer | [templates/README.md](../templates/README.md) |
@@ -42,6 +43,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
   - `extra_repos` adds public repos of other owners, such as `XIDA/pinertia`. Their name, description, link, stars and releases are read live like your own, but they don't count in your repo and star totals or the Timeline.
   - `homepages` gives a repo a website link while its website field on GitHub is empty. Once that field is set, it wins.
   - `links` in a category adds projects without a public repo, such as XIDA Games: a name, a link and a description, written by hand. A game's `genres` show as labels beside its name, main genre first. `"old": true` moves one into a collapsed "Old games" list at the end of the category. They come before the category's repos, have no Source link and don't count in your totals.
+  - `feed` in a category adds games from a website's catalog, read on every refresh. `show` is the whitelist: the ids of your games, in order. The id is the last part of a game's address, such as `pinhall` in `games.xida.net/?pinhall`. The name, the first line of the description, up to two genres, the link and whether it is old come from the website, so change them there. A game that the website doesn't list is left out, with a warning in the run log, and shows by itself once it is there. If the website is unreachable, its catalog is faulty, or it marks the answer as temporary (`no-store`, such as during an upload), the last games stay.
   - Categories marked `open` get their own heading. The rest sit in the collapsed Projects section.
   - To add a project, give it a matching topic on GitHub. Until you do, a repo created in the last 180 days still shows under "Other recent projects" (up to five), and the run log mentions it.
   - Warnings in the run log flag entries in `showcase.json` for repos or gists that were renamed or deleted.
@@ -66,7 +68,7 @@ Pushing a change to `data/`, `templates/` or `tools/` regenerates the profile wi
 A release workflow in another repo can call `gh api repos/Shilo/Shilo/dispatches -f event_type=refresh-profile`. That needs a token with access to this repo.
 
 1. `github.py` fetches the profile, pins and every public repo (including its README heading) in one GraphQL query, plus the `extra_repos` and all public gists. It saves the result to `generated/github.json`, which is only committed along with a visible change, so a new star alone makes no commit.
-2. `render.py` builds the README from the template, the data files and that snapshot. `build_header.py` draws the card, and `update_featured.py` builds the cards.
+2. `feed.py` reads the game catalogs, kept in the same file. `render.py` builds the README from the template, the data files and that snapshot. `build_header.py` draws the card, and `update_featured.py` builds the cards.
 3. The bot commits only when something changed. After 50 quiet days it makes an empty commit, so GitHub doesn't pause the schedule.
 
 **Gist stars:** the Actions token can't read gists through GraphQL. Without help, the refresh reads them through REST, which has no stars, and keeps the star counts from the last snapshot. For live stars, add a repository secret `PROFILE_TOKEN`: a classic personal access token with **no scopes** (public data only). If it expires, runs fall back to the Actions token and warn you; nothing breaks.

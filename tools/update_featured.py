@@ -12,6 +12,7 @@ from urllib.error import URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+import feed
 from content import SHOWCASE, USER, clean_description, display_name, https_url, label_chips, project_link, tidy_link
 from featured_thumbnail import render as render_thumbnail
 
@@ -44,10 +45,10 @@ def pin_cards(pins):
     ][:SHOWCASE["featured"]["count"]]
 
 
-def extra_cards():
+def extra_cards(feeds=None):
     """The extra cards from data/showcase.json. A card without its own url or description takes it
     from the category link with the same name; one that still has no valid url is skipped."""
-    links = {link["name"]: link for group in SHOWCASE["categories"]["groups"] for link in group.get("links", [])}
+    links = {link["name"]: link for group in SHOWCASE["categories"]["groups"] for link in feed.group_links(group, feeds)}
     cards = []
     for extra in SHOWCASE["featured"].get("extra", []):
         entry = {"description": "", **links.get(extra["name"], {}), **extra}

@@ -105,7 +105,7 @@
     }
   },
   "categories": {
-    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown beside the name, main genre first, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first.",
+    "_comment": "A repo joins the category whose repos list names it, else the first one whose topics match. Featured repos are listed too, so changing the pins never drops a project; repos without a description are skipped; archived repos only show when listed in repos. Sorted by stars, then newest. Open categories show on the page; the rest sit under More projects. A group can set its own limit, and list repos in 'first' to put them on top in that order, or in 'last' to put them at the bottom. A group with recent_days catches any other repo created within that many days, so new work appears before you tag it. A group's links are hand-written entries (name, url, description, optional genres shown beside the name, main genre first, and old: true to fold it into an \"Old ...\" list under the category) for projects without a public repo; they come first. A group's feed adds games from a website's catalog after them: url is the catalog, and show lists the ids of the games to include, in order (the id is the last part of a game's address, such as pinhall). Everything else about them comes from that website.",
     "groups": [
       {
         "title": "Games",
@@ -118,35 +118,12 @@
             "genres": ["Arcade", "Casual"],
             "url": "https://games.xida.net/",
             "description": "An arcade of games to play right in your browser. Free on phone and computer, no account needed."
-          },
-          {
-            "name": "PinHall",
-            "genres": ["Pinball", "Fantasy"],
-            "url": "https://games.xida.net/?pinhall",
-            "description": "One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser."
-          },
-          {
-            "name": "Jingle Balls",
-            "genres": ["Pinball", "Score Attack"],
-            "old": true,
-            "url": "https://games.xida.net/?jingle-balls",
-            "description": "Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights."
-          },
-          {
-            "name": "Rock N Tap",
-            "genres": ["Shooter", "Twin-Stick"],
-            "old": true,
-            "url": "https://games.xida.net/?rockntap",
-            "description": "Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop."
-          },
-          {
-            "name": "Jump n Run - Sunset Express",
-            "genres": ["Runner", "Lane-Based"],
-            "old": true,
-            "url": "https://games.xida.net/sunset/",
-            "description": "Ride fast, deliver by sunset. Race your hoverboard to Sunset City in 60 seconds, dodge the road barriers, and grab parcels for extra speed."
           }
-        ]
+        ],
+        "feed": {
+          "url": "https://games.xida.net/?catalog=1",
+          "show": ["pinhall", "jingle-balls", "rock-n-tap"]
+        }
       },
       {
         "title": "Tools",

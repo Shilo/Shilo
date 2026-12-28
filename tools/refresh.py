@@ -4,8 +4,8 @@
     python tools/refresh.py --offline  # render from generated/github.json, no network
 
 Writes README.md, assets/header-*.svg, assets/featured/ and generated/github.json,
-each only when its content changed. GitHub trouble never fails a run: pins and gists
-fall back to the last snapshot, and if GitHub is unreachable the whole run renders
+each only when its content changed. Network trouble never fails a run: pins, gists and
+game catalogs fall back to the last snapshot, and if GitHub is unreachable the whole run renders
 from the last snapshot.
 """
 import sys
@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_header  # noqa: E402
+import feed  # noqa: E402
 import github  # noqa: E402
 import render  # noqa: E402
 import update_featured  # noqa: E402
@@ -71,10 +72,12 @@ def check_config(snapshot, today):
 def main(argv=()):
     offline = "--offline" in argv
     snapshot = None
-    extras = update_featured.extra_cards()
     if not offline:
+        feeds = feed.fetch_all((github.load_snapshot() or {}).get("feeds"))
+        extras = update_featured.extra_cards(feeds)
         try:
             snapshot = github.fetch_snapshot(USER, SHOWCASE["extra_repos"], [e["url"] for e in extras])
+            snapshot["feeds"] = feeds
         except Exception as e:
             print(f"::warning::GitHub fetch failed ({e}). Rebuilding from the last snapshot instead.")
             offline = True
@@ -83,6 +86,7 @@ def main(argv=()):
         if snapshot is None:
             print("::warning::No generated/github.json yet and GitHub is unreachable; nothing to do.")
             return
+        extras = update_featured.extra_cards(snapshot.get("feeds"))
     today = render.today_utc()
     check_config(snapshot, today)
     by_name = render.repos_by_name(snapshot)

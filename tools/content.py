@@ -33,17 +33,19 @@ def plus(n):
 
 def md_inline(s):
     """Escape plain text for a Markdown line: no stray emphasis, code spans or @mentions."""
-    return re.sub(r"([\\*_`\[\]<>])", r"\\\1", s).replace("@", "&#64;")
+    return md_text(s).replace("@", "&#64;")
 
 
 def md_text(s):
-    """Escape characters that would break Markdown link text."""
-    return re.sub(r"([\[\]\\*_`<>])", r"\\\1", s)
+    """Escape characters that would break Markdown link text, or read as an entity such as &copy;."""
+    return re.sub(r"([\[\]\\*_`<>])", r"\\\1", s).replace("&", "&amp;")
 
 
 def label_chips(labels):
     """Labels to show beside a name, such as " · [Pinball] [Fantasy]". One never breaks across lines."""
-    chips = " ".join(f"<code>{escape(label).replace(' ', '&nbsp;')}</code>" for label in labels)
+    def safe(label):  # Markdown stays active inside <code>
+        return re.sub(r"[\\*_`\[\]~@]", lambda m: f"&#{ord(m[0])};", escape(label)).replace(" ", "&nbsp;")
+    chips = " ".join(f"<code>{safe(label)}</code>" for label in labels)
     return f" · {chips}" if chips else ""
 
 

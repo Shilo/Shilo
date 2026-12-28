@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 
 import build_header
+import feed
 import update_featured
 from content import (HISTORY, IDENTITY, ROOT, SHOWCASE, SKILLS, USER, clean_description,
                      display_name, gist_title, label_chips, md_inline, md_text, project_link, tidy_link)
@@ -137,13 +138,14 @@ def repo_line(repo, by_name):
 
 
 def link_line(entry):
-    """A hand-written entry for a project without a public repo."""
-    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{label_chips(entry.get('genres', []))}: {md_inline(entry['description'])}"
+    """A project without a public repo: written by hand, or from the category's feed."""
+    description = f": {md_inline(entry['description'])}" if entry["description"] else ""
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{label_chips(entry.get('genres', []))}{description}"
 
 
-def group_lines(group, groups, by_name):
-    """A category's hand-written links, then its repos, then its old links in a collapsed list."""
-    links = group.get("links", [])
+def group_lines(group, groups, by_name, feeds=None):
+    """A category's links (by hand, then from its feed), its repos, then its old links in a collapsed list."""
+    links = feed.group_links(group, feeds)
     lines = [link_line(e) for e in links if not e.get("old")] + [repo_line(r, by_name) for r in groups[group["title"]]]
     old = [e for e in links if e.get("old")]
     if old:
@@ -169,19 +171,19 @@ def shipped(snapshot, by_name, today):
     return f"**Recently shipped:** {SEP.join(items)}" if items else ""
 
 
-def highlights(groups, by_name):
+def highlights(groups, by_name, feeds=None):
     blocks = []
     for g in SHOWCASE["categories"]["groups"]:
-        lines = group_lines(g, groups, by_name)
+        lines = group_lines(g, groups, by_name, feeds)
         if g.get("open") and lines:
             blocks.append(f"### {g['title']}\n\n" + "\n".join(lines))
     return "\n\n".join(blocks)
 
 
-def projects_more(groups, by_name, shipped_line=""):
+def projects_more(groups, by_name, shipped_line="", feeds=None):
     blocks, closed = [], []
     for g in SHOWCASE["categories"]["groups"]:
-        lines = group_lines(g, groups, by_name)
+        lines = group_lines(g, groups, by_name, feeds)
         if not g.get("open") and lines:
             blocks.append(f"**{g['title']}**\n" + "\n".join(lines))
             closed.append(g["title"])
@@ -307,8 +309,8 @@ def readme(snapshot, featured_block, today):
         "gists_url": f"https://gist.github.com/{USER}",
         "work_name": work["name"], "work_url": work["url"], "work_does": work["does"],
         "featured": featured_block,
-        "highlights": highlights(groups, by_name),
-        "projects_section": projects_more(groups, by_name, shipped(snapshot, by_name, today)),
+        "highlights": highlights(groups, by_name, snapshot.get("feeds")),
+        "projects_section": projects_more(groups, by_name, shipped(snapshot, by_name, today), snapshot.get("feeds")),
         "gists_section": gists_more(snapshot, rest, picks),
         "skills": skills(),
         "history": history(snapshot, by_name, today),
