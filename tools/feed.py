@@ -1,4 +1,4 @@
-"""Games read live from a website's catalog, such as https://games.xida.net/?catalog=1.
+"""Games read live from a website's catalog, such as https://games.xida.net/?catalog.
 
 A category in data/showcase.json can have a "feed": the catalog's url, and "show", the ids of the
 games to list, in order. Names, descriptions, genres, links and "old" come from the catalog.

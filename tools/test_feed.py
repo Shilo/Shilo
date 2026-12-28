@@ -11,7 +11,7 @@ import feed
 import render
 import update_featured
 
-URL = "https://games.example/?catalog=1"
+URL = "https://games.example/?catalog"
 SHOW = ["ball", "relic"]
 
 
@@ -96,6 +96,21 @@ class FeedTests(unittest.TestCase):
         with patch.object(update_featured, "SHOWCASE", config):
             self.assertEqual(update_featured.extra_cards(feeds), [entry("ball")])
             self.assertEqual(update_featured.extra_cards({}), [])
+
+    def test_a_new_catalog_address_saves_the_games_again(self):
+        import refresh
+        pages = {"profile": {"login": "Shilo", "websiteUrl": None}, "repos": [], "gists": [], "pins": []}
+        for old, saved in ((URL, False), ("https://games.example/?old", True)):
+            with (self.subTest(old=old),
+                  patch.object(feed, "fetch_all", return_value={URL: [entry("ball")]}),
+                  patch.object(refresh.github, "fetch_snapshot", return_value=dict(pages)),
+                  patch.object(refresh.github, "load_snapshot", return_value={**pages, "feeds": {old: [entry("ball")]}}),
+                  patch.object(refresh.github, "save_snapshot") as save,
+                  patch.object(refresh, "write_if_changed", return_value=False),
+                  patch.object(refresh.update_featured, "build", return_value=("", {}, set())),
+                  patch.object(refresh.update_featured, "commit_images")):
+                refresh.main([])
+                self.assertEqual(save.called, saved)
 
 
 if __name__ == "__main__":

@@ -5698,7 +5698,7 @@
   "https://games.xida.net/": "https://games.xida.net/arcade/images/share.png?v=2928025e"
  },
  "feeds": {
-  "https://games.xida.net/?catalog=1": [
+  "https://games.xida.net/?catalog": [
    {
     "id": "pinhall",
     "name": "PinHall",

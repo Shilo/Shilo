@@ -101,8 +101,10 @@ def main(argv=()):
         changed |= write_if_changed(ROOT / "assets" / f"header-{theme}.svg", svg)
     changed |= write_if_changed(README, text)
     # The snapshot follows the visible output: a star or topic that changes nothing a visitor
-    # sees doesn't make a commit. It is always written the first time.
-    if not offline and (changed or github.load_snapshot() is None):
+    # sees doesn't make a commit. It is always written the first time, and when the games are stored
+    # differently (a new catalog address), or an outage would find no last games.
+    previous = github.load_snapshot()
+    if not offline and (changed or previous is None or previous.get("feeds") != snapshot["feeds"]):
         github.save_snapshot(snapshot)
 
 
