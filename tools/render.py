@@ -139,9 +139,9 @@ def repo_line(repo, by_name):
 
 def link_line(entry):
     """A project without a public repo: written by hand, or from the category's feed."""
-    labels = [*entry.get("genres", []), *([entry["status"]] if entry.get("status") else [])]
     description = f": {md_inline(entry['description'])}" if entry["description"] else ""
-    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{label_chips(labels)}{description}"
+    status = label_chips([entry["status"]]).replace(" · ", " ", 1) if entry.get("status") else ""
+    return f"- **[{md_text(entry['name'])}]({tidy_link(entry['url'])})**{label_chips(entry.get('genres', []))}{description}{status}"
 
 
 def group_lines(group, groups, by_name, feeds=None):

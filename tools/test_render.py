@@ -114,7 +114,7 @@ class SectionTests(unittest.TestCase):
     def test_link_genres_go_beside_the_name(self):
         entry = {"name": "Arcade", "genres": ["Shooter", "Score Attack"], "url": "https://a.example/", "description": "Play."}
         self.assertEqual(render.link_line(entry), "- **[Arcade](https://a.example)** · <code>Shooter</code> <code>Score&nbsp;Attack</code>: Play.")
-        self.assertIn("<code>Score&nbsp;Attack</code> <code>Contributor</code>: Play.", render.link_line({**entry, "status": "Contributor"}))
+        self.assertIn("<code>Score&nbsp;Attack</code>: Play. <code>Contributor</code>", render.link_line({**entry, "status": "Contributor"}))
 
     def test_link_text_is_markdown_safe(self):
         entry = {"name": "R&copy;D", "genres": ["Hack_*n*_`x`"], "url": "https://a.example/", "description": ""}

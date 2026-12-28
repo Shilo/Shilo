@@ -67,7 +67,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Old games</b>: Tales of Landor · Jingle Balls · Rock N Tap</summary>
 
-- **[Tales of Landor](https://tales-of-landor.com)** · <code>MMORPG</code> <code>Action&nbsp;RPG</code> <code>Contributor</code>: Fight, craft and level up in a 2D online world, on phone or computer.
+- **[Tales of Landor](https://tales-of-landor.com)** · <code>MMORPG</code> <code>Action&nbsp;RPG</code>: Fight, craft and level up in a 2D online world, on phone or computer. <code>Contributor</code>
 - **[Jingle Balls](https://games.xida.net/?jingle-balls)** · <code>Pinball</code> <code>Score&nbsp;Attack</code>: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
 - **[Rock N Tap](https://games.xida.net/?rock-n-tap)** · <code>Shooter</code> <code>Survival</code>: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
 
