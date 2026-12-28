@@ -89,7 +89,7 @@
    "id": "R_kgDOWgHOSQ",
    "name": "pinertia",
    "nameWithOwner": "XIDA/pinertia",
-   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
+   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Deterministic, precise, lightweight, and written in TypeScript.",
    "url": "https://github.com/XIDA/pinertia",
    "homepageUrl": "https://xida.github.io/pinertia/",
    "visibility": "PUBLIC",
@@ -1663,7 +1663,7 @@
   {
    "listed_as": "XIDA/pinertia",
    "name": "pinertia",
-   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.",
+   "description": "A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Deterministic, precise, lightweight, and written in TypeScript.",
    "url": "https://github.com/XIDA/pinertia",
    "homepage": "https://xida.github.io/pinertia/",
    "stars": 1,
@@ -1673,7 +1673,6 @@
    "topics": [
     "2d",
     "3d",
-    "billiards",
     "browser-game",
     "collision-detection",
     "continuous-collision-detection",
@@ -1685,6 +1684,7 @@
     "javascript",
     "open-source",
     "physics",
+    "physics-2d",
     "physics-3d",
     "physics-engine",
     "physics-simulation",

@@ -156,7 +156,7 @@ class SectionTests(unittest.TestCase):
         table = render.history(snap, {}, TODAY)
         self.assertIn("| 2026 | New | GDScript | 1 repo |", table)
         self.assertIn("about 40 Godot gists", table)
-        self.assertIn("| 2023–2025 |", table)
+        self.assertIn("| 2023–2024 |", table)
         self.assertIn("1 repo · 37 gists", table)
 
     def test_template_fill(self):

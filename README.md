@@ -54,7 +54,7 @@ I work across the front end, back end and game engines, building tools, engine a
     <td width="50%" valign="top">
       <a href="https://xida.github.io/pinertia/"><img src="assets/featured/bb59bb4a3d824b70-5fe0e11eea236266.png" alt="Pinertia preview"></a>
       <br><b><a href="https://xida.github.io/pinertia/">Pinertia</a></b> · <a href="https://github.com/XIDA/pinertia">Source</a> · <code>Physics&nbsp;Engine</code> <code>Pinball</code>
-      <br>A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
+      <br>A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Deterministic, precise, lightweight, and written in TypeScript.
     </td>
   </tr>
 </table>
@@ -65,8 +65,9 @@ I work across the front end, back end and game engines, building tools, engine a
 - **[PinHall](https://games.xida.net/?pinhall)** · <code>Pinball</code> <code>Arcade</code>: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
 
 <details>
-<summary><b>Old games</b>: Jingle Balls · Rock N Tap</summary>
+<summary><b>Old games</b>: Tales of Landor · Jingle Balls · Rock N Tap</summary>
 
+- **[Tales of Landor](https://tales-of-landor.com)** · <code>MMORPG</code> <code>Action&nbsp;RPG</code>: Fight, craft and level up in a 2D online world, on phone or computer. Lumbago Interactive developer.
 - **[Jingle Balls](https://games.xida.net/?jingle-balls)** · <code>Pinball</code> <code>Score&nbsp;Attack</code>: Play three balls on a Christmas pinball table full of snowflakes, candy canes, and glowing lights.
 - **[Rock N Tap](https://games.xida.net/?rock-n-tap)** · <code>Shooter</code> <code>Survival</code>: Fly a small ship through a neon field of rocks, blast them to pieces, and collect what they drop.
 
@@ -90,7 +91,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Libraries
 
-- **[Pinertia](https://xida.github.io/pinertia/)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Precise, lightweight, and written in TypeScript.
+- **[Pinertia](https://xida.github.io/pinertia/)** · [Source](https://github.com/XIDA/pinertia): A ball in motion stays in play. Open-source 3D and 2D physics engine for pinball and other fast-paced ball games. Deterministic, precise, lightweight, and written in TypeScript.
 - **[Whisper I18n](https://shilo.github.io/whisper-i18n)** · [Source](https://github.com/Shilo/whisper-i18n): More languages, not more weight. An i18n library with a 1.4 kB gzipped core, for single-page apps in React, Vue, Angular, Svelte, Preact, Solid, Lit or plain JavaScript. Each language is one small file, downloaded when someone first reads it.
 - **[Bronze UI](https://shilo.github.io/bronze-ui)** · [Source](https://github.com/Shilo/bronze-ui): Give your app a bronze finish. A CSS theme and UI component library for game tools, character creators and other web apps, with styled buttons, forms, dialogs and notices, light and dark modes, and optional Svelte 5 components.
 
@@ -180,7 +181,8 @@ I work across the front end, back end and game engines, building tools, engine a
 | Years | What | With | Shared |
 |---|---|---|---|
 | 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 32 repos · 8 gists |
-| 2023–2025 | Godot multiplayer and editor plugins, about 40 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 13 repos · 41 gists |
+| 2025 | Tales of Landor (2D MMORPG, Lumbago Interactive developer), a Bongo Cat mod, TypedText | Godot, C#, Svelte, TypeScript | 5 repos · 4 gists |
+| 2023–2024 | Godot multiplayer and editor plugins, about 30 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 8 repos · 37 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
 | 2018–2021 | The Soda Dungeon 2 mod, holiday web games, Ionic and React apps, AR tests | Unity, Ionic, Cordova, React, Construct | 8 repos · 23 gists |
 | 2015–2017 | Terraria mods, an Endless Online server, Unity multiplayer tests, an IRC bot | C#, C++, Node.js, GameMaker, libGDX | 12 repos · 28 gists |

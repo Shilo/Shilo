@@ -2,8 +2,14 @@
   "_comment": "Earlier work. 'what' and 'with' are yours; the Shared column is counted from GitHub. {gists:WORD} counts gists in the period whose description or language mentions WORD, rounded to 10. Years after the last period get an automatic row.",
   "periods": [
     {
-      "from": 2023,
+      "from": 2025,
       "to": 2025,
+      "what": "Tales of Landor (2D MMORPG, Lumbago Interactive developer), a Bongo Cat mod, TypedText",
+      "with": "Godot, C#, Svelte, TypeScript"
+    },
+    {
+      "from": 2023,
+      "to": 2024,
       "what": "Godot multiplayer and editor plugins, about {gists:Godot} Godot gists (editor tools, touch input, shaders)",
       "with": "Godot, GDScript, C#"
     },
