@@ -873,7 +873,7 @@
    "description": "Dress up your 2D game characters with pixel-perfect paper dolling. Generate swappable, frame-aligned equipment layers with PixelLab AI and export them to any game engine. Not an official PixelLab app. https://pixeldoll.app https://shilo.github.io/PixelDoll",
    "url": "https://github.com/Shilo/PixelDoll",
    "homepage": "https://pixeldoll.app/",
-   "stars": 61,
+   "stars": 62,
    "archived": false,
    "created": "2026-10-21T23:11:17Z",
    "language": "TypeScript",
@@ -1693,9 +1693,9 @@
     "typescript"
    ],
    "release": {
-    "tag": "v0.18.0",
-    "published": "2026-12-27T10:24:22Z",
-    "url": "https://github.com/XIDA/pinertia/releases/tag/v0.18.0"
+    "tag": "v0.19.0",
+    "published": "2026-12-29T07:57:02Z",
+    "url": "https://github.com/XIDA/pinertia/releases/tag/v0.19.0"
    },
    "heading": null
   }
