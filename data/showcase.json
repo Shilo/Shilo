@@ -167,10 +167,12 @@
         "open": true,
         "topics": [],
         "repos": [
+          "no-frills-skills",
           "pixellab-pip",
           "SimplySay"
         ],
         "first": [
+          "no-frills-skills",
           "pixellab-pip",
           "SimplySay"
         ]

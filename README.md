@@ -4,7 +4,7 @@
   <img src="assets/header-light.svg" width="640" alt="Terminal-style card: Shilo builds open source tools for game and software developers. 25+ years, 37 languages.">
 </picture>
 
-I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [75 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
+I work across the front end, back end and game engines, building tools, engine add-ons and lightweight libraries for other developers. I've shared [76 repositories](https://github.com/Shilo?tab=repositories) and [228 gists](https://gist.github.com/Shilo) since 2011. My day job is building web, mobile and Unity apps at [XIDA](https://www.xida.net/).
 
 ### Featured
 
@@ -86,6 +86,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Agent skills
 
+- **[No Frills Skills](https://github.com/Shilo/no-frills-skills)**: Less to manage, more work done. Simple skills that make AI agents easier to work with.
 - **[PixelLab Pip](https://shilo.github.io/pixellab-pip)** · [Source](https://github.com/Shilo/pixellab-pip): Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 
@@ -180,7 +181,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 32 repos · 8 gists |
+| 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 33 repos · 8 gists |
 | 2025 | Tales of Landor (2D MMORPG, contributor), a Bongo Cat mod, TypedText | Godot, C#, Svelte, TypeScript | 5 repos · 4 gists |
 | 2023–2024 | Godot multiplayer and editor plugins, about 30 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 8 repos · 37 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
