@@ -86,7 +86,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 ### Agent skills
 
-- **[No Frills Skills](https://github.com/Shilo/no-frills-skills)**: Less to manage, more work done. Simple skills that make AI agents easier to work with.
+- **[No Frills Skills](https://shilo.github.io/no-frills-skills)** · [Source](https://github.com/Shilo/no-frills-skills): Less to manage, more work done. Simple skills that make AI agents easier to work with.
 - **[PixelLab Pip](https://shilo.github.io/pixellab-pip)** · [Source](https://github.com/Shilo/pixellab-pip): Meet PixelLab Pip: a tiny pup who fetches the right PixelLab workflow. An unofficial agent skill for PixelLab that creates, edits, and animates pixel art from plain-language requests, suggests better prompts and tools, and reports what happened.
 - **[SimplySay](https://shilo.github.io/SimplySay)** · [Source](https://github.com/Shilo/SimplySay): Less to read, everything you need. AI agents reply in short, plain messages, with the answer first.
 

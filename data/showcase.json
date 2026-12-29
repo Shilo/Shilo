@@ -40,7 +40,8 @@
   ],
   "homepages": {
     "_comment": "Websites for repos whose website field on GitHub is empty, keyed by owner/repo in lower case. The GitHub field wins once it is set.",
-    "xida/pinertia": "https://shilo.github.io/pinertia/"
+    "xida/pinertia": "https://shilo.github.io/pinertia/",
+    "shilo/no-frills-skills": "https://shilo.github.io/no-frills-skills"
   },
   "featured": {
     "_comment": "Featured shows your pinned repositories, in pin order. Pictures are never picked by hand: a repository shows its GitHub social preview, an extra card the share image (og:image) of its web page, and without one a title card is drawn. 'extra' puts more cards above them, in this order, such as games. Each needs a name; the link, description and genres come from the category link with that name, unless the card has its own url, description and genres. Optional: source (its GitHub repository), alt (describes the picture), status (an extra label after the genres, such as Soon; a short one keeps the line from wrapping), and wide: true to fill the whole row.",
