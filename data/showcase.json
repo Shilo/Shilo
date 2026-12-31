@@ -130,7 +130,7 @@
           }
         ],
         "feed": {
-          "url": "https://games.xida.net/?catalog",
+          "url": "https://games.xida.net/catalog.json",
           "hide": []
         }
       },

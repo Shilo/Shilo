@@ -1,4 +1,4 @@
-"""Games read live from a website's catalog, such as https://games.xida.net/?catalog.
+"""Games read live from a website's catalog, such as https://games.xida.net/catalog.json.
 
 A category in data/showcase.json can have a "feed": the catalog's url, and "hide", the ids of the
 games to leave out. All others are listed, in the catalog's order. Names, descriptions, genres, links and state come from the catalog.
@@ -30,11 +30,7 @@ def _entry(game, base):
 def _read(url):
     """{id: game}. Raises unless the whole catalog is usable, so a fault never looks like an empty one."""
     with urlopen(Request(url, headers={"User-Agent": "profile-refresh"}), timeout=15) as response:
-        if "no-store" in (response.headers["Cache-Control"] or "").lower():  # such as during an upload: may miss games
-            raise ValueError("temporary answer")
         data = json.loads(response.read(1_000_000))
-    if type(data["version"]) is not int or data["version"] != 1:
-        raise ValueError("unknown version")
     if type(data["games"]) is not list:
         raise ValueError("games is not a list")
     if not all(isinstance(g["id"], str) and g["id"] for g in data["games"]):

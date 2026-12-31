@@ -62,8 +62,8 @@ I work across the front end, back end and game engines, building tools, engine a
 ### Games
 
 - **[XIDA Games](https://games.xida.net)** · <code>Arcade</code> <code>Casual</code>: An arcade of games to play right in your browser. Free on phone and computer, no account needed.
-- **[Meltshot](https://games.xida.net/?meltshot)** · <code>Twin-Stick&nbsp;Shooter</code> <code>Roguelite</code>: Fire a few steel balls through a frozen clockwork. Every bounce heats them up. Catch them and fire them back, hotter. <code>Playtest</code>
 - **[PinHall](https://games.xida.net/?pinhall)** · <code>Pinball</code> <code>Arcade</code>: One hall, every kind of pinball table. Each table is a different 3D pinball game with its own world, goal, and rules. Play anywhere, right in your browser.
+- **[Meltshot](https://games.xida.net/?meltshot)** · <code>Twin-Stick&nbsp;Shooter</code> <code>Roguelite</code>: Fire a few steel balls through a frozen clockwork. Every bounce heats them up. Catch them and fire them back, hotter. <code>Playtest</code>
 
 <details>
 <summary><b>Archived</b>: Tales of Landor · Jingle Balls · Rock N Tap</summary>

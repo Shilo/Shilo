@@ -2,7 +2,6 @@
 import json
 import unittest
 from contextlib import redirect_stdout
-from email.message import Message
 from io import BytesIO, StringIO
 from unittest.mock import patch
 from urllib.error import URLError
@@ -11,7 +10,7 @@ import feed
 import render
 import update_featured
 
-URL = "https://games.example/?catalog"
+URL = "https://games.example/catalog.json"
 HIDE = ["other"]
 
 
@@ -25,24 +24,17 @@ def entry(gid, **fields):
             "genres": ["Pinball", "Arcade"], "old": False, **fields}
 
 
-def response(raw, cache="public, max-age=300"):
-    res = BytesIO(raw)
-    res.headers = Message()
-    res.headers["Cache-Control"] = cache
-    return res
-
-
 class FeedTests(unittest.TestCase):
     def setUp(self):
         self.log = self.enterContext(redirect_stdout(StringIO()))
 
-    def fetch(self, body, previous=(), **headers):
+    def fetch(self, body, previous=()):
         raw = body if isinstance(body, bytes) else json.dumps(body).encode()
-        with patch.object(feed, "urlopen", return_value=response(raw, **headers)):
+        with patch.object(feed, "urlopen", return_value=BytesIO(raw)):
             return feed.fetch(URL, HIDE, previous)
 
     def catalog(self, *games):
-        return {"version": 1, "games": list(games)}
+        return {"games": list(games)}
 
     def test_every_game_but_the_hidden_ones_in_catalog_order(self):
         found = self.fetch(self.catalog(game("relic", state="archived"), game("other"), game("ball", genres=["A", "B", "C"])))
@@ -51,8 +43,8 @@ class FeedTests(unittest.TestCase):
 
     def test_an_unusable_catalog_keeps_the_last_games(self):
         last = [entry("ball"), entry("relic")]
-        bad = [b"<html>", b"", {}, [], None, {"version": 1}, {"version": 2, "games": []}, {"version": True, "games": []},
-               *({"version": 1, "games": g} for g in (None, {}, "", 0)),
+        bad = [b"<html>", b"", {}, [], None, {"items": []},
+               *({"games": g} for g in (None, {}, "", 0)),
                *(self.catalog(g) for g in ({}, None, "ball", {"id": None}, {"id": ""}))]
         for body in bad:
             with self.subTest(body=body):
@@ -61,15 +53,6 @@ class FeedTests(unittest.TestCase):
             self.assertEqual(feed.fetch(URL, HIDE, last), last)
             self.assertEqual(feed.fetch(URL, ["ball"], last), [entry("relic")])
         self.assertEqual(self.log.getvalue().count("::warning::"), len(bad) + 2)
-
-    def test_a_temporary_catalog_keeps_the_last_games(self):
-        last = [entry("ball"), entry("relic")]
-        for cache in ("no-store", "private, No-Store"):
-            for body in (self.catalog(), self.catalog(game("ball", title="Half")), self.catalog(game("ball"), game("relic"))):
-                with self.subTest(cache=cache, body=body):
-                    self.assertEqual(self.fetch(body, last, cache=cache), last)
-        self.assertIn("temporary", self.log.getvalue())
-        self.assertEqual(self.fetch(self.catalog(game("ball")), last), [entry("ball")])  # the next settled one counts
 
     def test_a_usable_catalog_without_a_game_removes_it(self):
         last = [entry("ball"), entry("relic")]
