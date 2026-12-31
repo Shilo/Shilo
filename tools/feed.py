@@ -1,7 +1,7 @@
 """Games read live from a website's catalog, such as https://games.xida.net/?catalog.
 
-A category in data/showcase.json can have a "feed": the catalog's url, and "show", the ids of the
-games to list, in order. Names, descriptions, genres, links and "old" come from the catalog.
+A category in data/showcase.json can have a "feed": the catalog's url, and "hide", the ids of the
+games to leave out. All others are listed, in the catalog's order. Names, descriptions, genres, links and state come from the catalog.
 The last entries are kept in generated/github.json, for a run where the website is unreachable.
 """
 import json
@@ -10,10 +10,12 @@ from urllib.request import Request, urlopen
 
 from content import SHOWCASE, https_url
 
+STATES = ("released", "playtest", "archived")  # a game in any other state is left out
+
 
 def _entry(game, base):
-    title, text, genres, old = game["title"], game["description"], game["genres"], game["outdated"]
-    if not (isinstance(title, str) and title.strip() and isinstance(text, str) and type(old) is bool
+    title, text, genres, state = game["title"], game["description"], game["genres"], game["state"]
+    if not (isinstance(title, str) and title.strip() and isinstance(text, str) and isinstance(state, str)
             and isinstance(genres, list) and all(isinstance(g, str) and g.strip() for g in genres)):
         raise ValueError("a field has the wrong type or is empty")
     url = https_url(urljoin(base, game["url"]))
@@ -21,7 +23,8 @@ def _entry(game, base):
         raise ValueError("unsafe url")
     return {"id": game["id"], "name": " ".join(title.split()), "url": url,
             "description": next((" ".join(line.split()) for line in text.splitlines() if line.strip()), ""),
-            "genres": [" ".join(g.split()) for g in genres[:2]], "old": old}
+            "genres": [" ".join(g.split()) for g in genres[:2]], "old": state == "archived",
+            **({"status": "Playtest"} if state == "playtest" else {})}
 
 
 def _read(url):
@@ -39,22 +42,22 @@ def _read(url):
     return {g["id"]: g for g in data["games"]}
 
 
-def fetch(url, show, previous=()):
-    """The entries of the games in show. An unusable catalog keeps all the last entries, a broken game
+def fetch(url, hide, previous=()):
+    """The entries of all games but those in hide. An unusable catalog keeps all the last entries, a broken game
     its own. A game that a usable catalog doesn't list goes away until it is back."""
-    last = {e["id"]: e for e in previous}
+    last = {e["id"]: e for e in previous if e["id"] not in hide}
     try:
         games = _read(url)
     except Exception as e:
         print(f"::warning::Could not read {url} ({e!r}). Using the last games, if any.")
-        return [last[i] for i in show if i in last]
+        return list(last.values())
     entries = []
-    for i in show:
-        if i not in games:
-            print(f"::warning::{url} has no game {i!r}. Leaving it out.")
+    for i, game in games.items():
+        state = game.get("state")
+        if i in hide or (isinstance(state, str) and state not in STATES):
             continue
         try:
-            entries.append(_entry(games[i], url))
+            entries.append(_entry(game, url))
         except Exception as e:
             print(f"::warning::{url}: game {i!r} is broken ({e!r}). {'Using its last entry' if i in last else 'Leaving it out'}.")
             if i in last:
@@ -65,13 +68,12 @@ def fetch(url, show, previous=()):
 def fetch_all(previous):
     """{catalog url: entries} for every category with a feed."""
     feeds = [g["feed"] for g in SHOWCASE["categories"]["groups"] if "feed" in g]
-    return {f["url"]: fetch(f["url"], f["show"], (previous or {}).get(f["url"], [])) for f in feeds}
+    return {f["url"]: fetch(f["url"], f.get("hide", []), (previous or {}).get(f["url"], [])) for f in feeds}
 
 
 def group_links(group, feeds):
     """A category's hand-written links, then the games of its feed."""
     links = list(group.get("links", []))
     if feed := group.get("feed"):
-        found = {e["id"]: e for e in (feeds or {}).get(feed["url"], [])}
-        links += [found[i] for i in feed["show"] if i in found]
+        links += [e for e in (feeds or {}).get(feed["url"], []) if e["id"] not in feed.get("hide", [])]
     return links

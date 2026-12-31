@@ -5734,6 +5734,18 @@
  "feeds": {
   "https://games.xida.net/?catalog": [
    {
+    "id": "meltshot",
+    "name": "Meltshot",
+    "url": "https://games.xida.net/?meltshot",
+    "description": "Fire a few steel balls through a frozen clockwork. Every bounce heats them up. Catch them and fire them back, hotter.",
+    "genres": [
+     "Twin-Stick Shooter",
+     "Roguelite"
+    ],
+    "old": false,
+    "status": "Playtest"
+   },
+   {
     "id": "pinhall",
     "name": "PinHall",
     "url": "https://games.xida.net/?pinhall",

@@ -12,12 +12,12 @@ import render
 import update_featured
 
 URL = "https://games.example/?catalog"
-SHOW = ["ball", "relic"]
+HIDE = ["other"]
 
 
 def game(gid, **fields):
     return {"id": gid, "title": gid.title(), "description": f"Play {gid}.\nMore.", "genres": ["Pinball", "Arcade"],
-            "outdated": False, "url": f"/?{gid}", **fields}
+            "state": "released", "url": f"/?{gid}", **fields}
 
 
 def entry(gid, **fields):
@@ -39,14 +39,14 @@ class FeedTests(unittest.TestCase):
     def fetch(self, body, previous=(), **headers):
         raw = body if isinstance(body, bytes) else json.dumps(body).encode()
         with patch.object(feed, "urlopen", return_value=response(raw, **headers)):
-            return feed.fetch(URL, SHOW, previous)
+            return feed.fetch(URL, HIDE, previous)
 
     def catalog(self, *games):
         return {"version": 1, "games": list(games)}
 
-    def test_only_listed_games_in_the_order_of_show(self):
-        found = self.fetch(self.catalog(game("relic", outdated=True), game("other"), game("ball", genres=["A", "B", "C"])))
-        self.assertEqual(found, [entry("ball", genres=["A", "B"]), entry("relic", old=True)])
+    def test_every_game_but_the_hidden_ones_in_catalog_order(self):
+        found = self.fetch(self.catalog(game("relic", state="archived"), game("other"), game("ball", genres=["A", "B", "C"])))
+        self.assertEqual(found, [entry("relic", old=True), entry("ball", genres=["A", "B"])])
         self.assertEqual(self.log.getvalue(), "")
 
     def test_an_unusable_catalog_keeps_the_last_games(self):
@@ -58,8 +58,8 @@ class FeedTests(unittest.TestCase):
             with self.subTest(body=body):
                 self.assertEqual(self.fetch(body, last), last)
         with patch.object(feed, "urlopen", side_effect=URLError("down")):
-            self.assertEqual(feed.fetch(URL, SHOW, last), last)
-            self.assertEqual(feed.fetch(URL, ["relic", "new"], last), [entry("relic")])
+            self.assertEqual(feed.fetch(URL, HIDE, last), last)
+            self.assertEqual(feed.fetch(URL, ["ball"], last), [entry("relic")])
         self.assertEqual(self.log.getvalue().count("::warning::"), len(bad) + 2)
 
     def test_a_temporary_catalog_keeps_the_last_games(self):
@@ -78,19 +78,23 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(self.fetch(self.catalog(), last), [])
 
     def test_a_broken_game_keeps_its_own_last_entry(self):
-        for change in ({"title": " "}, {"genres": "Pinball"}, {"outdated": "no"}, {"url": "javascript:alert(1)"}, {"description": None}):
+        for change in ({"title": " "}, {"genres": "Pinball"}, {"state": None}, {"url": "javascript:alert(1)"}, {"description": None}):
             with self.subTest(change=change):
                 body = self.catalog(game("ball", **change), game("relic", title="New"))
                 self.assertEqual(self.fetch(body, [entry("ball")]), [entry("ball"), entry("relic", name="New")])
                 self.assertEqual(self.fetch(body), [entry("relic", name="New")])
 
+    def test_a_game_in_an_unknown_state_goes_away(self):
+        body = self.catalog(game("ball", state="hidden"), game("relic", state="playtest"))
+        self.assertEqual(self.fetch(body, [entry("ball"), entry("relic")]), [entry("relic", status="Playtest")])
+
     def test_games_follow_the_hand_written_links_and_can_be_featured(self):
         group = {"title": "Games", "links": [{"name": "Hall", "url": "https://games.example/", "description": "All."}],
-                 "feed": {"url": URL, "show": SHOW}}
+                 "feed": {"url": URL, "hide": ["gone"]}}
         feeds = {URL: [entry("relic", old=True), entry("gone"), entry("ball")]}
         lines = "\n".join(render.group_lines(group, {"Games": []}, {}, feeds))
         self.assertLess(lines.index("[Hall]"), lines.index("[Ball]"))
-        self.assertIn("<b>Old games</b>: Relic</summary>", lines)
+        self.assertIn("<b>Archived</b>: Relic</summary>", lines)
         self.assertNotIn("Gone", lines)
         config = {"categories": {"groups": [group]}, "featured": {"extra": [{"name": "Ball"}]}}
         with patch.object(update_featured, "SHOWCASE", config):

@@ -150,7 +150,7 @@ def group_lines(group, groups, by_name, feeds=None):
     lines = [link_line(e) for e in links if not e.get("old")] + [repo_line(r, by_name) for r in groups[group["title"]]]
     old = [e for e in links if e.get("old")]
     if old:
-        lines.append(f"\n<details>\n<summary><b>Old {escape(group['title'].lower())}</b>: "
+        lines.append(f"\n<details>\n<summary><b>Archived</b>: "
                      f"{SEP.join(escape(e['name']) for e in old)}</summary>\n\n"
                      + "\n".join(link_line(e) for e in old) + "\n\n</details>")
     return lines

@@ -131,7 +131,7 @@
         ],
         "feed": {
           "url": "https://games.xida.net/?catalog",
-          "show": ["pinhall", "jingle-balls", "rock-n-tap"]
+          "hide": []
         }
       },
       {

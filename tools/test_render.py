@@ -126,7 +126,7 @@ class SectionTests(unittest.TestCase):
         old = {"name": "Relic", "old": True, "url": "https://a.example/?relic", "description": "Dig."}
         lines = render.group_lines({"title": "Games", "links": [old, new]}, {"Games": []}, {})
         self.assertEqual("\n".join(lines),
-                         "- **[Arcade](https://a.example)**: Play.\n\n<details>\n<summary><b>Old games</b>: Relic</summary>\n\n"
+                         "- **[Arcade](https://a.example)**: Play.\n\n<details>\n<summary><b>Archived</b>: Relic</summary>\n\n"
                          "- **[Relic](https://a.example/?relic)**: Dig.\n\n</details>")
 
     def test_top_gists_stars_plus_newest(self):
