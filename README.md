@@ -16,7 +16,7 @@ I work across the front end, back end and game engines, building tools, engine a
       <br>My portfolio, built like a game world. Scroll to explore who I am and what I've made.
     </td>
     <td width="50%" valign="top">
-      <a href="https://games.xida.net"><img src="assets/featured/4c4823a7224fc685-f1136b968241cc6f.png" alt="XIDA Games logo and a play button beside a wall of colorful game tiles"></a>
+      <a href="https://games.xida.net"><img src="assets/featured/4c4823a7224fc685-c62cb6e044b70d54.png" alt="XIDA Games logo and a play button beside a wall of colorful game tiles"></a>
       <br><b><a href="https://games.xida.net">XIDA Games</a></b> · <code>Arcade</code> <code>Casual</code>
       <br>An arcade of games to play right in your browser. Free on phone and computer, no account needed.
     </td>
@@ -116,7 +116,7 @@ I work across the front end, back end and game engines, building tools, engine a
 <details>
 <summary><b>Projects</b>: Godot and Unity add-ons · Claude Code plugins · Apps and games · Other libraries · Mods</summary>
 
-**Recently shipped:** [Pinertia v0.19.0](https://github.com/XIDA/pinertia/releases/tag/v0.19.0) · [ByteBroom v0.9.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0)
+**Recently shipped:** [Pinertia v0.19.1](https://github.com/XIDA/pinertia/releases/tag/v0.19.1) · [ByteBroom v0.9.0](https://github.com/Shilo/ByteBroom/releases/tag/v0.9.0) · [WordTaxi v0.6.0](https://github.com/Shilo/WordTaxi/releases/tag/v0.6.0) · [PixelDoll v3.1.71](https://github.com/Shilo/PixelDoll/releases/tag/v3.1.71) · [Pixiful v0.5.99](https://github.com/Shilo/pixiful/releases/tag/v0.5.99) · [GetContext v0.3.0](https://github.com/Shilo/GetContext/releases/tag/v0.3.0)
 
 [All repositories](https://github.com/Shilo?tab=repositories)
 
@@ -182,7 +182,7 @@ I work across the front end, back end and game engines, building tools, engine a
 
 | Years | What | With | Shared |
 |---|---|---|---|
-| 2026 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 33 repos · 8 gists |
+| 2026–2027 | The featured projects above, plus PixelLab Backpack, Toadoku, Bronze UI | GDScript, TypeScript, JavaScript, C# | 33 repos · 8 gists |
 | 2025 | Tales of Landor (2D MMORPG, contributor), a Bongo Cat mod, TypedText | Godot, C#, Svelte, TypeScript | 5 repos · 4 gists |
 | 2023–2024 | Godot multiplayer and editor plugins, about 30 Godot gists (editor tools, touch input, shaders) | Godot, GDScript, C# | 8 repos · 37 gists |
 | 2022 | Roblox game systems, Swift helpers for macOS and iOS, Android tooling | Lua, Swift, Kotlin, Java | 34 gists |
